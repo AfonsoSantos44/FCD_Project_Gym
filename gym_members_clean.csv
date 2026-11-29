@@ -1,0 +1,813 @@
+age,gender,club_location,membership_type,contract_type,monthly_fee,personal_trainer,group_classes,distance_km,avg_visits_per_week,days_since_last_visit,satisfaction_score,tenure_months,answered_survey,churned
+19,Male,Benfica,Standard,Monthly,34.9,No,No,5.2,2.8,6,4,18.8,Yes,No
+36,Male,Oeiras,Standard,6-Month,27.11,No,No,4.0,2.6,5,3,4.5,Yes,Yes
+30,Female,Alvalade,Basic,Annual,21.16,No,No,3.9,1.2,72,3,4.7,Yes,Yes
+39,Female,Alvalade,Standard,Monthly,34.9,No,Yes,5.5,3.5,1,5,3.6,Yes,No
+35,Male,Parque das Nações,Standard,Monthly,39.9,No,Yes,3.4,3.2,3,4,19.3,Yes,No
+39,Female,Oeiras,Standard,Annual,29.66,No,Yes,5.2,2.8,30,3,9.1,Yes,No
+34,Female,Benfica,Basic,Annual,21.16,No,No,4.5,1.7,12,4,27.1,Yes,No
+35,Male,Benfica,Standard,6-Month,32.11,No,Yes,2.8,3.4,8,4,40.6,Yes,No
+45,Female,Oeiras,Basic,Monthly,24.9,No,No,5.2,2.1,1,4,11.5,Yes,Yes
+44,Female,Parque das Nações,Basic,6-Month,27.91,No,Yes,4.3,2.9,3,4,63.1,Yes,No
+21,Female,Oeiras,Standard,Annual,29.66,No,No,4.5,4.2,6,5,25.2,Yes,No
+24,Female,Oeiras,Basic,6-Month,22.91,No,No,1.7,2.7,3,4,2.3,Yes,No
+24,Male,Oeiras,Standard,Monthly,34.9,No,Yes,1.4,3.5,19,4,7.3,Yes,No
+31,Unknown,Alvalade,Basic,Monthly,24.9,No,Yes,8.1,3.0,1,4,8.8,Yes,No
+40,Male,Oeiras,Basic,Annual,21.16,No,No,3.4,1.2,13,3,6.8,No,No
+33,Male,Alvalade,Basic,Annual,21.16,No,Yes,9.5,1.0,13,4,23.4,Yes,No
+37,Female,Parque das Nações,Basic,Monthly,29.9,No,Yes,1.4,2.0,20,2,52.6,Yes,Yes
+16,Unknown,Benfica,Basic,Annual,21.16,No,No,2.6,1.8,1,3,0.8,Yes,No
+21,Male,Benfica,Basic,Monthly,19.9,No,Yes,3.4,3.3,0,5,24.8,Yes,No
+35,Female,Alvalade,Basic,Monthly,24.9,No,No,3.1,2.4,22,4,35.0,Yes,Yes
+20,Female,Benfica,Basic,Monthly,24.9,No,No,1.6,2.5,6,4,5.7,Yes,Yes
+38,Male,Oeiras,Basic,Annual,21.16,No,No,4.4,0.9,21,3,56.2,Yes,No
+32,Male,Oeiras,Standard,Monthly,34.9,No,No,1.7,1.2,9,2,21.9,Yes,No
+23,Male,Almada,Basic,Monthly,24.9,No,No,3.3,2.2,7,3,18.1,Yes,No
+29,Male,Benfica,Standard,6-Month,32.11,No,No,3.4,2.1,4,3,14.2,No,Yes
+40,Female,Parque das Nações,Standard,Monthly,39.9,No,Yes,5.0,3.8,1,4,15.7,Yes,No
+18,Female,Oeiras,Basic,Monthly,24.9,No,Yes,10.1,3.1,2,4,36.0,Yes,No
+43,Male,Oeiras,Standard,Monthly,34.9,No,No,3.4,0.0,5,2,47.4,Yes,Yes
+26,Male,Parque das Nações,Basic,Monthly,29.9,No,No,9.4,1.8,0,5,21.6,Yes,No
+20,Female,Oeiras,Basic,Annual,21.16,No,No,3.4,2.5,9,3,29.7,No,No
+39,Female,Oeiras,Standard,Annual,29.66,No,Yes,3.3,0.5,25,3,50.3,Yes,Yes
+32,Female,Oeiras,Standard,Annual,29.66,Yes,Yes,2.8,2.1,10,3,12.6,Yes,No
+33,Male,Benfica,Basic,Monthly,24.9,No,No,3.4,3.0,8,3,13.4,Yes,No
+28,Female,Alvalade,Basic,6-Month,22.91,No,No,4.1,1.9,14,3,12.7,No,Yes
+37,Female,Parque das Nações,Basic,6-Month,27.91,No,No,4.9,1.7,8,3,57.2,Yes,Yes
+36,Male,Alvalade,Standard,Annual,29.66,No,Yes,1.4,1.4,2,1,23.3,Yes,Yes
+48,Male,Oeiras,Basic,Monthly,24.9,No,Yes,3.3,2.7,6,4,23.1,Yes,No
+41,Female,Oeiras,Basic,Annual,21.16,No,Yes,2.9,2.8,5,3,1.1,No,Yes
+32,Female,Alvalade,Basic,Monthly,24.9,No,Yes,3.8,3.5,1,4,2.0,Yes,No
+34,Female,Benfica,Basic,Annual,21.16,No,Yes,2.7,2.0,1,3,26.6,No,No
+26,Male,Oeiras,Basic,Annual,21.16,No,No,1.9,3.8,10,4,40.4,Yes,No
+28,Male,Benfica,Basic,Monthly,24.9,Yes,Yes,5.3,2.1,9,3,28.6,Yes,No
+16,Male,Benfica,Standard,Monthly,34.9,No,No,3.6,2.6,7,4,11.5,Yes,No
+24,Male,Parque das Nações,Standard,Annual,34.66,Yes,No,2.2,1.3,22,3,10.9,Yes,Yes
+30,Female,Benfica,Premium,Monthly,49.9,No,Yes,3.4,3.8,4,4,11.8,Yes,No
+39,Female,Oeiras,Basic,Annual,21.16,No,Yes,2.9,2.1,5,4,6.2,Yes,No
+42,Female,Oeiras,Basic,Annual,21.16,No,Yes,10.5,0.9,75,3,10.5,Yes,Yes
+47,Male,Oeiras,Standard,Annual,29.66,No,Yes,3.5,2.1,6,3,12.1,Yes,No
+37,Female,Oeiras,Basic,Monthly,24.9,No,Yes,3.7,1.9,22,3,39.8,Yes,Yes
+42,Male,Parque das Nações,Premium,Annual,47.42,No,Yes,5.2,1.7,72,3,10.5,Yes,Yes
+46,Male,Oeiras,Standard,Annual,29.66,No,No,2.6,2.4,47,3,2.8,Yes,Yes
+40,Male,Oeiras,Premium,Monthly,49.9,No,No,6.0,3.0,20,4,15.4,Yes,No
+30,Male,Alvalade,Basic,Monthly,24.9,No,No,2.2,2.4,6,3,29.1,No,Yes
+44,Female,Almada,Standard,6-Month,32.11,No,No,0.8,2.4,0,3,4.2,No,No
+38,Male,Alvalade,Premium,6-Month,45.91,No,Yes,4.5,1.4,8,3,15.4,Yes,No
+34,Female,Alvalade,Basic,Monthly,24.9,No,Yes,5.0,1.4,29,4,9.6,Yes,Yes
+33,Female,Parque das Nações,Standard,6-Month,37.11,No,Yes,15.3,1.7,2,3,64.6,Yes,No
+42,Female,Oeiras,Basic,Monthly,24.9,No,No,4.3,1.9,6,4,25.4,Yes,Yes
+16,Male,Alvalade,Premium,Annual,42.42,No,Yes,6.5,2.4,7,4,2.1,Yes,No
+61,Female,Parque das Nações,Basic,Monthly,29.9,No,Yes,5.2,2.4,13,4,26.5,Yes,No
+32,Male,Parque das Nações,Standard,Annual,34.66,No,Yes,1.9,2.3,11,3,29.7,Yes,No
+33,Female,Oeiras,Premium,6-Month,45.91,No,Yes,5.3,1.5,37,2,3.1,Yes,Yes
+30,Female,Benfica,Standard,Monthly,34.9,No,No,3.4,0.7,39,1,13.0,Yes,Yes
+35,Female,Alvalade,Standard,6-Month,32.11,No,No,3.4,3.5,6,4,8.0,Yes,No
+53,Male,Alvalade,Premium,Annual,42.42,Yes,No,2.2,2.4,79,3,16.9,No,Yes
+33,Male,Almada,Basic,Monthly,24.9,No,No,2.0,2.3,49,4,31.4,Yes,Yes
+22,Male,Alvalade,Basic,6-Month,22.91,No,Yes,2.8,2.4,30,3,11.6,Yes,Yes
+28,Female,Alvalade,Basic,Monthly,24.9,No,Yes,2.4,2.0,23,4,2.5,Yes,Yes
+29,Male,Alvalade,Premium,Monthly,49.9,Yes,Yes,3.5,1.0,12,4,18.2,Yes,No
+47,Male,Benfica,Basic,Annual,21.16,No,No,4.0,0.3,32,2,10.7,Yes,Yes
+50,Male,Almada,Premium,Annual,42.42,No,No,3.4,2.4,9,2,5.7,Yes,No
+34,Male,Oeiras,Standard,Annual,29.66,No,Yes,2.0,3.3,18,3,12.4,Yes,No
+30,Female,Oeiras,Premium,Annual,42.42,Yes,Yes,2.1,2.0,27,3,40.0,Yes,No
+46,Male,Parque das Nações,Premium,Monthly,54.9,No,Yes,1.9,2.3,1,3,27.6,Yes,No
+53,Male,Oeiras,Standard,Monthly,34.9,No,Yes,2.7,1.7,3,3,2.4,Yes,No
+30,Female,Benfica,Standard,Monthly,34.9,No,Yes,2.3,2.3,51,3,10.0,No,No
+30,Male,Benfica,Basic,Monthly,24.9,No,No,7.6,3.1,3,5,6.3,Yes,No
+35,Male,Oeiras,Basic,Annual,21.16,No,Yes,1.6,2.7,42,4,20.1,Yes,No
+21,Female,Oeiras,Premium,Monthly,49.9,No,Yes,3.6,2.6,12,2,23.8,Yes,Yes
+35,Female,Almada,Standard,6-Month,32.11,No,No,3.5,2.6,3,3,15.3,Yes,No
+16,Male,Parque das Nações,Standard,Monthly,39.9,Yes,Yes,2.1,2.5,38,4,15.5,Yes,No
+23,Female,Benfica,Basic,Annual,21.16,No,No,2.9,2.1,1,4,3.0,Yes,Yes
+32,Female,Almada,Basic,Annual,21.16,No,No,3.8,3.6,0,4,33.7,Yes,No
+49,Male,Alvalade,Standard,6-Month,32.11,No,Yes,1.2,3.0,30,3,18.2,Yes,No
+35,Unknown,Oeiras,Standard,6-Month,32.11,Yes,No,1.4,1.5,52,3,15.6,Yes,Yes
+34,Male,Parque das Nações,Premium,Annual,47.42,Yes,No,2.4,1.9,53,3,36.8,Yes,Yes
+29,Male,Parque das Nações,Basic,Annual,26.16,No,Yes,1.1,2.9,2,4,10.6,Yes,No
+35,Female,Parque das Nações,Basic,6-Month,22.91,No,No,3.8,3.9,2,5,1.3,Yes,No
+47,Female,Parque das Nações,Premium,Annual,47.42,No,Yes,7.9,2.4,9,3,19.3,Yes,No
+16,Female,Alvalade,Standard,Monthly,34.9,Yes,Yes,4.9,4.0,2,3,29.1,Yes,No
+23,Female,Parque das Nações,Standard,6-Month,37.11,No,Yes,4.7,1.8,40,2,35.3,Yes,Yes
+27,Male,Oeiras,Basic,Monthly,24.9,No,No,3.4,0.9,2,4,60.3,Yes,Yes
+22,Male,Oeiras,Premium,Monthly,49.9,No,Yes,0.9,3.1,4,3,16.4,No,No
+39,Male,Benfica,Basic,Annual,21.16,No,No,3.4,2.2,12,4,10.8,Yes,No
+43,Male,Almada,Standard,Annual,29.66,No,Yes,1.2,3.0,10,2,16.0,Yes,No
+44,Female,Oeiras,Standard,Annual,29.66,No,Yes,3.4,3.7,6,3,14.3,Yes,No
+44,Male,Alvalade,Standard,Monthly,29.9,No,No,3.5,2.4,2,2,12.1,Yes,Yes
+19,Male,Alvalade,Standard,Annual,24.66,No,Yes,4.0,3.6,0,4,12.4,Yes,No
+32,Female,Benfica,Basic,Annual,16.16,No,No,3.2,2.6,26,3,12.0,Yes,Yes
+22,Male,Benfica,Basic,Monthly,24.9,Yes,No,3.2,2.1,20,3,12.4,No,Yes
+16,Male,Parque das Nações,Basic,Annual,26.16,No,No,0.7,1.7,0,3,69.0,No,Yes
+46,Female,Parque das Nações,Standard,Monthly,39.9,No,Yes,1.3,2.4,4,3,4.3,Yes,No
+31,Female,Parque das Nações,Basic,6-Month,27.91,No,Yes,1.9,1.9,17,3,0.9,Yes,Yes
+29,Male,Parque das Nações,Standard,Monthly,39.9,No,No,3.3,2.2,15,3,1.5,Yes,No
+33,Female,Parque das Nações,Standard,Annual,34.66,No,No,3.4,1.2,24,4,39.2,Yes,No
+27,Female,Parque das Nações,Basic,Annual,26.16,No,No,1.4,1.0,6,4,13.1,Yes,No
+26,Male,Alvalade,Basic,Monthly,24.9,No,No,3.6,3.6,1,5,37.3,Yes,No
+54,Female,Parque das Nações,Premium,Monthly,54.9,No,No,4.5,2.3,7,3,23.9,Yes,No
+32,Female,Parque das Nações,Basic,6-Month,27.91,No,Yes,1.5,1.7,17,2,12.5,Yes,No
+42,Female,Parque das Nações,Basic,Monthly,29.9,No,Yes,8.8,2.9,11,4,16.7,Yes,No
+23,Female,Alvalade,Basic,Annual,21.16,No,Yes,2.5,1.1,12,2,40.6,Yes,No
+32,Male,Oeiras,Basic,Monthly,24.9,No,No,5.7,2.4,1,5,1.6,Yes,No
+39,Male,Alvalade,Standard,Annual,29.66,No,Yes,4.9,2.3,11,3,3.7,Yes,No
+37,Male,Alvalade,Basic,Monthly,19.9,No,Yes,4.5,3.3,0,3,31.2,Yes,Yes
+40,Unknown,Parque das Nações,Standard,Annual,34.66,No,No,4.7,1.9,21,4,1.1,Yes,Yes
+31,Male,Almada,Basic,Annual,21.16,No,No,1.4,1.4,7,2,30.8,Yes,Yes
+32,Female,Parque das Nações,Basic,Annual,21.16,No,Yes,4.7,1.3,6,3,23.1,Yes,No
+48,Female,Almada,Basic,6-Month,22.91,No,No,15.8,1.2,14,2,18.0,Yes,Yes
+20,Male,Parque das Nações,Standard,Monthly,34.9,Yes,No,1.7,2.5,8,4,3.7,Yes,Yes
+40,Male,Oeiras,Standard,Annual,29.66,No,Yes,2.4,1.6,10,2,21.2,Yes,No
+16,Female,Almada,Basic,Annual,21.16,No,No,1.6,3.3,0,4,26.7,Yes,No
+27,Male,Benfica,Basic,Monthly,24.9,No,Yes,9.8,2.4,18,2,0.7,Yes,Yes
+37,Male,Alvalade,Premium,Annual,42.42,No,No,2.9,2.4,2,3,6.6,Yes,No
+43,Female,Alvalade,Standard,Monthly,34.9,No,Yes,5.2,2.6,1,4,7.1,Yes,No
+16,Female,Benfica,Basic,Monthly,24.9,Yes,No,3.4,3.3,3,4,15.4,Yes,No
+25,Male,Oeiras,Standard,Monthly,34.9,No,Yes,1.7,2.9,5,4,8.3,Yes,No
+25,Male,Parque das Nações,Basic,Monthly,29.9,No,No,1.8,3.9,1,3,13.6,No,No
+32,Male,Parque das Nações,Basic,6-Month,27.91,No,Yes,5.0,2.9,1,3,5.9,Yes,No
+29,Female,Almada,Basic,Annual,21.16,No,Yes,2.1,3.5,1,3,20.3,Yes,No
+35,Male,Almada,Basic,Monthly,24.9,No,No,3.3,3.4,11,4,11.3,Yes,No
+35,Male,Parque das Nações,Premium,Annual,47.42,Yes,No,6.2,2.3,14,4,5.9,Yes,No
+45,Male,Benfica,Premium,6-Month,45.91,Yes,No,4.1,4.0,2,4,3.4,Yes,No
+46,Female,Oeiras,Basic,6-Month,22.91,Yes,No,3.8,5.6,0,5,14.8,Yes,No
+51,Female,Alvalade,Standard,Monthly,34.9,No,Yes,7.0,1.7,24,3,14.9,Yes,No
+43,Female,Alvalade,Basic,Monthly,24.9,No,Yes,6.1,3.3,10,3,6.3,Yes,No
+33,Female,Benfica,Standard,6-Month,32.11,No,Yes,5.2,1.3,57,2,13.3,Yes,Yes
+28,Female,Almada,Basic,6-Month,22.91,No,Yes,2.6,1.7,32,4,17.3,Yes,No
+35,Female,Alvalade,Basic,Monthly,24.9,No,No,2.0,1.9,6,2,28.8,Yes,Yes
+28,Male,Alvalade,Basic,Monthly,24.9,No,No,3.4,1.0,13,2,22.4,Yes,Yes
+45,Male,Parque das Nações,Standard,6-Month,37.11,No,No,2.9,2.3,5,3,30.6,Yes,No
+33,Female,Alvalade,Basic,Annual,21.16,No,Yes,2.0,2.2,16,3,42.6,Yes,No
+25,Male,Alvalade,Standard,Monthly,34.9,No,Yes,3.8,3.1,10,3,5.2,Yes,No
+51,Female,Alvalade,Basic,Monthly,24.9,No,Yes,6.6,4.1,2,4,1.7,Yes,No
+36,Female,Alvalade,Basic,Annual,21.16,No,No,1.4,3.9,7,4,3.4,Yes,No
+38,Female,Almada,Basic,6-Month,22.91,No,No,1.5,2.1,34,3,3.4,Yes,Yes
+33,Male,Parque das Nações,Premium,Annual,47.42,No,No,4.3,2.4,6,5,0.4,Yes,No
+16,Female,Parque das Nações,Basic,Monthly,29.9,No,No,3.4,2.5,52,4,3.8,Yes,Yes
+44,Male,Oeiras,Premium,Annual,42.42,No,Yes,7.6,3.7,0,4,33.1,Yes,No
+35,Female,Parque das Nações,Basic,Monthly,29.9,No,Yes,6.1,0.7,2,4,4.4,Yes,Yes
+34,Male,Benfica,Standard,Monthly,29.9,No,No,3.7,2.9,4,4,45.7,Yes,No
+27,Male,Almada,Basic,Annual,21.16,No,Yes,3.4,1.3,11,3,14.8,No,No
+20,Male,Benfica,Standard,Annual,29.66,No,No,3.2,0.4,7,2,69.0,Yes,Yes
+49,Female,Almada,Standard,Monthly,34.9,No,Yes,7.3,2.6,0,3,27.8,Yes,No
+47,Male,Alvalade,Basic,6-Month,22.91,No,No,4.5,3.6,2,5,35.3,Yes,No
+40,Female,Benfica,Basic,Monthly,24.9,No,No,3.4,2.2,2,5,12.2,Yes,No
+31,Male,Oeiras,Basic,Monthly,24.9,No,No,4.2,2.8,4,4,5.7,Yes,No
+46,Male,Parque das Nações,Basic,Annual,26.16,No,No,3.7,1.7,24,3,9.0,Yes,No
+31,Male,Almada,Standard,Monthly,34.9,No,No,5.1,2.4,83,2,32.1,Yes,Yes
+41,Male,Benfica,Basic,Monthly,24.9,No,No,3.8,1.7,22,3,20.7,No,Yes
+44,Male,Benfica,Standard,Monthly,34.9,No,Yes,3.4,2.0,19,3,33.8,Yes,No
+29,Male,Alvalade,Standard,Monthly,34.9,No,No,8.2,2.2,5,3,37.9,Yes,Yes
+41,Male,Almada,Standard,6-Month,32.11,No,No,1.3,2.5,36,3,25.3,Yes,No
+40,Female,Almada,Premium,Annual,42.42,No,Yes,6.9,0.7,35,3,4.1,No,Yes
+42,Female,Almada,Basic,6-Month,22.91,No,Yes,2.0,1.7,26,1,13.3,Yes,Yes
+20,Female,Parque das Nações,Basic,Annual,21.16,Yes,No,3.5,2.5,15,4,4.5,Yes,No
+54,Male,Almada,Basic,Monthly,24.9,No,No,4.8,1.5,13,3,2.8,No,No
+29,Female,Benfica,Standard,Monthly,34.9,Yes,No,5.1,3.1,10,4,2.2,Yes,No
+35,Female,Alvalade,Basic,6-Month,22.91,No,Yes,6.3,1.6,22,3,4.8,Yes,Yes
+27,Male,Almada,Basic,6-Month,22.91,No,Yes,2.2,2.9,4,3,15.9,Yes,No
+35,Male,Oeiras,Basic,Monthly,24.9,No,No,3.4,2.9,8,4,42.0,Yes,Yes
+35,Female,Almada,Standard,Annual,24.66,No,No,2.0,3.0,4,3,35.5,Yes,No
+35,Male,Almada,Standard,Annual,29.66,No,No,3.8,1.0,1,1,26.1,Yes,Yes
+35,Male,Almada,Basic,Annual,21.16,No,Yes,5.1,1.2,14,2,3.4,Yes,No
+16,Male,Parque das Nações,Basic,Monthly,29.9,No,No,8.2,1.5,1,2,9.7,Yes,Yes
+30,Male,Alvalade,Basic,6-Month,22.91,No,No,6.3,1.8,38,4,4.8,Yes,No
+39,Male,Benfica,Basic,Monthly,24.9,No,Yes,1.9,3.3,21,4,57.9,Yes,No
+34,Male,Benfica,Basic,Annual,21.16,No,Yes,5.2,1.5,46,3,3.2,No,Yes
+50,Male,Alvalade,Premium,Annual,42.42,No,Yes,1.6,0.8,20,2,1.2,Yes,Yes
+41,Female,Alvalade,Basic,Annual,21.16,No,No,2.9,1.1,46,4,26.1,Yes,No
+26,Female,Oeiras,Basic,6-Month,22.91,No,Yes,3.4,3.8,0,5,8.3,Yes,No
+47,Female,Almada,Basic,Monthly,24.9,No,Yes,2.7,1.2,23,2,52.3,Yes,Yes
+44,Female,Benfica,Standard,Annual,29.66,No,Yes,3.6,2.1,8,4,35.3,Yes,No
+38,Female,Benfica,Standard,6-Month,32.11,No,Yes,4.8,2.7,17,3,12.2,Yes,No
+35,Male,Parque das Nações,Premium,Monthly,54.9,Yes,No,1.7,2.4,2,4,32.3,Yes,No
+44,Female,Almada,Standard,Monthly,34.9,No,Yes,3.5,3.6,2,2,37.6,Yes,No
+25,Female,Parque das Nações,Basic,Monthly,24.9,No,Yes,2.7,3.1,5,4,2.3,Yes,No
+37,Male,Parque das Nações,Basic,6-Month,27.91,No,No,2.6,2.0,6,4,10.8,Yes,No
+36,Male,Benfica,Basic,Annual,21.16,No,No,1.1,2.2,8,2,6.2,Yes,No
+35,Female,Parque das Nações,Basic,Annual,26.16,No,No,6.3,2.3,0,4,23.5,Yes,No
+52,Male,Oeiras,Basic,Annual,21.16,No,No,2.4,2.7,11,3,15.6,Yes,No
+28,Female,Parque das Nações,Basic,6-Month,27.91,No,No,3.4,2.6,3,5,26.9,Yes,No
+41,Male,Parque das Nações,Basic,Monthly,29.9,No,Yes,3.1,2.9,3,4,13.1,Yes,No
+20,Female,Almada,Standard,6-Month,32.11,No,No,5.5,1.7,4,4,2.9,Yes,No
+47,Male,Oeiras,Basic,Monthly,24.9,No,No,3.3,3.2,3,5,57.1,Yes,No
+23,Unknown,Alvalade,Standard,Monthly,34.9,No,Yes,3.9,2.4,1,5,7.8,Yes,No
+40,Female,Parque das Nações,Basic,Monthly,24.9,No,Yes,1.7,2.2,18,3,4.0,Yes,No
+20,Male,Almada,Standard,Monthly,34.9,No,Yes,2.0,2.5,11,3,17.3,Yes,Yes
+36,Male,Benfica,Standard,Annual,29.66,No,No,2.4,3.2,2,5,8.4,Yes,No
+44,Male,Almada,Premium,Annual,42.42,No,Yes,2.7,3.3,1,2,6.1,Yes,No
+29,Male,Parque das Nações,Basic,Monthly,29.9,No,No,4.1,1.9,5,5,26.5,Yes,No
+41,Female,Parque das Nações,Standard,Annual,29.66,No,Yes,6.5,1.8,36,3,18.2,Yes,Yes
+49,Female,Alvalade,Premium,6-Month,40.91,No,No,3.4,0.7,36,3,20.1,Yes,Yes
+36,Male,Oeiras,Standard,Monthly,34.9,No,Yes,1.4,2.7,8,3,5.5,Yes,Yes
+38,Female,Parque das Nações,Basic,6-Month,27.91,No,No,3.8,1.8,27,3,38.4,Yes,Yes
+42,Male,Benfica,Standard,6-Month,32.11,No,No,10.2,1.6,15,3,17.3,Yes,Yes
+25,Male,Alvalade,Basic,Annual,16.16,No,No,2.6,2.4,9,4,0.9,Yes,No
+40,Female,Oeiras,Basic,Annual,21.16,No,Yes,1.8,4.0,8,3,5.7,Yes,No
+36,Male,Oeiras,Standard,Monthly,34.9,No,No,2.1,2.7,23,3,8.2,Yes,Yes
+35,Female,Benfica,Standard,Monthly,34.9,No,Yes,3.1,2.9,3,4,23.1,Yes,No
+40,Male,Benfica,Standard,6-Month,32.11,No,No,1.8,2.4,9,5,6.9,Yes,No
+41,Male,Parque das Nações,Premium,Monthly,54.9,No,No,2.5,2.9,10,4,12.1,Yes,No
+36,Male,Almada,Premium,Monthly,49.9,Yes,No,1.5,3.8,2,3,18.8,Yes,No
+36,Male,Parque das Nações,Basic,6-Month,27.91,No,No,3.4,2.9,1,4,4.3,Yes,No
+48,Female,Oeiras,Basic,Monthly,19.9,No,No,8.2,3.3,2,5,5.3,Yes,Yes
+32,Female,Oeiras,Basic,Annual,21.16,No,No,2.9,1.2,12,2,18.2,Yes,No
+44,Male,Almada,Basic,Monthly,24.9,No,Yes,2.0,2.2,4,4,21.1,Yes,No
+29,Male,Oeiras,Basic,Annual,21.16,No,No,13.7,2.4,1,4,8.8,Yes,No
+34,Male,Parque das Nações,Basic,6-Month,27.91,No,Yes,4.8,2.1,8,3,3.8,Yes,No
+17,Female,Alvalade,Basic,Monthly,24.9,No,Yes,3.4,1.7,68,2,12.9,Yes,Yes
+33,Female,Oeiras,Basic,6-Month,22.91,No,No,12.2,1.2,19,2,6.5,Yes,Yes
+41,Male,Benfica,Basic,Annual,21.16,No,Yes,0.9,2.1,12,3,12.6,Yes,No
+44,Female,Alvalade,Basic,Monthly,24.9,No,No,1.4,1.6,3,2,4.2,Yes,Yes
+49,Male,Oeiras,Premium,Monthly,49.9,No,No,6.3,1.7,57,3,29.8,No,Yes
+36,Female,Benfica,Standard,Monthly,34.9,No,No,3.2,3.2,4,4,11.3,Yes,No
+42,Female,Alvalade,Standard,Monthly,29.9,No,No,3.5,2.4,3,4,39.5,Yes,Yes
+44,Female,Oeiras,Basic,Monthly,24.9,No,Yes,2.6,2.9,5,3,12.8,Yes,No
+16,Female,Oeiras,Basic,6-Month,17.91,No,Yes,3.4,2.1,38,2,14.7,Yes,Yes
+37,Male,Oeiras,Basic,6-Month,22.91,No,No,2.6,2.4,13,5,1.1,Yes,No
+39,Female,Parque das Nações,Basic,6-Month,27.91,No,Yes,1.6,2.4,47,3,5.9,Yes,Yes
+50,Female,Almada,Premium,Monthly,49.9,No,No,11.2,1.6,16,3,10.7,Yes,Yes
+27,Female,Parque das Nações,Basic,Monthly,29.9,No,No,3.9,2.6,0,4,8.6,Yes,No
+16,Female,Benfica,Standard,Annual,24.66,No,No,2.4,3.0,2,3,5.4,No,No
+28,Female,Benfica,Standard,Monthly,34.9,Yes,Yes,3.4,2.6,13,3,5.0,Yes,No
+38,Female,Oeiras,Basic,Monthly,24.9,No,Yes,3.4,1.2,11,2,6.1,Yes,Yes
+39,Male,Oeiras,Basic,6-Month,22.91,No,No,5.2,2.9,7,4,2.2,Yes,No
+37,Male,Almada,Basic,Annual,21.16,No,No,2.8,3.2,5,3,20.0,No,No
+36,Male,Benfica,Standard,6-Month,32.11,No,No,5.0,2.8,9,3,12.0,Yes,Yes
+33,Female,Benfica,Basic,6-Month,22.91,No,No,1.6,1.2,69,3,14.3,Yes,Yes
+26,Female,Oeiras,Standard,Monthly,34.9,No,No,2.0,1.1,6,2,24.0,Yes,Yes
+32,Female,Oeiras,Basic,6-Month,22.91,No,No,5.9,3.2,3,3,4.9,Yes,No
+47,Male,Oeiras,Standard,Monthly,34.9,No,Yes,4.5,2.3,7,3,12.3,Yes,No
+28,Female,Alvalade,Standard,6-Month,32.11,No,Yes,2.4,3.0,16,4,10.0,Yes,No
+24,Male,Oeiras,Basic,Annual,21.16,No,No,4.9,3.3,2,5,10.1,Yes,No
+41,Male,Oeiras,Premium,Monthly,49.9,No,Yes,5.1,3.1,6,4,44.9,Yes,No
+22,Female,Oeiras,Standard,6-Month,32.11,No,Yes,4.0,2.8,5,4,4.4,Yes,No
+33,Female,Oeiras,Standard,Annual,29.66,No,No,3.9,2.4,76,4,0.7,Yes,Yes
+28,Female,Benfica,Standard,6-Month,32.11,No,Yes,3.5,3.8,0,5,6.8,Yes,No
+44,Female,Alvalade,Standard,Annual,24.66,No,Yes,5.9,3.3,3,4,6.8,Yes,No
+22,Female,Almada,Basic,6-Month,22.91,No,No,1.1,3.3,0,4,14.1,Yes,No
+20,Male,Benfica,Standard,6-Month,32.11,No,Yes,9.5,2.4,1,4,33.6,Yes,No
+37,Female,Almada,Premium,Monthly,49.9,No,Yes,4.6,3.9,0,2,6.7,Yes,No
+19,Female,Alvalade,Standard,Annual,29.66,No,No,6.0,2.6,12,4,17.2,Yes,No
+16,Female,Alvalade,Basic,Monthly,24.9,No,Yes,1.5,3.3,10,4,19.5,Yes,No
+48,Male,Benfica,Basic,6-Month,22.91,No,No,4.1,1.3,19,2,9.9,Yes,Yes
+44,Male,Benfica,Premium,6-Month,45.91,No,Yes,4.3,2.5,10,3,4.1,Yes,No
+41,Female,Almada,Standard,Annual,29.66,No,Yes,7.3,4.3,3,4,25.5,Yes,No
+41,Female,Oeiras,Basic,Monthly,24.9,No,No,3.4,2.4,15,3,11.2,No,No
+58,Male,Parque das Nações,Basic,Monthly,29.9,No,No,2.5,1.9,2,3,45.1,Yes,No
+35,Male,Oeiras,Basic,Monthly,24.9,No,No,2.7,2.2,0,3,1.8,Yes,No
+35,Male,Oeiras,Basic,Monthly,24.9,No,No,2.1,2.4,4,3,20.7,Yes,Yes
+26,Male,Alvalade,Basic,Monthly,24.9,No,No,3.7,0.4,1,3,3.2,Yes,Yes
+22,Male,Alvalade,Standard,Annual,29.66,No,Yes,1.3,2.5,24,4,0.9,Yes,No
+46,Male,Almada,Premium,Monthly,44.9,No,Yes,3.6,2.8,1,2,0.2,Yes,Yes
+41,Female,Parque das Nações,Standard,Annual,34.66,No,No,3.4,2.8,9,4,0.3,Yes,Yes
+33,Female,Benfica,Basic,Annual,21.16,No,No,7.0,3.0,6,5,17.5,Yes,No
+55,Male,Oeiras,Premium,Monthly,49.9,Yes,Yes,8.2,3.3,5,5,5.7,Yes,No
+33,Female,Oeiras,Basic,Annual,21.16,Yes,No,3.3,3.2,0,3,1.5,No,No
+35,Male,Alvalade,Basic,6-Month,22.91,No,Yes,4.0,2.8,4,4,22.3,Yes,No
+63,Male,Parque das Nações,Basic,Monthly,29.9,No,Yes,3.8,3.9,0,5,7.2,Yes,No
+33,Male,Benfica,Premium,6-Month,45.91,No,Yes,4.9,2.0,6,3,4.6,Yes,Yes
+36,Female,Oeiras,Basic,6-Month,22.91,No,Yes,2.1,2.3,24,2,4.4,Yes,Yes
+31,Male,Benfica,Basic,Monthly,24.9,No,No,1.7,2.8,0,4,5.0,Yes,No
+51,Male,Almada,Basic,Monthly,24.9,Yes,No,5.2,2.9,14,4,9.7,Yes,No
+36,Male,Almada,Standard,Annual,29.66,No,No,3.6,1.9,2,2,7.8,Yes,Yes
+39,Female,Oeiras,Basic,Monthly,24.9,No,Yes,1.7,2.3,15,3,16.7,Yes,No
+45,Male,Oeiras,Basic,Monthly,24.9,No,Yes,2.8,2.1,81,3,4.3,No,Yes
+45,Male,Oeiras,Basic,6-Month,22.91,No,No,3.6,3.4,2,4,14.2,Yes,No
+42,Female,Benfica,Basic,Monthly,24.9,No,No,0.9,2.3,6,4,10.7,Yes,Yes
+39,Female,Benfica,Standard,Monthly,34.9,No,No,4.9,2.4,15,3,16.7,Yes,Yes
+16,Female,Alvalade,Standard,Monthly,34.9,No,Yes,6.9,2.0,27,4,7.7,Yes,Yes
+40,Female,Parque das Nações,Standard,Monthly,39.9,No,Yes,2.6,3.4,6,5,26.1,Yes,No
+37,Female,Alvalade,Standard,Monthly,34.9,No,No,5.5,2.7,6,4,42.7,Yes,Yes
+43,Female,Alvalade,Standard,Annual,29.66,No,Yes,2.5,2.7,5,3,28.4,Yes,No
+40,Female,Parque das Nações,Standard,Annual,34.66,No,Yes,2.1,1.3,19,3,0.4,Yes,Yes
+23,Female,Alvalade,Premium,Monthly,49.9,Yes,Yes,1.8,3.0,34,3,8.9,Yes,No
+24,Male,Parque das Nações,Premium,Monthly,54.9,No,Yes,1.1,2.0,19,3,10.9,Yes,No
+36,Female,Benfica,Standard,Monthly,34.9,No,No,6.2,2.2,4,3,2.1,Yes,No
+47,Female,Benfica,Standard,Monthly,34.9,No,Yes,1.0,2.4,2,2,2.5,Yes,No
+33,Female,Alvalade,Basic,Monthly,24.9,No,Yes,3.1,1.6,6,3,7.8,Yes,No
+55,Female,Alvalade,Premium,Monthly,44.9,No,Yes,8.3,2.1,5,4,34.3,Yes,No
+44,Male,Alvalade,Basic,Monthly,24.9,No,No,10.2,2.4,177,3,9.0,Yes,Yes
+40,Male,Alvalade,Standard,6-Month,32.11,Yes,No,1.7,3.1,7,5,46.6,Yes,No
+29,Male,Alvalade,Basic,Monthly,24.9,No,No,10.6,0.7,17,3,1.2,No,Yes
+55,Male,Oeiras,Standard,Monthly,34.9,No,No,1.8,2.4,0,3,10.2,No,No
+44,Female,Alvalade,Standard,6-Month,32.11,No,No,6.9,1.7,9,3,3.3,Yes,Yes
+25,Female,Almada,Basic,Monthly,24.9,No,No,3.4,0.4,28,2,3.6,Yes,Yes
+37,Male,Benfica,Premium,6-Month,45.91,No,No,2.5,2.0,0,4,14.0,Yes,No
+50,Female,Parque das Nações,Standard,6-Month,37.11,No,Yes,4.2,2.4,18,3,6.3,Yes,No
+43,Female,Alvalade,Basic,Annual,21.16,No,Yes,4.8,2.8,29,2,26.1,Yes,No
+48,Male,Alvalade,Standard,Monthly,34.9,No,Yes,1.5,2.5,46,4,16.9,Yes,No
+50,Male,Benfica,Premium,6-Month,45.91,Yes,No,1.9,4.0,2,5,36.0,Yes,No
+35,Female,Oeiras,Standard,Annual,29.66,No,No,3.7,0.7,51,3,18.5,No,Yes
+17,Female,Alvalade,Basic,Monthly,24.9,No,No,5.5,2.4,1,4,26.4,Yes,Yes
+43,Female,Parque das Nações,Standard,Annual,29.66,No,Yes,14.0,2.0,28,3,2.9,Yes,Yes
+31,Female,Benfica,Standard,Monthly,34.9,Yes,No,3.4,2.2,22,4,7.1,Yes,Yes
+29,Male,Almada,Basic,Monthly,24.9,No,Yes,1.4,2.4,15,2,15.9,Yes,Yes
+38,Female,Oeiras,Basic,Monthly,24.9,No,No,1.4,3.6,4,3,26.8,No,No
+28,Male,Oeiras,Standard,Monthly,34.9,No,Yes,4.9,3.2,10,3,2.7,Yes,No
+45,Male,Benfica,Basic,6-Month,22.91,No,No,3.7,0.4,47,3,46.9,Yes,Yes
+35,Male,Alvalade,Premium,Monthly,49.9,No,Yes,3.4,2.6,8,3,5.5,Yes,Yes
+35,Female,Alvalade,Standard,6-Month,32.11,No,Yes,1.6,1.7,0,4,12.4,Yes,No
+33,Male,Benfica,Basic,Annual,21.16,No,No,2.3,2.1,1,3,14.9,Yes,No
+43,Male,Oeiras,Premium,Monthly,49.9,No,No,4.0,1.5,5,3,19.9,Yes,Yes
+35,Female,Oeiras,Standard,Annual,29.66,No,Yes,2.0,4.0,4,4,9.7,Yes,No
+17,Male,Parque das Nações,Basic,Monthly,29.9,No,Yes,4.3,0.9,22,4,1.0,Yes,Yes
+37,Male,Parque das Nações,Standard,Annual,34.66,No,No,1.9,1.6,1,3,16.9,Yes,No
+16,Male,Alvalade,Basic,Monthly,19.9,No,No,2.7,2.0,10,3,31.8,Yes,Yes
+17,Male,Oeiras,Standard,6-Month,32.11,No,Yes,5.3,1.9,1,2,10.9,Yes,No
+47,Male,Alvalade,Standard,Annual,29.66,No,No,2.1,1.8,22,3,30.9,No,No
+32,Female,Almada,Standard,Monthly,34.9,No,Yes,2.6,1.7,27,3,10.4,No,Yes
+22,Female,Oeiras,Standard,Monthly,34.9,Yes,Yes,2.3,3.7,5,3,4.0,Yes,No
+33,Female,Oeiras,Basic,Monthly,19.9,Yes,No,3.7,2.7,14,4,21.5,Yes,No
+44,Female,Almada,Standard,Monthly,34.9,No,Yes,1.7,2.5,5,3,25.3,Yes,No
+57,Male,Alvalade,Basic,Monthly,24.9,No,Yes,13.9,1.9,39,3,29.7,Yes,Yes
+31,Male,Oeiras,Basic,Annual,21.16,No,No,0.9,4.7,2,3,4.5,No,No
+34,Female,Parque das Nações,Basic,Annual,26.16,No,Yes,2.3,2.6,3,4,18.2,Yes,No
+21,Male,Oeiras,Standard,Annual,29.66,Yes,Yes,1.3,2.6,19,4,8.2,Yes,No
+29,Male,Parque das Nações,Premium,Monthly,49.9,Yes,Yes,1.5,3.7,1,4,11.2,Yes,No
+25,Female,Alvalade,Basic,6-Month,22.91,No,Yes,1.0,3.7,6,4,14.8,Yes,No
+28,Male,Benfica,Standard,Monthly,34.9,No,Yes,4.5,1.7,11,2,15.0,Yes,Yes
+46,Female,Parque das Nações,Premium,Monthly,54.9,Yes,Yes,2.1,1.7,56,3,4.3,No,No
+37,Male,Alvalade,Basic,6-Month,22.91,No,Yes,3.8,2.5,30,3,14.9,No,Yes
+51,Female,Parque das Nações,Standard,6-Month,37.11,No,Yes,3.0,2.4,10,2,9.7,Yes,No
+49,Female,Almada,Premium,Monthly,49.9,Yes,Yes,2.3,1.8,1,1,17.3,Yes,Yes
+37,Female,Almada,Basic,Monthly,24.9,No,Yes,1.5,3.1,20,3,9.8,Yes,No
+34,Male,Oeiras,Basic,Monthly,19.9,No,No,3.4,2.3,4,3,1.2,Yes,Yes
+35,Male,Almada,Standard,Annual,29.66,No,Yes,3.6,3.0,12,3,5.2,Yes,No
+41,Male,Alvalade,Basic,Monthly,24.9,No,Yes,1.5,2.4,1,4,40.7,Yes,No
+30,Female,Alvalade,Standard,Annual,29.66,Yes,Yes,9.0,1.5,2,4,35.1,Yes,No
+34,Female,Oeiras,Premium,Annual,42.42,No,Yes,5.7,2.3,21,4,6.2,Yes,No
+38,Female,Alvalade,Premium,Monthly,49.9,No,Yes,1.6,1.0,23,3,26.4,Yes,Yes
+34,Male,Oeiras,Standard,Monthly,29.9,No,No,3.1,3.7,0,4,6.7,Yes,No
+42,Female,Alvalade,Premium,Annual,42.42,Yes,Yes,2.1,3.4,13,4,32.8,Yes,No
+41,Male,Alvalade,Premium,Annual,42.42,Yes,No,3.4,3.1,6,4,35.8,Yes,No
+39,Male,Alvalade,Premium,Monthly,49.9,Yes,No,3.0,3.8,2,5,47.8,Yes,No
+43,Female,Benfica,Standard,Annual,29.66,No,Yes,3.0,2.8,2,4,69.0,Yes,No
+31,Male,Oeiras,Basic,Monthly,24.9,No,Yes,2.0,3.8,4,3,6.9,No,No
+46,Female,Alvalade,Standard,Annual,29.66,No,No,4.3,1.8,3,4,5.2,Yes,No
+38,Male,Alvalade,Basic,6-Month,22.91,No,No,8.9,0.7,14,3,14.7,Yes,Yes
+40,Male,Almada,Standard,Annual,29.66,No,Yes,3.1,2.9,8,2,3.6,Yes,No
+26,Male,Benfica,Standard,Annual,29.66,No,No,1.4,2.7,3,4,8.2,Yes,No
+39,Female,Oeiras,Basic,Monthly,24.9,No,No,1.9,2.6,1,5,18.6,Yes,No
+23,Female,Parque das Nações,Basic,Annual,26.16,No,No,3.4,2.0,9,4,17.0,Yes,No
+17,Male,Almada,Basic,Annual,21.16,No,No,4.9,3.3,8,4,16.4,Yes,No
+42,Male,Parque das Nações,Standard,Monthly,34.9,No,Yes,4.4,4.3,2,5,14.0,Yes,No
+45,Female,Alvalade,Premium,Monthly,49.9,No,No,11.2,1.3,18,2,4.0,Yes,Yes
+35,Female,Alvalade,Premium,6-Month,45.91,No,Yes,2.4,4.6,1,4,4.1,Yes,No
+39,Male,Alvalade,Standard,Monthly,34.9,Yes,Yes,1.4,2.9,13,2,2.4,Yes,No
+16,Male,Parque das Nações,Basic,Annual,26.16,No,Yes,11.2,3.4,7,5,17.4,Yes,No
+45,Female,Almada,Standard,Annual,29.66,No,No,3.1,2.6,12,2,8.3,Yes,No
+53,Female,Alvalade,Basic,Monthly,24.9,No,No,2.4,1.6,4,4,7.9,Yes,Yes
+43,Female,Benfica,Basic,6-Month,22.91,No,No,1.9,1.6,20,3,24.0,No,No
+37,Male,Oeiras,Premium,Monthly,49.9,Yes,Yes,9.4,3.3,30,3,10.1,Yes,No
+37,Female,Alvalade,Premium,Monthly,49.9,Yes,Yes,1.5,2.4,14,3,21.4,Yes,No
+64,Male,Oeiras,Standard,Annual,29.66,No,No,2.0,3.2,5,3,6.5,Yes,No
+22,Female,Almada,Basic,6-Month,22.91,No,No,8.8,1.5,11,3,24.0,Yes,No
+27,Female,Parque das Nações,Standard,Monthly,39.9,No,No,3.1,2.8,15,4,5.7,Yes,No
+41,Male,Almada,Premium,6-Month,45.91,No,No,1.6,2.4,27,3,3.6,Yes,No
+45,Male,Almada,Basic,Annual,21.16,No,No,1.7,2.4,2,3,2.0,Yes,No
+28,Male,Oeiras,Standard,Annual,29.66,Yes,Yes,2.4,4.1,6,3,46.6,Yes,No
+28,Female,Parque das Nações,Basic,Annual,26.16,No,Yes,3.8,1.7,41,2,23.1,Yes,Yes
+35,Male,Oeiras,Standard,6-Month,32.11,Yes,Yes,2.2,2.6,5,2,3.3,Yes,No
+22,Female,Almada,Basic,6-Month,17.91,No,No,2.8,1.9,2,3,27.5,No,No
+36,Female,Almada,Standard,Annual,29.66,No,Yes,3.4,3.1,4,3,8.0,Yes,No
+47,Unknown,Alvalade,Basic,Annual,21.16,No,Yes,1.9,3.1,0,3,17.8,Yes,No
+26,Female,Parque das Nações,Basic,Monthly,29.9,No,No,3.2,2.9,2,3,41.0,Yes,Yes
+28,Male,Alvalade,Standard,6-Month,32.11,No,Yes,4.0,2.3,7,3,8.8,Yes,No
+21,Male,Benfica,Standard,Monthly,34.9,Yes,Yes,7.5,3.2,5,4,1.6,Yes,No
+44,Male,Parque das Nações,Premium,6-Month,50.91,No,No,1.4,2.7,3,4,10.8,Yes,No
+35,Male,Alvalade,Standard,6-Month,32.11,No,No,9.9,0.9,5,3,2.6,No,Yes
+55,Female,Almada,Basic,Monthly,24.9,No,No,5.8,1.4,16,2,4.3,Yes,Yes
+39,Male,Almada,Premium,6-Month,45.91,No,Yes,7.8,2.8,1,2,11.4,Yes,No
+28,Female,Alvalade,Standard,Monthly,34.9,No,No,3.4,2.6,1,3,13.7,Yes,No
+16,Male,Alvalade,Basic,Monthly,24.9,No,No,3.4,2.6,0,5,0.2,Yes,No
+20,Female,Alvalade,Basic,Annual,21.16,No,No,3.4,2.5,5,1,3.5,Yes,Yes
+26,Male,Benfica,Basic,Monthly,24.9,No,No,1.6,2.7,50,3,30.8,Yes,Yes
+33,Male,Parque das Nações,Basic,6-Month,27.91,No,No,6.1,2.4,10,2,19.8,Yes,Yes
+21,Female,Oeiras,Basic,Annual,21.16,No,Yes,1.7,2.4,81,3,9.9,Yes,No
+41,Female,Parque das Nações,Basic,6-Month,22.91,No,Yes,4.7,1.6,21,2,20.3,Yes,Yes
+36,Female,Almada,Standard,Annual,29.66,No,No,3.1,2.6,4,3,1.0,No,No
+26,Unknown,Parque das Nações,Basic,6-Month,27.91,No,Yes,5.3,3.4,2,3,0.9,Yes,No
+30,Female,Almada,Basic,6-Month,22.91,No,Yes,1.8,0.6,60,3,2.8,No,Yes
+23,Female,Parque das Nações,Premium,6-Month,50.91,No,No,2.5,1.2,6,3,16.1,No,No
+35,Female,Parque das Nações,Standard,Annual,34.66,No,No,3.5,1.4,4,2,23.2,Yes,No
+32,Unknown,Alvalade,Premium,Monthly,44.9,Yes,Yes,3.4,3.4,6,3,15.4,Yes,No
+39,Female,Oeiras,Basic,6-Month,22.91,No,Yes,3.3,1.8,63,2,11.3,Yes,Yes
+34,Male,Almada,Standard,Annual,29.66,No,No,3.4,2.2,4,3,4.1,Yes,No
+49,Male,Alvalade,Standard,Monthly,29.9,No,Yes,4.9,3.1,28,4,19.6,Yes,No
+39,Male,Benfica,Standard,Annual,29.66,No,Yes,3.1,1.9,28,3,32.7,Yes,Yes
+26,Female,Oeiras,Standard,Annual,29.66,No,No,5.1,2.4,2,3,32.5,Yes,No
+26,Female,Alvalade,Premium,6-Month,40.91,No,Yes,4.4,3.4,1,5,69.0,Yes,No
+28,Male,Parque das Nações,Basic,Monthly,29.9,No,No,4.9,1.8,31,3,47.2,Yes,Yes
+23,Male,Oeiras,Basic,Annual,21.16,No,No,1.8,1.8,3,3,51.1,No,No
+47,Female,Oeiras,Premium,Annual,42.42,Yes,No,4.7,0.4,13,1,18.9,Yes,No
+31,Female,Benfica,Basic,Annual,21.16,Yes,Yes,6.9,2.5,14,4,7.3,Yes,No
+26,Female,Benfica,Standard,Annual,29.66,Yes,Yes,6.0,3.6,15,4,21.1,Yes,No
+21,Female,Parque das Nações,Standard,Annual,34.66,No,Yes,4.4,4.7,5,4,20.8,Yes,No
+40,Female,Benfica,Standard,Monthly,34.9,No,No,6.2,2.5,21,4,13.3,Yes,No
+33,Female,Alvalade,Standard,Monthly,34.9,No,Yes,2.6,3.1,4,4,21.8,Yes,No
+25,Female,Alvalade,Standard,6-Month,32.11,No,Yes,4.8,2.4,6,3,28.0,Yes,No
+47,Male,Benfica,Premium,6-Month,45.91,No,No,4.4,2.8,13,3,10.3,Yes,No
+17,Male,Benfica,Standard,Annual,29.66,No,No,5.0,2.4,9,3,49.0,Yes,No
+27,Male,Oeiras,Standard,Annual,29.66,No,No,4.2,2.3,1,2,41.8,Yes,No
+29,Male,Benfica,Basic,Monthly,24.9,No,No,2.4,3.5,2,5,10.8,Yes,No
+38,Male,Alvalade,Basic,Annual,21.16,No,No,3.8,2.3,1,5,41.3,Yes,No
+29,Male,Almada,Standard,Monthly,34.9,No,Yes,2.7,2.8,6,2,5.4,Yes,No
+24,Female,Oeiras,Basic,Annual,21.16,No,Yes,9.1,2.6,9,3,45.4,Yes,No
+50,Male,Parque das Nações,Standard,Annual,34.66,No,Yes,4.4,3.3,5,4,3.6,Yes,No
+27,Male,Benfica,Standard,Annual,29.66,No,Yes,2.6,5.0,0,4,39.9,Yes,No
+27,Male,Almada,Standard,Annual,29.66,No,No,9.4,1.9,59,4,22.0,Yes,Yes
+42,Female,Almada,Standard,Annual,29.66,No,Yes,4.3,2.7,1,3,10.4,Yes,No
+46,Female,Benfica,Standard,6-Month,32.11,No,Yes,3.3,2.3,12,3,7.9,No,No
+38,Female,Parque das Nações,Basic,6-Month,27.91,No,Yes,4.2,4.1,7,3,5.4,Yes,No
+40,Male,Parque das Nações,Basic,Monthly,29.9,No,No,6.5,1.8,6,3,19.4,Yes,Yes
+49,Female,Alvalade,Basic,Annual,16.16,No,Yes,1.4,1.6,55,3,14.8,No,Yes
+36,Female,Alvalade,Standard,Annual,29.66,Yes,No,5.4,1.3,2,4,29.8,Yes,No
+29,Male,Alvalade,Standard,6-Month,32.11,No,No,2.9,1.3,38,3,6.0,Yes,Yes
+49,Male,Parque das Nações,Standard,Monthly,39.9,No,Yes,1.7,3.8,5,2,17.6,Yes,No
+43,Female,Parque das Nações,Basic,6-Month,27.91,No,Yes,3.0,1.5,96,4,20.1,Yes,Yes
+35,Female,Oeiras,Premium,Annual,42.42,No,Yes,2.4,2.7,3,2,10.9,Yes,No
+37,Female,Oeiras,Standard,Monthly,34.9,No,Yes,1.8,2.2,68,3,36.4,No,No
+24,Male,Almada,Standard,Monthly,34.9,No,Yes,3.3,4.2,2,5,1.3,Yes,No
+45,Male,Parque das Nações,Basic,Monthly,29.9,No,No,2.1,1.4,2,3,22.0,No,Yes
+40,Male,Almada,Premium,Monthly,49.9,No,Yes,3.4,3.1,2,3,3.0,Yes,No
+23,Female,Almada,Standard,Monthly,34.9,No,Yes,4.5,2.6,21,3,13.6,Yes,No
+46,Female,Oeiras,Standard,Annual,29.66,No,Yes,8.5,1.0,46,4,16.2,Yes,Yes
+61,Female,Parque das Nações,Standard,Annual,34.66,No,No,2.9,2.4,13,3,15.8,Yes,No
+29,Female,Benfica,Basic,Monthly,24.9,No,No,3.4,1.0,85,3,31.0,Yes,Yes
+20,Female,Alvalade,Standard,Monthly,34.9,No,Yes,2.7,4.1,1,3,2.4,No,No
+41,Male,Parque das Nações,Basic,6-Month,22.91,No,No,4.3,1.3,7,3,3.2,Yes,Yes
+23,Female,Benfica,Premium,Annual,37.42,No,Yes,2.5,2.3,8,3,2.1,Yes,Yes
+52,Male,Parque das Nações,Premium,Annual,47.42,Yes,Yes,1.7,2.9,5,3,20.2,Yes,No
+16,Male,Almada,Basic,6-Month,22.91,No,Yes,4.8,3.4,1,3,24.4,Yes,No
+36,Female,Alvalade,Basic,Monthly,24.9,No,No,2.0,1.1,23,3,27.2,No,Yes
+50,Male,Benfica,Premium,Monthly,49.9,Yes,Yes,3.3,1.4,21,3,5.7,Yes,Yes
+34,Female,Alvalade,Basic,Monthly,24.9,No,No,4.7,2.5,1,3,13.4,Yes,No
+43,Female,Alvalade,Basic,Monthly,24.9,No,No,1.8,2.3,3,2,4.3,Yes,Yes
+33,Female,Almada,Standard,Monthly,34.9,No,No,5.7,0.4,1,2,1.8,Yes,Yes
+39,Female,Benfica,Standard,6-Month,32.11,No,Yes,2.1,3.5,4,4,26.7,Yes,No
+29,Female,Parque das Nações,Basic,Annual,26.16,No,Yes,4.5,2.5,26,4,16.1,Yes,No
+44,Male,Oeiras,Basic,Monthly,24.9,No,Yes,3.8,2.4,4,3,14.3,Yes,No
+63,Female,Almada,Premium,Annual,42.42,No,Yes,2.5,2.3,1,3,25.0,Yes,No
+34,Male,Benfica,Basic,Monthly,24.9,No,Yes,3.8,2.7,21,3,0.2,Yes,Yes
+21,Male,Almada,Standard,Annual,29.66,No,No,3.2,3.1,1,3,35.8,Yes,No
+27,Female,Benfica,Basic,Monthly,19.9,No,No,6.5,2.4,5,3,2.9,Yes,Yes
+35,Female,Benfica,Standard,6-Month,32.11,No,Yes,5.0,1.9,39,3,17.6,No,No
+42,Male,Parque das Nações,Basic,6-Month,27.91,No,Yes,3.6,3.4,3,3,15.2,Yes,No
+28,Male,Almada,Standard,Monthly,34.9,No,Yes,1.5,2.9,11,3,39.2,Yes,No
+38,Female,Parque das Nações,Basic,6-Month,27.91,No,No,2.5,1.3,14,4,12.3,Yes,No
+24,Male,Benfica,Basic,6-Month,22.91,No,No,3.6,2.8,39,3,38.6,Yes,Yes
+30,Male,Alvalade,Premium,Monthly,49.9,No,Yes,2.0,1.9,10,3,12.3,Yes,No
+17,Male,Oeiras,Basic,Annual,21.16,No,No,1.8,1.3,19,3,31.3,No,No
+27,Female,Benfica,Standard,Monthly,34.9,No,No,4.4,0.5,9,3,18.1,Yes,Yes
+24,Male,Oeiras,Standard,Annual,29.66,No,No,4.7,1.0,22,2,8.2,Yes,Yes
+44,Female,Benfica,Basic,Annual,21.16,No,Yes,2.5,3.5,2,5,23.0,Yes,No
+36,Female,Oeiras,Standard,Monthly,34.9,No,No,22.2,1.8,6,4,42.0,Yes,Yes
+29,Female,Benfica,Premium,Annual,42.42,Yes,No,7.1,3.4,2,4,10.3,Yes,No
+23,Female,Alvalade,Standard,Annual,29.66,No,Yes,5.1,2.3,3,3,11.7,Yes,No
+34,Male,Almada,Basic,6-Month,22.91,No,Yes,2.8,1.5,28,3,2.2,Yes,No
+40,Female,Benfica,Basic,Annual,21.16,No,Yes,1.0,3.0,2,3,28.6,Yes,No
+18,Female,Almada,Basic,Monthly,24.9,No,No,3.4,0.8,60,1,20.9,Yes,Yes
+16,Female,Benfica,Basic,Monthly,24.9,No,Yes,0.9,1.6,23,3,14.6,No,No
+46,Female,Alvalade,Premium,Annual,37.42,No,Yes,2.1,2.4,12,3,12.3,No,Yes
+37,Female,Oeiras,Standard,6-Month,32.11,Yes,Yes,1.4,2.1,4,4,43.2,Yes,No
+28,Male,Oeiras,Standard,Monthly,34.9,No,Yes,3.4,4.1,7,4,37.5,Yes,No
+41,Male,Almada,Premium,Annual,42.42,No,No,1.6,1.4,46,2,27.5,Yes,Yes
+35,Male,Benfica,Standard,Monthly,34.9,Yes,No,11.4,3.3,5,4,19.1,Yes,No
+51,Male,Alvalade,Basic,Monthly,24.9,No,No,4.0,1.7,21,3,20.7,Yes,No
+28,Male,Benfica,Basic,Monthly,24.9,No,No,2.5,2.2,142,2,14.9,Yes,Yes
+43,Male,Alvalade,Standard,6-Month,32.11,No,No,3.1,2.9,2,3,5.3,Yes,No
+25,Female,Almada,Basic,Annual,16.16,No,No,4.1,1.9,11,3,9.5,Yes,Yes
+51,Male,Parque das Nações,Standard,Monthly,39.9,No,Yes,2.2,3.3,13,4,23.8,Yes,No
+38,Female,Oeiras,Premium,Monthly,49.9,No,Yes,5.5,4.2,0,4,2.9,Yes,No
+52,Male,Benfica,Basic,Annual,21.16,No,No,5.5,2.8,22,3,9.6,Yes,Yes
+18,Female,Oeiras,Basic,6-Month,22.91,No,No,2.2,2.9,4,2,12.3,Yes,No
+37,Female,Alvalade,Basic,Annual,21.16,Yes,No,1.3,2.8,12,5,11.5,Yes,No
+45,Female,Parque das Nações,Standard,Monthly,39.9,No,No,3.2,1.3,15,4,20.5,Yes,Yes
+40,Male,Alvalade,Standard,Annual,29.66,No,Yes,13.4,2.4,11,4,47.7,Yes,No
+24,Male,Alvalade,Standard,Annual,29.66,No,Yes,7.1,2.3,15,3,20.6,Yes,No
+48,Female,Oeiras,Premium,6-Month,45.91,No,Yes,2.6,2.4,25,4,1.7,Yes,No
+25,Male,Alvalade,Basic,6-Month,22.91,No,No,3.0,2.6,38,3,11.4,Yes,No
+28,Female,Almada,Basic,Monthly,24.9,No,Yes,4.5,3.4,1,3,42.0,Yes,No
+49,Male,Alvalade,Standard,6-Month,32.11,Yes,No,4.9,0.5,87,3,15.7,Yes,No
+38,Male,Parque das Nações,Basic,6-Month,22.91,No,Yes,1.5,2.9,0,4,7.0,Yes,No
+26,Male,Benfica,Basic,Annual,16.16,No,No,4.8,1.1,15,4,34.8,Yes,No
+40,Female,Oeiras,Standard,Annual,29.66,Yes,Yes,4.5,4.1,1,5,22.1,Yes,No
+52,Male,Benfica,Basic,Monthly,24.9,Yes,Yes,3.4,3.0,6,3,1.6,Yes,No
+51,Male,Oeiras,Premium,Annual,42.42,No,Yes,1.2,4.8,1,4,19.1,Yes,No
+47,Male,Almada,Standard,Monthly,34.9,No,Yes,2.6,4.0,2,5,7.3,Yes,No
+45,Male,Oeiras,Standard,Annual,29.66,No,Yes,3.4,3.4,6,3,27.4,Yes,No
+34,Male,Oeiras,Standard,6-Month,32.11,No,No,2.7,2.3,12,3,23.1,Yes,Yes
+45,Female,Alvalade,Standard,Annual,29.66,No,Yes,4.5,2.9,1,3,0.2,Yes,No
+45,Male,Alvalade,Basic,Monthly,24.9,No,Yes,1.3,3.6,7,3,3.4,Yes,No
+40,Female,Oeiras,Premium,Annual,42.42,No,Yes,5.8,3.5,7,3,0.3,Yes,No
+60,Female,Parque das Nações,Standard,Monthly,34.9,No,No,5.2,2.3,0,4,41.0,Yes,No
+31,Female,Oeiras,Standard,6-Month,32.11,No,No,5.1,1.6,15,2,4.0,Yes,Yes
+46,Male,Parque das Nações,Basic,Annual,26.16,No,No,7.3,2.3,2,4,12.8,Yes,No
+34,Female,Benfica,Basic,Annual,21.16,No,Yes,4.8,1.6,2,3,24.7,Yes,No
+48,Female,Parque das Nações,Premium,Monthly,54.9,No,Yes,1.9,2.1,10,4,27.3,Yes,No
+20,Male,Parque das Nações,Basic,Annual,26.16,No,Yes,4.5,3.9,1,4,6.7,Yes,No
+16,Male,Benfica,Premium,Annual,42.42,Yes,Yes,3.7,1.8,11,3,22.2,Yes,No
+47,Male,Parque das Nações,Standard,6-Month,37.11,No,Yes,1.6,3.1,1,4,22.6,Yes,No
+44,Female,Parque das Nações,Basic,Annual,26.16,No,Yes,2.5,4.0,2,3,6.4,Yes,No
+43,Male,Almada,Premium,6-Month,45.91,Yes,No,4.1,2.6,8,2,29.7,Yes,No
+49,Female,Parque das Nações,Standard,Monthly,39.9,Yes,No,1.8,3.3,6,4,9.6,Yes,No
+33,Male,Benfica,Standard,6-Month,27.11,No,No,2.2,1.5,18,3,6.2,Yes,No
+28,Male,Oeiras,Basic,Annual,21.16,No,No,5.3,1.9,37,3,3.9,Yes,Yes
+23,Male,Almada,Standard,Annual,29.66,No,Yes,1.7,3.7,1,3,13.0,Yes,No
+31,Male,Alvalade,Basic,6-Month,22.91,No,Yes,1.9,3.0,2,3,51.2,Yes,No
+41,Male,Benfica,Basic,Monthly,24.9,No,No,4.1,2.1,5,4,21.5,Yes,No
+38,Male,Parque das Nações,Standard,Monthly,39.9,No,Yes,4.9,2.5,5,2,4.7,Yes,Yes
+41,Female,Oeiras,Standard,Monthly,29.9,No,Yes,6.5,3.2,1,3,6.6,No,No
+21,Female,Oeiras,Basic,6-Month,22.91,No,Yes,8.6,3.3,5,4,10.1,Yes,No
+40,Male,Oeiras,Standard,Monthly,34.9,No,No,2.7,2.5,23,4,36.4,Yes,Yes
+27,Female,Parque das Nações,Standard,Annual,34.66,No,Yes,3.4,1.5,22,2,2.7,Yes,Yes
+33,Male,Oeiras,Standard,6-Month,32.11,No,No,5.8,1.8,10,4,36.1,Yes,Yes
+32,Female,Parque das Nações,Basic,6-Month,27.91,Yes,No,5.0,0.0,8,2,8.8,Yes,Yes
+47,Male,Alvalade,Basic,Annual,21.16,No,Yes,3.0,3.3,0,3,3.4,Yes,No
+37,Male,Benfica,Standard,Monthly,34.9,No,No,2.6,4.0,2,3,10.9,Yes,No
+40,Male,Alvalade,Basic,Monthly,24.9,No,No,11.0,2.0,0,4,3.7,Yes,Yes
+35,Male,Benfica,Standard,Monthly,34.9,Yes,Yes,5.7,3.7,2,4,69.0,Yes,No
+44,Male,Almada,Basic,Monthly,24.9,No,Yes,3.4,2.7,2,2,7.7,Yes,No
+43,Female,Alvalade,Premium,Annual,42.42,No,No,5.0,1.8,24,4,16.4,Yes,No
+41,Male,Almada,Premium,6-Month,45.91,No,Yes,5.6,2.9,2,2,15.2,Yes,No
+28,Female,Alvalade,Standard,6-Month,32.11,No,No,3.3,3.6,3,4,29.4,Yes,No
+18,Female,Benfica,Standard,Monthly,34.9,No,Yes,1.2,2.4,22,3,16.1,Yes,Yes
+46,Male,Oeiras,Standard,Monthly,34.9,No,Yes,3.3,2.7,7,3,4.4,Yes,No
+34,Female,Alvalade,Basic,Annual,21.16,No,No,11.6,2.0,21,3,12.9,Yes,Yes
+31,Male,Parque das Nações,Standard,Monthly,39.9,Yes,No,2.0,2.9,25,3,26.2,Yes,No
+35,Female,Parque das Nações,Standard,Annual,34.66,No,Yes,6.3,3.5,11,3,39.1,Yes,No
+25,Female,Almada,Standard,6-Month,32.11,No,Yes,4.4,3.0,7,2,50.3,Yes,No
+35,Male,Oeiras,Standard,Monthly,34.9,No,Yes,6.3,2.4,3,3,31.1,Yes,Yes
+40,Female,Alvalade,Standard,Monthly,34.9,Yes,Yes,6.5,2.3,18,4,9.9,Yes,No
+39,Female,Parque das Nações,Basic,Monthly,29.9,No,No,4.1,1.6,6,4,31.6,Yes,No
+46,Male,Parque das Nações,Standard,Monthly,39.9,No,Yes,2.7,1.8,49,3,10.5,Yes,Yes
+43,Female,Benfica,Standard,6-Month,32.11,No,No,3.1,1.9,14,2,8.5,Yes,No
+16,Female,Alvalade,Basic,Monthly,24.9,Yes,Yes,6.2,2.4,14,4,8.6,Yes,No
+46,Male,Parque das Nações,Basic,Monthly,29.9,No,Yes,4.6,1.1,17,3,17.6,Yes,No
+47,Male,Almada,Standard,Monthly,34.9,Yes,No,2.0,2.4,1,3,23.3,Yes,No
+28,Female,Parque das Nações,Basic,Annual,26.16,No,Yes,4.5,1.0,37,3,13.9,Yes,Yes
+39,Female,Benfica,Basic,6-Month,22.91,No,No,3.2,2.4,2,4,5.1,Yes,No
+21,Male,Parque das Nações,Basic,Monthly,29.9,No,Yes,5.0,0.9,26,3,33.2,Yes,Yes
+52,Female,Parque das Nações,Basic,Monthly,29.9,No,No,6.1,2.3,3,3,9.3,Yes,No
+48,Male,Oeiras,Basic,Monthly,24.9,No,No,4.8,2.2,45,4,34.0,Yes,Yes
+28,Unknown,Benfica,Standard,6-Month,32.11,No,Yes,6.8,1.9,46,4,1.2,Yes,No
+41,Female,Oeiras,Standard,Monthly,34.9,No,Yes,1.9,2.6,40,3,4.6,Yes,No
+34,Female,Benfica,Standard,Monthly,34.9,No,Yes,2.0,4.4,0,4,8.2,Yes,No
+47,Female,Almada,Basic,Monthly,24.9,No,Yes,1.9,4.0,8,3,1.6,Yes,Yes
+49,Unknown,Benfica,Standard,6-Month,32.11,No,No,3.5,1.8,1,5,19.3,Yes,No
+40,Male,Alvalade,Basic,Monthly,24.9,No,No,3.9,3.1,19,3,3.3,Yes,No
+35,Female,Almada,Basic,Monthly,24.9,No,Yes,4.2,1.6,38,3,10.4,Yes,Yes
+35,Female,Benfica,Basic,Monthly,24.9,No,No,3.4,1.5,10,2,2.2,Yes,Yes
+41,Female,Benfica,Premium,Monthly,49.9,No,No,4.5,3.5,0,5,15.0,Yes,No
+47,Unknown,Almada,Premium,Monthly,49.9,No,Yes,3.6,1.6,7,1,42.8,Yes,Yes
+26,Male,Parque das Nações,Standard,Monthly,39.9,No,Yes,2.0,2.4,10,4,10.2,Yes,No
+46,Male,Oeiras,Basic,Monthly,24.9,No,Yes,5.1,2.1,29,3,1.1,Yes,Yes
+21,Female,Alvalade,Standard,Annual,29.66,No,No,2.5,2.3,1,3,2.4,Yes,No
+42,Female,Alvalade,Basic,Monthly,24.9,Yes,No,2.7,1.9,12,3,60.2,Yes,No
+39,Female,Oeiras,Basic,Monthly,24.9,No,Yes,8.4,1.7,0,3,10.8,No,Yes
+37,Female,Benfica,Standard,Monthly,34.9,No,Yes,2.5,2.4,20,3,43.1,Yes,No
+35,Female,Benfica,Standard,Annual,29.66,Yes,Yes,6.3,1.1,44,3,6.6,Yes,No
+34,Male,Oeiras,Standard,6-Month,32.11,Yes,Yes,1.4,2.9,31,3,30.6,Yes,No
+37,Male,Alvalade,Standard,Monthly,34.9,No,Yes,1.2,3.9,1,5,7.2,Yes,No
+32,Male,Alvalade,Basic,Monthly,24.9,No,Yes,6.2,0.7,2,3,36.2,Yes,Yes
+38,Female,Alvalade,Standard,6-Month,32.11,Yes,No,6.3,1.6,62,3,10.1,No,Yes
+31,Male,Parque das Nações,Standard,Annual,34.66,No,No,1.9,2.4,6,3,4.9,Yes,No
+37,Female,Alvalade,Basic,Monthly,19.9,No,Yes,2.0,2.4,25,4,5.7,Yes,No
+28,Male,Alvalade,Premium,6-Month,45.91,Yes,No,6.9,1.4,15,2,19.5,Yes,No
+33,Male,Parque das Nações,Standard,6-Month,37.11,Yes,Yes,1.7,3.3,60,3,69.0,Yes,Yes
+58,Male,Parque das Nações,Standard,Monthly,39.9,No,Yes,5.4,3.0,73,3,18.9,Yes,No
+44,Female,Benfica,Standard,Annual,29.66,No,No,6.5,2.8,1,3,58.6,Yes,No
+38,Male,Benfica,Premium,Monthly,49.9,Yes,Yes,6.4,4.3,6,5,20.3,Yes,No
+40,Female,Almada,Basic,Annual,21.16,No,Yes,2.7,4.4,5,2,22.1,Yes,No
+27,Female,Oeiras,Standard,Monthly,34.9,No,Yes,2.5,3.8,0,4,11.4,Yes,No
+39,Female,Oeiras,Premium,6-Month,45.91,No,Yes,3.4,3.2,2,3,1.7,Yes,No
+16,Male,Benfica,Standard,6-Month,32.11,No,No,2.3,1.7,5,4,9.4,Yes,No
+43,Male,Benfica,Premium,Monthly,49.9,Yes,Yes,6.1,3.1,4,3,8.0,Yes,No
+33,Male,Parque das Nações,Standard,6-Month,37.11,No,Yes,2.8,3.0,29,4,32.5,Yes,No
+24,Male,Almada,Basic,6-Month,22.91,No,No,4.6,3.1,5,3,5.1,Yes,No
+50,Male,Alvalade,Basic,Monthly,24.9,No,No,3.4,1.7,1,4,10.8,Yes,No
+29,Male,Almada,Basic,Annual,21.16,No,Yes,2.2,2.5,9,3,8.4,Yes,No
+26,Female,Parque das Nações,Premium,Monthly,54.9,Yes,No,5.8,1.6,15,4,10.1,Yes,No
+49,Male,Benfica,Basic,Monthly,19.9,No,Yes,4.5,3.2,20,4,30.6,Yes,No
+47,Male,Almada,Premium,6-Month,45.91,No,Yes,3.9,1.3,8,1,22.2,Yes,Yes
+18,Female,Benfica,Standard,Monthly,34.9,No,No,8.1,2.2,4,3,3.6,Yes,No
+73,Male,Parque das Nações,Standard,Annual,34.66,No,No,16.7,0.8,20,4,4.7,Yes,No
+70,Female,Oeiras,Standard,Annual,29.66,No,No,2.7,1.8,34,4,7.7,Yes,No
+35,Female,Oeiras,Premium,Monthly,49.9,Yes,No,1.8,2.8,5,3,24.6,Yes,No
+42,Male,Oeiras,Premium,Annual,42.42,Yes,No,3.1,2.4,1,4,7.0,Yes,No
+35,Male,Benfica,Standard,Annual,29.66,No,Yes,1.6,4.2,1,5,6.0,Yes,No
+36,Male,Parque das Nações,Basic,Annual,26.16,Yes,No,2.1,2.5,48,4,4.1,Yes,No
+35,Male,Parque das Nações,Standard,Annual,34.66,No,No,0.8,1.0,27,3,4.3,Yes,Yes
+21,Female,Almada,Basic,Monthly,24.9,No,Yes,5.6,2.4,6,3,5.2,Yes,No
+35,Female,Almada,Premium,Annual,42.42,No,No,7.0,2.1,1,2,19.6,Yes,Yes
+30,Male,Parque das Nações,Basic,Monthly,29.9,No,No,3.4,3.1,0,3,16.4,Yes,Yes
+53,Male,Alvalade,Standard,6-Month,32.11,No,No,1.5,3.4,13,3,15.7,Yes,No
+35,Male,Almada,Standard,Monthly,34.9,No,Yes,7.1,3.1,2,3,12.0,Yes,No
+35,Unknown,Oeiras,Standard,Monthly,34.9,No,Yes,5.1,1.5,0,2,62.8,Yes,Yes
+34,Female,Almada,Basic,6-Month,22.91,No,No,2.0,3.3,5,3,25.1,No,No
+35,Female,Parque das Nações,Basic,6-Month,27.91,No,No,3.0,1.2,14,3,11.1,Yes,Yes
+52,Female,Parque das Nações,Standard,Monthly,39.9,No,No,2.4,1.4,7,4,12.2,Yes,No
+50,Female,Alvalade,Premium,Annual,42.42,No,Yes,4.0,4.6,7,4,47.6,Yes,No
+35,Female,Alvalade,Standard,Annual,29.66,No,No,3.1,2.6,9,3,31.8,Yes,No
+16,Female,Benfica,Basic,Monthly,24.9,No,No,4.0,2.5,1,2,22.2,Yes,Yes
+31,Male,Alvalade,Basic,Annual,21.16,No,No,5.4,1.7,5,3,20.7,Yes,No
+19,Female,Parque das Nações,Basic,Annual,21.16,Yes,No,6.1,1.3,8,2,69.0,Yes,No
+34,Female,Almada,Basic,Monthly,24.9,No,Yes,4.6,2.5,9,3,2.9,Yes,Yes
+37,Male,Oeiras,Basic,6-Month,22.91,No,Yes,2.0,1.6,24,3,3.6,No,Yes
+21,Female,Almada,Basic,Annual,21.16,Yes,Yes,3.4,1.1,15,3,4.4,No,No
+27,Male,Oeiras,Standard,Annual,29.66,No,Yes,1.5,4.1,0,4,63.1,Yes,No
+36,Male,Oeiras,Basic,Monthly,24.9,Yes,Yes,7.1,2.8,64,3,18.6,No,Yes
+42,Male,Parque das Nações,Basic,Annual,26.16,No,No,2.5,1.9,1,5,19.0,Yes,No
+27,Male,Benfica,Standard,Annual,29.66,No,Yes,1.3,3.0,3,4,9.8,Yes,No
+18,Female,Oeiras,Standard,Monthly,34.9,No,No,2.8,1.2,7,2,16.9,Yes,Yes
+27,Female,Parque das Nações,Basic,6-Month,22.91,No,No,2.8,1.6,10,3,30.5,Yes,Yes
+43,Male,Parque das Nações,Premium,Annual,47.42,No,Yes,3.8,2.7,10,3,2.2,Yes,No
+38,Unknown,Parque das Nações,Basic,6-Month,27.91,No,Yes,7.3,1.8,2,3,57.0,Yes,No
+27,Male,Almada,Standard,Monthly,34.9,Yes,Yes,4.0,2.4,56,2,3.2,Yes,Yes
+46,Male,Oeiras,Premium,Annual,42.42,No,No,6.6,2.9,4,3,19.0,Yes,No
+16,Male,Alvalade,Basic,Monthly,24.9,No,No,2.6,2.4,19,2,8.6,Yes,Yes
+26,Female,Oeiras,Standard,Annual,29.66,No,No,2.0,0.1,3,3,9.2,Yes,No
+38,Male,Almada,Standard,Monthly,34.9,No,No,6.8,1.8,20,2,22.3,Yes,No
+22,Male,Almada,Basic,Monthly,24.9,No,No,12.1,0.5,70,4,63.5,Yes,Yes
+38,Male,Almada,Premium,Annual,42.42,No,No,5.3,3.2,7,3,16.1,Yes,No
+37,Female,Parque das Nações,Basic,Monthly,29.9,No,No,5.2,1.2,18,3,10.0,Yes,Yes
+22,Male,Almada,Standard,Monthly,34.9,No,No,5.2,3.8,1,3,9.4,Yes,No
+28,Female,Parque das Nações,Premium,Annual,47.42,No,Yes,7.0,1.0,21,3,11.7,Yes,No
+35,Male,Alvalade,Basic,Monthly,24.9,Yes,Yes,1.2,4.6,1,5,4.2,Yes,No
+35,Female,Benfica,Basic,Monthly,19.9,No,No,2.0,2.7,4,3,4.3,Yes,No
+24,Female,Almada,Basic,Monthly,24.9,No,No,2.1,1.1,15,2,12.9,Yes,Yes
+17,Female,Oeiras,Basic,Annual,21.16,No,No,3.8,2.4,19,3,16.0,Yes,No
+54,Male,Oeiras,Basic,Annual,16.16,No,No,4.0,2.2,1,3,4.3,No,No
+20,Female,Benfica,Standard,Monthly,34.9,No,No,1.4,2.0,3,2,9.1,Yes,No
+31,Male,Benfica,Standard,Annual,29.66,No,No,2.1,1.7,6,4,43.8,Yes,Yes
+31,Male,Oeiras,Premium,6-Month,45.91,Yes,Yes,2.5,2.7,0,2,24.3,Yes,No
+39,Male,Benfica,Standard,Monthly,34.9,No,Yes,7.6,0.8,11,3,31.3,Yes,Yes
+45,Female,Almada,Premium,6-Month,40.91,Yes,Yes,6.4,2.3,44,3,8.4,Yes,No
+46,Male,Parque das Nações,Standard,Monthly,39.9,No,No,1.6,3.2,6,4,2.9,Yes,No
+33,Female,Benfica,Standard,6-Month,32.11,No,No,2.8,1.1,29,3,15.7,Yes,Yes
+44,Male,Benfica,Standard,Annual,29.66,No,No,3.1,1.9,6,3,38.5,Yes,No
+51,Male,Parque das Nações,Premium,Monthly,54.9,Yes,Yes,2.7,1.3,13,3,18.2,Yes,No
+31,Male,Benfica,Basic,6-Month,22.91,No,No,3.0,1.4,6,3,11.4,Yes,Yes
+44,Male,Almada,Basic,Annual,21.16,No,No,7.0,2.2,9,2,19.8,Yes,Yes
+50,Female,Parque das Nações,Standard,Monthly,39.9,No,Yes,3.4,0.7,37,3,34.5,No,Yes
+40,Male,Alvalade,Premium,Monthly,49.9,No,Yes,2.2,3.6,4,4,0.5,Yes,No
+21,Male,Alvalade,Basic,Annual,21.16,No,Yes,2.0,2.9,9,4,20.7,Yes,No
+35,Male,Alvalade,Basic,Annual,21.16,No,Yes,3.4,4.1,3,3,32.8,Yes,No
+21,Female,Oeiras,Standard,Annual,29.66,No,No,3.2,2.4,5,4,14.8,Yes,No
+30,Female,Alvalade,Standard,Monthly,34.9,No,Yes,2.7,2.5,3,2,22.0,Yes,Yes
+23,Male,Parque das Nações,Basic,Annual,26.16,No,No,5.8,3.4,5,5,0.7,Yes,No
+31,Male,Alvalade,Basic,Monthly,24.9,No,No,7.0,2.4,18,4,2.9,Yes,Yes
+53,Female,Alvalade,Standard,Monthly,34.9,No,Yes,3.2,3.4,10,3,40.2,Yes,No
+31,Female,Oeiras,Basic,Annual,21.16,No,Yes,1.6,4.2,3,4,8.8,Yes,No
+42,Female,Almada,Standard,Annual,29.66,No,Yes,3.5,1.1,30,2,26.9,Yes,Yes
+35,Male,Parque das Nações,Basic,6-Month,27.91,No,Yes,1.2,0.8,61,4,7.0,Yes,Yes
+50,Male,Benfica,Standard,Monthly,34.9,No,Yes,8.7,2.9,4,3,8.0,Yes,No
+41,Female,Benfica,Standard,Annual,29.66,No,Yes,7.6,0.8,3,3,16.8,Yes,No
+55,Female,Almada,Basic,Annual,21.16,No,No,1.2,2.4,1,3,21.0,Yes,No
+29,Male,Parque das Nações,Premium,6-Month,50.91,Yes,No,6.0,3.5,6,4,3.6,Yes,No
+31,Male,Benfica,Premium,Monthly,49.9,Yes,Yes,3.6,2.8,26,3,6.3,Yes,Yes
+37,Male,Oeiras,Premium,Monthly,49.9,Yes,No,1.3,2.8,4,3,11.3,No,No
+43,Male,Oeiras,Standard,Monthly,34.9,Yes,Yes,2.9,4.4,7,5,13.3,Yes,No
+25,Male,Benfica,Standard,6-Month,27.11,No,No,2.6,0.4,20,2,13.6,Yes,Yes
+35,Female,Alvalade,Basic,Annual,21.16,No,No,3.5,3.8,1,4,15.5,Yes,No
+38,Male,Parque das Nações,Standard,Annual,29.66,No,No,2.5,1.7,12,3,9.6,Yes,No
+24,Female,Almada,Basic,Annual,21.16,No,Yes,6.5,1.8,44,4,69.0,Yes,No
+22,Female,Oeiras,Standard,Monthly,34.9,Yes,Yes,3.5,2.4,17,4,69.0,Yes,No
+21,Male,Benfica,Basic,Monthly,19.9,No,No,2.5,0.6,21,3,31.3,Yes,Yes
+37,Male,Benfica,Basic,Annual,21.16,No,No,1.9,1.4,13,3,18.1,Yes,No
+26,Male,Parque das Nações,Standard,Monthly,39.9,Yes,Yes,6.6,2.0,29,3,9.4,Yes,Yes
+35,Male,Oeiras,Standard,Annual,29.66,No,Yes,5.3,3.3,3,3,21.8,Yes,No
+39,Female,Almada,Basic,6-Month,22.91,No,No,2.9,2.5,1,3,8.3,Yes,No
+22,Male,Parque das Nações,Basic,6-Month,27.91,No,Yes,3.4,0.9,67,2,67.5,Yes,Yes
+43,Male,Alvalade,Basic,Annual,21.16,No,Yes,5.7,1.6,14,3,1.8,Yes,Yes
+35,Female,Alvalade,Standard,Annual,29.66,No,Yes,5.1,1.7,6,3,35.9,Yes,No
+33,Male,Benfica,Standard,Monthly,34.9,No,Yes,6.3,2.0,6,3,20.5,Yes,No
+22,Male,Parque das Nações,Basic,Monthly,29.9,No,No,6.4,2.9,0,3,2.1,Yes,Yes
+42,Male,Parque das Nações,Premium,Annual,47.42,Yes,Yes,1.9,2.8,16,3,16.2,No,No
+39,Female,Parque das Nações,Basic,6-Month,27.91,No,Yes,3.4,3.0,9,5,4.2,Yes,No
+30,Male,Oeiras,Standard,Monthly,34.9,No,Yes,9.6,1.0,15,2,18.4,Yes,No
+35,Female,Almada,Standard,Monthly,34.9,No,Yes,1.5,3.9,1,1,20.8,Yes,No
+46,Male,Parque das Nações,Premium,Monthly,54.9,Yes,No,3.1,3.2,2,4,38.0,Yes,No
+25,Female,Alvalade,Basic,Annual,21.16,No,No,3.3,1.0,12,3,25.1,Yes,Yes
+23,Female,Alvalade,Standard,6-Month,32.11,No,No,2.0,1.5,14,2,16.5,Yes,Yes
+29,Female,Benfica,Basic,Monthly,24.9,No,No,2.8,1.6,25,3,8.8,No,Yes
+32,Female,Parque das Nações,Standard,Monthly,39.9,No,Yes,2.1,2.4,28,3,1.7,Yes,Yes
+45,Male,Oeiras,Standard,Monthly,34.9,No,No,2.5,1.2,39,2,2.9,Yes,Yes
+38,Female,Oeiras,Premium,Monthly,49.9,No,No,9.0,2.1,35,4,41.3,Yes,Yes
+51,Female,Alvalade,Premium,6-Month,45.91,Yes,Yes,2.2,3.4,9,5,10.9,Yes,No
+54,Male,Oeiras,Standard,6-Month,32.11,No,No,8.0,1.6,9,3,30.9,Yes,No
+24,Male,Benfica,Standard,Monthly,34.9,No,No,3.3,1.1,17,3,15.8,Yes,Yes
+42,Female,Almada,Premium,Monthly,49.9,Yes,No,6.3,4.3,6,3,4.3,Yes,No
+28,Male,Oeiras,Standard,Monthly,34.9,No,No,3.4,2.4,1,3,6.4,Yes,No
+44,Female,Alvalade,Basic,6-Month,22.91,Yes,Yes,1.1,4.0,0,5,20.1,Yes,No
+41,Female,Parque das Nações,Basic,6-Month,27.91,No,No,2.8,2.9,3,3,53.6,Yes,No
+16,Male,Alvalade,Basic,Monthly,24.9,No,No,4.0,2.1,10,3,37.8,Yes,No
+45,Unknown,Almada,Standard,6-Month,32.11,No,No,9.5,0.8,11,2,5.8,Yes,No
+41,Male,Oeiras,Standard,Annual,24.66,No,No,2.3,2.4,11,3,8.6,Yes,Yes
+22,Female,Oeiras,Standard,6-Month,32.11,No,Yes,2.1,3.7,3,4,17.9,Yes,No
+56,Female,Oeiras,Standard,Annual,29.66,No,Yes,3.1,3.1,1,3,16.2,Yes,No
+31,Female,Oeiras,Basic,6-Month,22.91,No,No,3.4,3.0,1,4,21.2,Yes,No
+42,Female,Benfica,Premium,Monthly,49.9,No,Yes,3.9,3.7,10,3,33.4,No,No
+45,Female,Alvalade,Basic,Annual,21.16,No,No,1.3,2.1,13,3,10.6,Yes,No
+47,Male,Benfica,Basic,Annual,21.16,No,No,7.2,3.1,3,3,17.0,Yes,Yes
+35,Male,Almada,Basic,Monthly,24.9,No,No,4.3,1.3,23,3,44.9,No,Yes
+40,Female,Almada,Standard,Annual,29.66,No,No,3.9,3.6,0,3,11.7,Yes,No
+16,Male,Benfica,Basic,Monthly,24.9,No,No,6.0,0.0,65,3,8.0,Yes,Yes
+34,Male,Almada,Premium,6-Month,45.91,No,No,2.9,3.6,3,3,5.2,Yes,No
+48,Male,Almada,Standard,6-Month,32.11,No,Yes,9.5,3.7,4,2,14.6,Yes,No
+16,Male,Almada,Standard,Annual,29.66,Yes,Yes,3.1,2.4,28,3,10.3,Yes,No
+35,Female,Alvalade,Standard,Annual,29.66,No,No,2.9,1.6,0,3,25.0,Yes,No
+46,Male,Alvalade,Basic,6-Month,22.91,No,No,3.0,1.7,45,4,8.7,Yes,Yes
+35,Unknown,Oeiras,Basic,Monthly,24.9,No,Yes,1.1,2.1,40,3,3.5,No,Yes
+25,Female,Almada,Standard,Annual,29.66,No,Yes,2.4,3.5,3,3,10.2,Yes,No
+19,Female,Oeiras,Standard,Annual,29.66,No,Yes,6.2,3.5,2,3,11.6,No,No
+29,Male,Benfica,Basic,Monthly,24.9,No,No,4.3,1.5,1,4,6.8,Yes,Yes
+58,Female,Almada,Premium,Annual,42.42,Yes,No,9.0,2.0,2,3,25.8,No,No
+28,Male,Oeiras,Basic,6-Month,22.91,No,Yes,2.6,1.9,18,3,22.4,Yes,Yes
+38,Female,Benfica,Basic,Monthly,24.9,No,No,4.3,0.8,30,3,12.1,No,Yes
+34,Female,Alvalade,Standard,Monthly,34.9,No,No,8.0,2.1,5,4,31.2,Yes,No
+34,Female,Oeiras,Basic,Monthly,24.9,No,No,2.3,1.8,6,5,18.9,Yes,No
+41,Male,Alvalade,Basic,Monthly,19.9,Yes,No,2.9,2.2,5,2,1.2,Yes,Yes
+44,Male,Parque das Nações,Premium,Annual,47.42,No,No,4.9,0.3,21,4,1.7,Yes,Yes
+32,Female,Benfica,Standard,Monthly,34.9,Yes,Yes,3.4,3.1,17,4,14.0,Yes,No
+34,Male,Benfica,Standard,Monthly,34.9,No,Yes,1.1,2.4,1,5,3.5,Yes,Yes
+16,Male,Alvalade,Basic,Annual,21.16,Yes,No,1.0,2.5,38,3,4.4,No,No
+40,Female,Almada,Basic,Monthly,24.9,No,Yes,2.1,1.3,28,2,6.2,Yes,Yes
+57,Male,Alvalade,Basic,Annual,21.16,No,No,5.9,1.2,13,2,11.3,Yes,Yes
+53,Female,Benfica,Basic,Annual,21.16,No,Yes,4.1,3.1,3,4,21.0,Yes,No
+26,Male,Parque das Nações,Standard,6-Month,37.11,No,No,1.8,1.6,34,3,5.1,Yes,Yes
+30,Female,Oeiras,Standard,Monthly,34.9,Yes,Yes,6.6,3.4,4,4,18.6,Yes,No
+51,Female,Benfica,Premium,Monthly,49.9,No,Yes,3.1,3.4,7,4,5.9,Yes,No
+49,Female,Parque das Nações,Standard,6-Month,37.11,No,No,0.9,2.9,9,3,29.3,Yes,No
+27,Female,Parque das Nações,Basic,Monthly,29.9,No,No,2.9,1.1,27,4,1.2,Yes,Yes
+34,Female,Alvalade,Standard,Annual,29.66,No,No,20.4,1.7,5,4,13.9,Yes,No
+39,Male,Alvalade,Standard,Monthly,34.9,No,Yes,2.5,2.3,29,3,28.8,Yes,No
+42,Male,Alvalade,Standard,Monthly,34.9,No,Yes,3.7,1.4,2,2,24.5,Yes,Yes
+40,Female,Benfica,Basic,Annual,21.16,No,Yes,4.2,3.5,7,3,6.8,Yes,No
+30,Female,Benfica,Standard,Annual,29.66,No,Yes,1.8,3.0,4,3,21.5,No,No
+36,Unknown,Oeiras,Basic,Monthly,19.9,No,Yes,3.6,3.3,19,4,23.9,Yes,No
+45,Male,Benfica,Standard,Monthly,34.9,No,Yes,2.2,2.1,1,3,2.7,Yes,No
+36,Female,Oeiras,Standard,6-Month,32.11,No,No,3.4,3.0,5,3,13.4,Yes,No
+26,Male,Almada,Basic,Annual,21.16,No,No,2.4,2.2,3,2,16.9,Yes,Yes
+27,Female,Benfica,Standard,Monthly,34.9,No,Yes,2.5,2.5,8,3,7.1,No,No
+18,Female,Oeiras,Standard,6-Month,32.11,No,Yes,3.2,2.9,8,4,35.2,Yes,No
+27,Female,Parque das Nações,Standard,6-Month,37.11,No,Yes,2.3,4.8,7,4,4.8,Yes,No
+28,Male,Parque das Nações,Basic,6-Month,27.91,No,No,16.9,0.4,13,3,16.7,Yes,Yes
+21,Male,Parque das Nações,Basic,6-Month,27.91,No,Yes,5.9,4.0,0,4,20.3,Yes,No
+34,Male,Almada,Standard,Monthly,34.9,No,No,5.8,2.2,2,3,16.2,Yes,Yes
+39,Female,Benfica,Standard,6-Month,32.11,No,Yes,4.5,1.4,40,3,35.2,Yes,Yes
+41,Female,Parque das Nações,Standard,6-Month,37.11,No,No,1.8,2.2,2,3,61.0,Yes,No
+48,Male,Almada,Standard,Monthly,34.9,No,Yes,3.7,5.1,3,4,16.1,Yes,No
+35,Male,Oeiras,Basic,Monthly,24.9,No,Yes,7.5,2.1,36,3,6.6,Yes,Yes
+34,Male,Oeiras,Standard,6-Month,32.11,No,No,1.2,1.8,3,3,9.3,Yes,No
+44,Male,Almada,Basic,Monthly,24.9,No,Yes,1.5,3.3,1,2,28.9,Yes,No
+31,Male,Alvalade,Standard,6-Month,32.11,Yes,No,10.1,1.7,4,3,31.7,Yes,No
+39,Male,Benfica,Premium,6-Month,45.91,No,Yes,1.9,2.8,7,3,9.5,Yes,No
+27,Male,Almada,Basic,Monthly,24.9,No,No,1.5,2.4,2,2,7.9,Yes,Yes
+33,Male,Parque das Nações,Basic,Monthly,29.9,No,No,3.4,0.4,8,3,4.1,No,Yes
+27,Female,Parque das Nações,Basic,6-Month,27.91,No,Yes,1.9,2.9,1,4,5.2,Yes,Yes
+34,Male,Oeiras,Standard,Monthly,34.9,No,No,3.4,3.8,6,3,10.0,Yes,No
+27,Male,Oeiras,Standard,Monthly,34.9,No,No,5.2,2.0,13,4,6.1,Yes,Yes
+27,Female,Parque das Nações,Standard,6-Month,37.11,No,Yes,3.3,3.4,36,4,21.8,Yes,No
+25,Male,Almada,Basic,Annual,21.16,No,Yes,6.6,2.8,1,3,7.9,Yes,No
+35,Female,Almada,Basic,Monthly,24.9,No,Yes,2.5,1.2,41,2,21.4,Yes,Yes
+41,Male,Oeiras,Basic,Monthly,24.9,No,No,3.4,1.7,49,3,20.7,No,Yes
+24,Male,Parque das Nações,Basic,Annual,26.16,No,No,2.1,3.1,1,3,12.9,Yes,No
+38,Female,Benfica,Basic,6-Month,22.91,No,Yes,1.4,3.6,1,4,12.5,Yes,No
+16,Male,Benfica,Basic,Annual,21.16,No,No,1.3,2.1,16,3,19.5,Yes,No
+25,Male,Parque das Nações,Basic,Annual,26.16,No,Yes,4.4,3.4,3,3,14.2,Yes,No
+48,Female,Oeiras,Standard,Monthly,34.9,No,Yes,1.5,3.8,8,5,12.9,Yes,No
+35,Male,Almada,Standard,Monthly,34.9,No,No,3.0,1.5,65,2,15.8,Yes,Yes
+16,Female,Parque das Nações,Basic,Annual,21.16,No,Yes,2.9,1.9,5,4,9.8,Yes,No
+29,Female,Oeiras,Standard,Annual,29.66,No,Yes,3.7,1.7,9,3,5.4,Yes,Yes
+30,Female,Parque das Nações,Basic,6-Month,27.91,No,Yes,2.8,2.2,5,3,25.1,Yes,No
+35,Female,Alvalade,Basic,Monthly,19.9,No,Yes,1.9,3.5,5,4,38.6,Yes,No
+35,Female,Benfica,Basic,Monthly,24.9,No,Yes,3.4,0.6,119,3,29.3,Yes,Yes
+26,Female,Almada,Basic,Monthly,24.9,No,No,1.4,1.5,4,3,0.3,Yes,Yes
+47,Female,Almada,Basic,Monthly,24.9,No,Yes,3.3,2.0,0,2,3.7,Yes,Yes
+47,Female,Almada,Premium,6-Month,45.91,No,No,2.0,1.7,8,3,12.5,Yes,No
+35,Male,Parque das Nações,Basic,Monthly,29.9,No,Yes,2.4,3.5,2,5,53.1,Yes,No
+41,Female,Almada,Standard,Annual,29.66,No,Yes,5.1,2.4,2,3,10.2,Yes,No
+16,Male,Benfica,Basic,Monthly,24.9,No,No,4.7,1.0,7,3,14.2,Yes,No
+60,Female,Alvalade,Basic,Monthly,24.9,No,No,3.7,2.3,5,3,63.4,Yes,No
+50,Female,Oeiras,Basic,Monthly,24.9,No,Yes,5.0,1.7,32,3,14.5,Yes,Yes
+32,Female,Alvalade,Standard,Monthly,34.9,No,No,7.4,0.9,6,2,8.2,Yes,Yes
+33,Female,Parque das Nações,Basic,Monthly,24.9,No,Yes,3.9,2.9,56,4,13.3,Yes,Yes
+51,Male,Parque das Nações,Standard,Annual,34.66,No,Yes,3.7,1.5,14,3,0.8,Yes,Yes
+36,Male,Almada,Standard,Monthly,34.9,No,No,28.8,2.0,0,4,44.1,Yes,Yes
+47,Female,Parque das Nações,Premium,6-Month,50.91,No,Yes,2.7,1.9,0,3,4.5,Yes,No
+16,Female,Benfica,Standard,Annual,29.66,No,Yes,2.8,1.8,13,3,17.4,No,No
+35,Female,Alvalade,Standard,Monthly,34.9,No,Yes,6.1,1.5,9,2,4.4,Yes,Yes
+39,Female,Parque das Nações,Basic,Annual,26.16,No,Yes,4.7,2.1,10,3,21.2,Yes,No
+50,Female,Parque das Nações,Standard,Monthly,39.9,No,No,1.6,2.7,17,4,17.7,Yes,No
+30,Female,Alvalade,Basic,6-Month,22.91,Yes,Yes,1.7,1.0,57,2,39.6,Yes,Yes
+38,Male,Parque das Nações,Standard,Annual,34.66,No,No,3.7,1.4,26,4,5.1,Yes,No
+21,Male,Parque das Nações,Basic,Monthly,29.9,No,No,1.9,3.4,1,3,7.0,Yes,Yes
+30,Male,Oeiras,Basic,Monthly,24.9,Yes,No,1.5,3.4,1,5,7.0,Yes,No
+22,Female,Almada,Standard,Monthly,34.9,Yes,Yes,3.0,2.9,6,3,15.5,No,No
+28,Female,Alvalade,Standard,Annual,29.66,No,Yes,5.1,2.0,8,2,17.3,Yes,Yes
+51,Female,Almada,Standard,Monthly,34.9,No,Yes,3.1,1.6,4,4,10.1,Yes,No
+43,Male,Alvalade,Standard,Monthly,34.9,No,Yes,5.3,3.3,6,4,13.8,Yes,No

@@ -1,0 +1,822 @@
+member_id,signup_date,age,gender,club_location,membership_type,contract_type,monthly_fee,personal_trainer,group_classes,distance_km,avg_visits_per_week,days_since_last_visit,satisfaction_score,churned
+FL10681,2025-01-05,19.0,M,Benfica,Standard,Monthly,34.9,No,No,5.2,2.8,6,4.0,No
+FL10472,2026-03-17,36.0,Male,Oeiras,Standard,6-Month,27.11,No,No,4.0,2.6,5,3.0,Yes
+FL10135,2026-03-10,30.0,Female,alvalade,Basic,Annual,21.16,No,No,3.9,1.2,72,3.0,Yes
+FL10644,2026-04-12,39.0,Female,Alvalade,Standard,Monthly,,No,Yes,5.5,3.5,1,5.0,No
+FL10749,2024-12-19,35.0,Male,Parque das Nações,Standard,Monthly,39.9,No,Yes,,3.2,3,4.0,No
+FL10128,2025-10-28,39.0,Female,Oeiras,Standard,Annual,29.66,No,Yes,5.2,2.8,30,3.0,No
+FL10740,2024-04-28,34.0,Female,Benfica,Basic,Annual,21.16,No,No,4.5,1.7,12,4.0,No
+FL10035,2023-03-14,35.0,Male,Benfica,Standard,6-Month,32.11,No,Yes,2.8,3.4,8,4.0,No
+FL10300,2025-08-16,45.0,Female,Oeiras,Basic,Monthly,24.9,No,No,5.2,2.1,1,4.0,Yes
+FL10095,2021-04-28,44.0,Female,Parque das Nações,Basic,6-Month,27.91,No,Yes,4.3,2.9,3,4.0,No
+FL10622,2024-06-25,21.0,Female,Oeiras,Standard,Annual,29.66,No,No,4.5,4.2,6,5.0,No
+FL10757,2026-05-22,24.0,Female,Oeiras,Basic,6-Month,22.91,No,No,1.7,2.7,3,4.0,No
+FL10160,2025-12-21,24.0,Male,Oeiras,Standard,Monthly,34.9,No,Yes,1.4,3.5,19,4.0,No
+FL10620,2025-11-05,31.0,,Alvalade,Basic,Monthly,24.9,No,Yes,8.1,3.0,1,4.0,No
+FL10697,2026-01-06,40.0,Male,Oeiras,Basic,Annual,21.16,No,No,-2.3,1.2,13,,No
+FL10126,2024-08-19,33.0,Male,Alvalade,Basic,Annual,21.16,No,Yes,9.5,1.0,13,4.0,No
+FL10328,2022-03-13,37.0,Female,Parque das Nações,Basic,Monthly,29.9,No,Yes,1.4,2.0,20,2.0,Yes
+FL10694,2026-07-06,16.0,,Benfica,Basic,Annual,21.16,No,No,2.6,1.8,1,3.0,No
+FL10415,2024-07-05,21.0,Male,Benfica,Basic,Monthly,19.9,No,Yes,,3.3,0,5.0,No
+FL10466,2023-08-31,119.0,Female,Alvalade,Basic,Monthly,24.9,No,No,3.1,2.4,22,4.0,Yes
+FL10548,2026-02-07,20.0,Female,Benfica,Basic,Monthly,24.9,No,No,1.6,2.5,6,4.0,Yes
+FL10391,2021-11-23,38.0,Male,Oeiras,Basic,Annual,21.16,No,No,4.4,0.9,21,3.0,No
+FL10206,2024-10-02,32.0,Male,Oeiras,Standard,Monthly,34.9,No,No,1.7,1.2,9,2.0,No
+FL10550,2025-01-26,23.0,Male,Almada,Basic,Monthly,24.9,No,No,3.3,2.2,7,3.0,No
+FL10529,2025-05-25,29.0,Male,Benfica,Standard,6-Month,32.11,No,No,,2.1,4,,Yes
+FL10054,2025-04-09,40.0,Female,Parque das Nações,Standard,Monthly,39.9,No,Yes,5.0,3.8,1,4.0,No
+FL10205,2023-07-31,18.0,Female,Oeiras,Basic,Monthly,24.9,No,Yes,10.1,3.1,2,4.0,No
+FL10743,2022-08-17,43.0,Male,Oeiras,Standard,Monthly,34.9,No,No,,0.0,5,2.0,Yes
+FL10603,2024-10-13,26.0,Male,Parque das Nações,Basic,Monthly,29.9,No,No,9.4,1.8,0,5.0,No
+FL10786,2024-02-09,20.0,Female,Oeiras,Basic,Annual,21.16,No,No,3.4,2.5,9,,No
+FL10443,2022-05-23,39.0,Female,Oeiras,Standard,Annual,29.66,No,Yes,3.3,0.5,25,3.0,Yes
+FL10187,2025-07-11,32.0,Female,Oeiras,Standard,Annual,29.66,Yes,Yes,2.8,2.1,10,3.0,No
+FL10506,2025-06-18,33.0,Male,Benfica,Basic,Monthly,24.9,No,No,3.4,3.0,8,3.0,No
+FL10460,2025-07-08,28.0,Female,Alvalade,Basic,6-Month,22.91,No,No,4.1,1.9,14,,Yes
+FL10492,2021-10-23,37.0,Female,Parque das Nações,Basic,6-Month,27.91,No,No,4.9,1.7,8,3.0,Yes
+FL10297,2024-08-22,36.0,Male,Alvalade,Standard,Annual,29.66,No,Yes,1.4,1.4,2,1.0,Yes
+FL10798,2024-08-28,48.0,Male,Oeiras,Basic,Monthly,,No,Yes,3.3,2.7,6,4.0,No
+FL10493,2026-06-28,41.0,Female,Oeiras,Basic,Annual,21.16,No,Yes,2.9,2.8,5,,Yes
+FL10245,2026-06-01,32.0,Female,Alvalade,Basic,Monthly,24.9,No,Yes,3.8,3.5,1,4.0,No
+FL10139,2024-05-12,34.0,Female,Benfica,Basic,Annual,21.16,No,Yes,2.7,2.0,1,,No
+FL10494,2023-03-20,26.0,Male,Oeiras,Basic,Annual,21.16,No,No,1.9,3.8,10,4.0,No
+FL10667,2024-03-12,28.0,Male,Benfica,Basic,Monthly,24.9,Yes,Yes,5.3,2.1,9,3.0,No
+FL10221,2025-08-16,16.0,Male,Benfica,Standard,Monthly,,No,No,3.6,2.6,7,4.0,No
+FL10262,2025-09-03,24.0,Male,Parque das Nações,Standard,Annual,34.66,Yes,No,2.2,1.3,22,3.0,Yes
+FL10062,2025-08-06,30.0,Female,Benfica,Premium,Monthly,49.9,No,Yes,,3.8,4,4.0,No
+FL10801,2026-01-22,39.0,Female,Oeiras,Basic,Annual,21.16,No,Yes,2.9,2.1,5,4.0,No
+FL10361,2025-09-13,42.0,Female,Oeiras,Basic,Annual,21.16,No,Yes,10.5,0.9,75,3.0,Yes
+FL10337,2025-07-27,47.0,Male,Oeiras,Standard,Annual,29.66,No,Yes,3.5,2.1,6,3.0,No
+FL10468,2023-04-05,37.0,Female,Oeiras,Basic,Monthly,24.9,No,Yes,3.7,1.9,22,3.0,Yes
+FL10420,2025-09-13,42.0,Male,Parque das Nações,Premium,Annual,47.42,No,Yes,5.2,1.7,72,3.0,Yes
+FL10265,2026-05-06,46.0,Male,Oeiras,Standard,Annual,29.66,No,No,2.6,2.4,47,3.0,Yes
+FL10408,2025-04-18,40.0,male,Oeiras,Premium,Monthly,49.9,No,No,6.0,3.0,20,4.0,No
+FL10149,2024-02-27,30.0,Male,Alvalade,Basic,Monthly,24.9,No,No,2.2,2.4,6,,Yes
+FL10780,2026-03-25,44.0,Female,Almada,Standard,6-Month,32.11,No,No,0.8,,0,,No
+FL10514,2025-04-19,38.0,Male,Alvalade,Premium,6-Month,45.91,No,Yes,4.5,1.4,8,3.0,No
+FL10064,2025-10-11,34.0,F,Alvalade,Basic,Monthly,24.9,No,Yes,5.0,1.4,29,4.0,Yes
+FL10733,2021-03-13,33.0,Female,Parque das Nações,Standard,6-Month,37.11,No,Yes,15.3,1.7,2,3.0,No
+FL10014,2024-06-17,42.0,Female,Oeiras,Basic,Monthly,24.9,No,No,4.3,1.9,6,4.0,Yes
+FL10789,2026-05-28,16.0,Male,alvalade,Premium,Annual,42.42,No,Yes,6.5,2.4,7,4.0,No
+FL10617,2024-05-15,61.0,Female,Parque das Nações,Basic,Monthly,29.9,No,Yes,5.2,,13,4.0,No
+FL10553,2024-02-07,32.0,Male,Parque das Nações,Standard,Annual,34.66,No,Yes,1.9,2.3,11,3.0,No
+FL10543,2026-04-28,33.0,Female,Oeiras,Premium,6-Month,45.91,No,Yes,5.3,1.5,37,2.0,Yes
+FL10785,2025-06-29,30.0,Female,Benfica,Standard,Monthly,34.9,No,No,,0.7,39,1.0,Yes
+FL10169,2025-12-01,35.0,Female,Alvalade,Standard,6-Month,32.11,No,No,,3.5,6,4.0,No
+FL10805,2025-03-03,53.0,Male,Alvalade,Premium,Annual,42.42,Yes,No,2.2,2.4,79,,Yes
+FL10652,2023-12-17,33.0,Male,Almada,Basic,Monthly,24.9,No,No,2.0,2.3,49,4.0,Yes
+FL10508,2025-08-11,22.0,Male,Alvalade,Basic,6-Month,22.91,No,Yes,2.8,2.4,30,3.0,Yes
+FL10587,2026-05-15,28.0,Female,alvalade,Basic,Monthly,24.9,No,Yes,2.4,2.0,23,4.0,Yes
+FL10448,2025-01-22,29.0,Male,Alvalade,Premium,Monthly,49.9,Yes,Yes,3.5,1.0,12,4.0,No
+FL10135,2026-03-10,30.0,Female,alvalade,Basic,Annual,21.16,No,No,3.9,1.2,72,3.0,Yes
+FL10642,2025-09-08,47.0,Male,Benfica,Basic,Annual,21.16,No,No,4.0,0.3,32,2.0,Yes
+FL10254,2026-02-09,50.0,Male,Almada,Premium,Annual,42.42,No,No,3.4,2.4,9,2.0,No
+FL10373,2025-07-20,34.0,Male,Oeiras,Standard,Annual,29.66,No,Yes,2.0,3.3,18,3.0,No
+FL10625,2023-03-30,30.0,Female,Oeiras,Premium,Annual,42.42,Yes,Yes,2.1,2.0,27,3.0,No
+FL10141,2024-04-11,46.0,Male,Parque das Nações,Premium,Monthly,54.9,No,Yes,1.9,2.3,1,3.0,No
+FL10526,2026-05-19,53.0,Male,Oeiras,Standard,Monthly,34.9,No,Yes,2.7,1.7,3,3.0,No
+FL10180,2025-10-01,30.0,Female,Benfica,Standard,Monthly,34.9,No,Yes,2.3,2.3,51,,No
+FL10386,2026-01-21,30.0,Male,Benfica,Basic,Monthly,24.9,No,No,7.6,3.1,3,5.0,No
+FL10049,2024-11-26,35.0,Male,Oeiras,Basic,Annual,21.16,No,Yes,1.6,2.7,42,4.0,No
+FL10301,2024-08-07,21.0,Female,Oeiras,Premium,Monthly,49.9,No,Yes,3.6,2.6,12,2.0,Yes
+FL10615,2025-04-22,,Female,Almada,Standard,6-Month,32.11,No,No,3.5,2.6,3,3.0,No
+FL10383,2025-04-16,16.0,Male,Parque das Nações,Standard,Monthly,39.9,Yes,Yes,2.1,2.5,38,4.0,No
+FL10471,2026-05-02,23.0,Female,Benfica,Basic,Annual,21.16,No,No,2.9,2.1,1,4.0,Yes
+FL10210,2023-10-08,32.0,Female,Almada,Basic,Annual,21.16,No,No,3.8,3.6,0,4.0,No
+FL10099,2025-01-23,49.0,Male,Alvalade,Standard,6-Month,32.11,No,Yes,1.2,3.0,30,3.0,No
+FL10016,2025-04-11,35.0,,Oeiras,Standard,6-Month,32.11,Yes,No,1.4,1.5,52,3.0,Yes
+FL10309,2023-07-07,34.0,Male ,Parque das Nações,Premium,Annual,47.42,Yes,No,2.4,1.9,53,3.0,Yes
+FL10061,2025-09-12,29.0,Male,Parque das Nações,Basic,Annual,26.16,No,Yes,1.1,2.9,2,4.0,No
+FL10047,2026-06-21,35.0,Female,Parque das Nacoes,Basic,6-Month,22.91,No,No,3.8,3.9,2,5.0,No
+FL10766,2024-12-20,47.0,Female,Parque das Nações,Premium,Annual,47.42,No,Yes,7.9,,9,3.0,No
+FL10432,2024-02-27,16.0,Female,Alvalade,Standard,Monthly,34.9,Yes,Yes,4.9,4.0,2,3.0,No
+FL10557,2023-08-20,23.0,Female,Parque das Nações,Standard,6-Month,37.11,No,Yes,4.7,1.8,40,2.0,Yes
+FL10699,2021-07-22,27.0,Male,Oeiras,Basic,Monthly,24.9,No,No,-1.0,0.9,2,4.0,Yes
+FL10356,2025-03-18,22.0,Male,Oeiras,Premium,Monthly,49.9,No,Yes,0.9,3.1,4,,No
+FL10058,2025-09-04,39.0,Male,Benfica,Basic,Annual,21.16,No,No,,2.2,12,4.0,No
+FL10635,2025-03-31,43.0,Male,Almada,Standard,Annual,29.66,No,Yes,1.2,3.0,10,2.0,No
+FL10295,2025-05-22,44.0,Female,Oeiras,Standard,Annual,29.66,No,Yes,3.4,3.7,6,3.0,No
+FL10563,2025-07-28,44.0,Male,Alvalade,Standard,Monthly,29.9,No,No,3.5,,2,2.0,Yes
+FL10752,2025-07-19,19.0,Male,Alvalade,Standard,Annual,24.66,No,Yes,4.0,3.6,0,4.0,No
+FL10701,2025-08-01,32.0,Female,Benfica,Basic,Annual,16.16,No,No,3.2,2.6,26,3.0,Yes
+FL10359,2025-07-18,22.0,Male,Benfica,Basic,Monthly,24.9,Yes,No,3.2,2.1,20,,Yes
+FL10109,2020-10-30,16.0,Male,Parque das Nações,Basic,Annual,26.16,No,No,0.7,1.7,0,,Yes
+FL10260,2026-03-22,46.0,Female,Parque das Nações,Standard,Monthly,39.9,No,Yes,1.3,,4,3.0,No
+FL10566,2026-07-04,31.0,Female,Parque das Nações,Basic,6-Month,27.91,No,Yes,1.9,1.9,17,3.0,Yes
+FL10382,2026-06-16,29.0,M,Parque das Nações,Standard,Monthly,39.9,No,No,3.3,2.2,15,3.0,No
+FL10055,2023-04-24,33.0,Female,Parque das Nações,Standard,Annual,34.66,No,No,3.4,1.2,24,4.0,No
+FL10682,2025-06-26,27.0,Female,Parque das Nações,Basic,Annual,26.16,No,No,1.4,1.0,6,4.0,No
+FL10456,2023-06-22,26.0,Male,Alvalade,Basic,Monthly,24.9,No,No,3.6,3.6,1,5.0,No
+FL10730,2024-08-01,54.0,Female,Parque das Nações,Premium,Monthly,54.9,No,No,4.5,2.3,7,3.0,No
+FL10418,2025-07-16,32.0,Female,Parque das Nações,Basic,6-Month,27.91,No,Yes,1.5,1.7,17,2.0,No
+FL10192,2025-03-11,42.0,Female,Parque das Nações,Basic,Monthly,29.9,No,Yes,8.8,2.9,11,4.0,No
+FL10252,2023-03-13,23.0,Female,Alvalade,Basic,Annual,21.16,No,Yes,2.5,1.1,12,2.0,No
+FL10111,2026-06-12,32.0,Male,Oeiras,Basic,Monthly,,No,No,5.7,,1,5.0,No
+FL10154,2026-04-09,39.0,Male,Alvalade,Standard,Annual,29.66,No,Yes,4.9,2.3,11,3.0,No
+FL10372,2023-12-25,37.0,Male,Alvalade,Basic,Monthly,19.9,No,Yes,4.5,3.3,0,3.0,Yes
+FL10389,2026-06-27,40.0,,Parque das Nações,Standard,Annual,34.66,No,No,4.7,1.9,21,4.0,Yes
+FL10388,2024-01-05,31.0,Male,Almada,Basic,Annual,21.16,No,No,1.4,1.4,7,2.0,Yes
+FL10654,2024-08-26,32.0,Female,Parque das Nações,Basic,Annual,,No,Yes,4.7,1.3,6,3.0,No
+FL10272,2025-01-29,48.0,Female,Almada,Basic,6-Month,22.91,No,No,15.8,1.2,14,2.0,Yes
+FL10559,2026-04-08,20.0,Male,Parque das Nações,Standard,Monthly,34.9,Yes,No,1.7,2.5,8,4.0,Yes
+FL10535,2024-10-23,40.0,Male,Oeiras,Standard,Annual,29.66,No,Yes,2.4,1.6,10,2.0,No
+FL10593,2024-05-08,16.0,Female,Almada,Basic,Annual,21.16,No,No,1.6,3.3,0,4.0,No
+FL10354,2026-07-11,27.0,Male,Benfica,Basic,Monthly,24.9,No,Yes,9.8,,18,2.0,Yes
+FL10744,2026-01-11,37.0,Male,Alvalade,Premium,Annual,42.42,No,No,2.9,2.4,2,3.0,No
+FL10143,2025-12-27,43.0,Female,Alvalade,Standard,Monthly,,No,Yes,5.2,2.6,1,4.0,No
+FL10240,2025-04-18,16.0,Female,Benfica,Basic,Monthly,24.9,Yes,No,,3.3,3,4.0,No
+FL10568,2025-11-20,25.0,Male,Oeiras,Standard,Monthly,34.9,No,Yes,1.7,2.9,5,4.0,No
+FL10051,2025-06-11,25.0,Male,Parque das Nações,Basic,Monthly,29.9,No,No,1.8,3.9,1,,No
+FL10708,2026-02-02,32.0,Male,Parque das Nações,Basic,6-Month,27.91,No,Yes,5.0,2.9,1,3.0,No
+FL10501,2024-11-19,29.0,Female,Almada,Basic,Annual,21.16,No,Yes,2.1,3.5,1,3.0,No
+FL10329,2025-08-21,35.0,Male,Almada,Basic,Monthly,24.9,No,No,3.3,3.4,11,4.0,No
+FL10793,2026-02-02,35.0,Male,Parque das Nações,Premium,Annual,47.42,Yes,No,6.2,2.3,14,4.0,No
+FL10565,2026-04-17,45.0,Male,Benfica,Premium,6-Month,45.91,Yes,No,4.1,4.0,2,4.0,No
+FL10398,2025-05-08,46.0,Female,Oeiras,Basic,6-Month,22.91,Yes,No,3.8,5.6,0,5.0,No
+FL10067,2025-05-04,51.0,Female,Alvalade,Standard,Monthly,34.9,No,Yes,7.0,1.7,24,3.0,No
+FL10583,2026-01-21,43.0,Female,Alvalade,Basic,Monthly,24.9,No,Yes,6.1,3.3,10,3.0,No
+FL10010,2025-06-20,33.0,Female,Benfica,Standard,6-Month,32.11,No,Yes,5.2,1.3,57,2.0,Yes
+FL10588,2025-02-19,28.0,Female,Almada,Basic,6-Month,22.91,No,Yes,2.6,1.7,32,4.0,No
+FL10147,2024-03-06,, Female,Alvalade,Basic,Monthly,24.9,No,No,2.0,1.9,6,2.0,Yes
+FL10368,2024-09-17,28.0,Male ,Alvalade,Basic,Monthly,24.9,No,No,,1.0,13,2.0,Yes
+FL10307,2024-01-11,45.0,Male,Parque das Nações,Standard,6-Month,37.11,No,No,2.9,2.3,5,3.0,No
+FL10582,2023-01-11,33.0,Female,Alvalade,Basic,Annual,21.16,No,Yes,2.0,2.2,16,3.0,No
+FL10253,2026-02-23,25.0,Male,Alvalade,Standard,Monthly,34.9,No,Yes,3.8,3.1,10,3.0,No
+FL10595,2026-06-10,51.0,Female,Alvalade,Basic,Monthly,24.9,No,Yes,6.6,4.1,2,4.0,No
+FL10558,2026-04-20,36.0,Female,Alvalade,Basic,Annual,21.16,No,No,1.4,3.9,7,4.0,No
+FL10065,2026-04-18,38.0,Female,Almada,Basic,6-Month,22.91,No,No,1.5,2.1,34,3.0,Yes
+FL10689,2026-07-18,33.0,Male,Parque das Nações,Premium,Annual,47.42,No,No,4.3,2.4,6,5.0,No
+FL10519,2026-04-06,16.0,Female,Parque das Nações,Basic,Monthly,29.9,No,No,,2.5,52,4.0,Yes
+FL10189,2023-10-28,44.0,Male,Oeiras,Premium,Annual,42.42,No,Yes,7.6,3.7,0,4.0,No
+FL10358,2026-03-20,, Female,Parque das Nações,Basic,Monthly,29.9,No,Yes,6.1,0.7,2,4.0,Yes
+FL10427,2022-10-08,34.0,Male,Benfica,Standard,Monthly,29.9,No,No,3.7,2.9,4,4.0,No
+FL10810,2025-05-07,27.0,Male,Almada,Basic,Annual,21.16,No,Yes,3.4,1.3,11,,No
+FL10627,2020-10-30,20.0,Male,Benfica,Standard,Annual,29.66,No,No,3.2,0.4,7,2.0,Yes
+FL10658,2024-04-06,49.0,Female,Almada,Standard,Monthly,34.9,No,Yes,7.3,2.6,0,3.0,No
+FL10676,2023-08-21,47.0,Male,Alvalade,Basic,6-Month,22.91,No,No,4.5,3.6,2,5.0,No
+FL10736,2025-07-26,40.0,Female,Benfica,Basic,Monthly,24.9,No,No,3.4,2.2,2,5.0,No
+FL10779,2026-02-09,31.0,Male,Oeiras,Basic,Monthly,24.9,No,No,4.2,2.8,4,4.0,No
+FL10684,2025-10-29,46.0,Male,Parque das Nações,Basic,Annual,26.16,No,No,3.7,1.7,24,3.0,No
+FL10233,2023-11-27,31.0,Male,Almada,Standard,Monthly,34.9,No,No,5.1,,83,2.0,Yes
+FL10317,2024-11-07,41.0,Male,Benfica,Basic,Monthly,24.9,No,No,3.8,1.7,22,,Yes
+FL10677,2023-10-05,44.0,Male,Benfica,Standard,Monthly,,No,Yes,3.4,2.0,19,3.0,No
+FL10271,2023-06-03,29.0,Male,Alvalade,Standard,Monthly,34.9,No,No,8.2,2.2,5,3.0,Yes
+FL10660,2024-06-20,41.0,Male,Almada,Standard,6-Month,32.11,No,No,1.3,2.5,36,3.0,No
+FL10759,2026-03-27,40.0,Female,almada,Premium,Annual,42.42,No,Yes,6.9,0.7,35,,Yes
+FL10286,2025-06-22,42.0,Female,Almada,Basic,6-Month,22.91,No,Yes,2.0,1.7,26,1.0,Yes
+FL10193,2026-03-17,20.0,Female,Parque das Nações,Basic,Annual,21.16,Yes,No,3.5,2.5,15,4.0,No
+FL10771,2026-05-06,54.0,M,Almada,Basic,Monthly,24.9,No,No,4.8,1.5,13,,No
+FL10640,2026-05-24,29.0,Female,Benfica,Standard,Monthly,34.9,Yes,No,5.1,3.1,10,4.0,No
+FL10748,2026-03-08,35.0,Female,Alvalade,Basic,6-Month,22.91,No,Yes,6.3,1.6,22,3.0,Yes
+FL10762,2025-04-04,27.0,Male,Almada,Basic,6-Month,22.91,No,Yes,2.2,2.9,4,3.0,No
+FL10738,2023-01-30,35.0,Male,Oeiras,Basic,Monthly,24.9,No,No,,2.9,8,4.0,Yes
+FL10075,2023-08-14,,F,Almada,Standard,Annual,24.66,No,No,2.0,3.0,4,3.0,No
+FL10243,2024-05-28,,Male,Almada,Standard,Annual,29.66,No,No,3.8,1.0,1,1.0,Yes
+FL10230,2026-04-20,35.0,Male,Almada,Basic,Annual,21.16,No,Yes,5.1,1.2,14,2.0,No
+FL10129,2025-10-09,16.0,Male,Parque das Nações,Basic,Monthly,29.9,No,No,8.2,1.5,1,2.0,Yes
+FL10639,2026-03-08,30.0,Male,Alvalade,Basic,6-Month,22.91,No,No,6.3,1.8,38,4.0,No
+FL10110,2021-10-04,39.0,Male,Benfica,Basic,Monthly,24.9,No,Yes,1.9,3.3,21,4.0,No
+FL10026,2026-04-26,34.0,Male,Benfica,Basic,Annual,21.16,No,Yes,5.2,1.5,46,,Yes
+FL10453,2026-06-24,50.0,Male,Alvalade,Premium,Annual,42.42,No,Yes,1.6,0.8,20,2.0,Yes
+FL10452,2024-05-28,41.0,Female,Alvalade,Basic,Annual,21.16,No,No,2.9,1.1,46,4.0,No
+FL10569,2025-11-21,26.0,Female,Oeiras,Basic,6-Month,22.91,No,Yes,,3.8,0,5.0,No
+FL10739,2022-03-22,47.0,Female,Almada,Basic,Monthly,24.9,No,Yes,2.7,1.2,23,2.0,Yes
+FL10306,2023-08-21,44.0, Female,Benfica,Standard,Annual,29.66,No,Yes,3.6,2.1,8,4.0,No
+FL10257,2025-07-25,38.0,Female,Benfica,Standard,6-Month,32.11,No,Yes,4.8,2.7,17,3.0,No
+FL10541,2023-11-21,,Male,Parque das Nações,Premium,Monthly,54.9,Yes,No,1.7,2.4,2,4.0,No
+FL10657,2023-06-12,44.0,Female,Almada,Standard,Monthly,34.9,No,,3.5,3.6,2,2.0,No
+FL10100,2026-05-22,25.0,Female,Parque das Nações,Basic,Monthly,,No,Yes,2.7,3.1,5,4.0,No
+FL10025,2025-09-06,37.0,Male,Parque das Nações,Basic,6-Month,27.91,No,No,2.6,2.0,6,4.0,No
+FL10502,2026-01-24,36.0,Male,Benfica,Basic,Annual,21.16,No,No,1.1,2.2,8,2.0,No
+FL10223,2024-08-15,35.0,Female,Parque das Nações,Basic,Annual,26.16,No,No,6.3,2.3,0,4.0,No
+FL10284,2025-04-13,52.0,Male,Oeiras,Basic,Annual,21.16,No,No,2.4,2.7,11,3.0,No
+FL10663,2024-05-04,28.0,Female,Parque das Nações,Basic,6-Month,27.91,No,No,,2.6,3,5.0,No
+FL10219,2025-06-26,41.0,Male,Parque das Nacoes,Basic,Monthly,29.9,No,Yes,3.1,2.9,3,4.0,No
+FL10534,2026-05-04,20.0,Female,Almada,Standard,6-Month,32.11,No,No,5.5,1.7,4,4.0,No
+FL10396,2021-10-27,47.0,Male,Oeiras,Basic,Monthly,24.9,No,No,3.3,3.2,3,5.0,No
+FL10390,2025-12-05,23.0,,Alvalade,Standard,Monthly,34.9,No,Yes,3.9,,1,5.0,No
+FL10071,2026-03-30,40.0,Female,Parque das Nações,Basic,Monthly,,No,Yes,1.7,2.2,18,3.0,No
+FL10607,2025-02-19,20.0,Male,Almada,Standard,Monthly,34.9,No,Yes,2.0,2.5,11,3.0,Yes
+FL10467,2025-11-16,36.0,Male,Benfica,Standard,Annual,29.66,No,No,2.4,3.2,2,5.0,No
+FL10486,2026-01-27,44.0,Male,Almada,Premium,Annual,42.42,No,Yes,2.7,3.3,1,2.0,No
+FL10674,2024-05-15,29.0,Male,Parque das Nações,Basic,Monthly,29.9,No,No,4.1,1.9,5,5.0,No
+FL10393,2025-01-23,41.0,Female,Parque das Nações,Standard,Annual,29.66,No,Yes,6.5,1.8,36,3.0,Yes
+FL10490,2024-11-27,49.0,Female,Alvalade,Premium,6-Month,40.91,No,No,,0.7,36,3.0,Yes
+FL10719,2026-02-15,36.0,Male,Oeiras,Standard,Monthly,34.9,No,Yes,1.4,2.7,8,3.0,Yes
+FL10464,2023-05-20,38.0,Female,Parque das Nações,Basic,6-Month,27.91,No,No,3.8,1.8,27,3.0,Yes
+FL10800,2025-02-18,42.0,Male,Benfica,Standard,6-Month,32.11,No,No,10.2,1.6,15,3.0,Yes
+FL10500,2026-07-04,25.0,Male,Alvalade,Basic,Annual,16.16,No,No,2.6,,9,4.0,No
+FL10447,2026-02-06,40.0,Female,Oeiras,Basic,Annual,21.16,No,Yes,1.8,4.0,8,3.0,No
+FL10290,2025-11-23,36.0,Male,Oeiras,Standard,Monthly,34.9,No,No,2.1,2.7,23,3.0,Yes
+FL10172,2024-08-28,35.0,Female,Benfica,Standard,Monthly,34.9,No,Yes,3.1,2.9,3,4.0,No
+FL10397,2026-01-02,40.0,Male,Benfica,Standard,6-Month,32.11,No,No,1.8,2.4,9,5.0,No
+FL10229,2025-07-27,41.0,Male,Parque das Nações,Premium,Monthly,54.9,No,No,2.5,2.9,10,4.0,No
+FL10412,2025-01-05,36.0,Male,Almada,Premium,Monthly,49.9,Yes,No,1.5,3.8,2,3.0,No
+FL10784,2026-03-21,36.0,Male,Parque das Nações,Basic,6-Month,27.91,No,No,,2.9,1,4.0,No
+FL10545,2026-02-21,48.0, Female,Oeiras,Basic,Monthly,19.9,No,No,8.2,3.3,2,5.0,Yes
+FL10023,2025-01-23,32.0,Female,Oeiras,Basic,Annual,21.16,No,No,2.9,1.2,12,2.0,No
+FL10665,2024-10-26,44.0,Male,Almada,Basic,Monthly,24.9,No,Yes,2.0,2.2,4,4.0,No
+FL10363,2025-11-06,29.0,M,Oeiras,Basic,Annual,21.16,No,No,13.7,2.4,1,4.0,No
+FL10003,2026-04-06,34.0,Male,Parque das Nações,Basic,6-Month,27.91,No,Yes,4.8,2.1,8,3.0,No
+FL10278,2025-07-04,17.0,Female,Alvalade,Basic,Monthly,24.9,No,Yes,3.4,1.7,68,2.0,Yes
+FL10274,2026-01-13,33.0,Female,Oeiras,Basic,6-Month,22.91,No,No,12.2,1.2,19,2.0,Yes
+FL10767,2025-07-13,41.0,Male,Benfica,Basic,Annual,21.16,No,Yes,0.9,2.1,12,3.0,No
+FL10702,2026-03-25,44.0,Female,Alvalade,Basic,Monthly,24.9,No,No,1.4,1.6,3,2.0,Yes
+FL10133,2024-02-04,49.0,Male,Oeiras,Premium,Monthly,49.9,No,No,6.3,1.7,57,,Yes
+FL10200,2025-08-22,36.0,Female,Benfica,Standard,Monthly,34.9,No,No,3.2,3.2,4,4.0,No
+FL10116,2023-04-16,42.0,Female,Alvalade,Standard,Monthly,29.9,No,No,3.5,,3,4.0,Yes
+FL10352,2025-07-06,44.0,Female,Oeiras,Basic,Monthly,24.9,No,Yes,2.6,2.9,5,3.0,No
+FL10673,2025-05-11,16.0,Female,Oeiras,Basic,6-Month,17.91,No,Yes,,2.1,38,2.0,Yes
+FL10626,2026-06-27,37.0,Male,Oeiras,Basic,6-Month,22.91,No,No,2.6,2.4,13,5.0,No
+FL10400,2026-01-31,39.0,Female,Parque das Nações,Basic,6-Month,27.91,No,Yes,1.6,2.4,47,3.0,Yes
+FL10066,2025-09-07,50.0,Female,Almada,Premium,Monthly,49.9,No,No,11.2,1.6,16,3.0,Yes
+FL10591,2025-11-10,27.0,Female,Parque das Nações,Basic,Monthly,29.9,No,No,3.9,2.6,0,4.0,No
+FL10052,2026-02-18,16.0,Female,Benfica,Standard,Annual,24.66,No,No,2.4,3.0,2,,No
+FL10366,2026-03-01,28.0,Female,Benfica,Standard,Monthly,,Yes,Yes,,2.6,13,3.0,No
+FL10531,2026-01-25,38.0,Female,Oeiras,Basic,Monthly,24.9,No,Yes,,1.2,11,2.0,Yes
+FL10454,2026-05-25,39.0,Male,Oeiras,Basic,6-Month,22.91,No,No,5.2,2.9,7,4.0,No
+FL10570,2024-11-28,37.0,Male,Almada,Basic,Annual,21.16,No,No,2.8,3.2,5,,No
+FL10279,2025-07-30,36.0,Male,Benfica,Standard,6-Month,32.11,No,No,5.0,2.8,9,3.0,Yes
+FL10327,2025-05-22,33.0,Female,Benfica,Basic,6-Month,22.91,No,No,1.6,1.2,69,3.0,Yes
+FL10380,2024-07-29,26.0,Female,Oeiras,Standard,Monthly,34.9,No,No,2.0,1.1,6,2.0,Yes
+FL10728,2026-03-03,32.0,Female,Oeiras,Basic,6-Month,22.91,No,No,5.9,3.2,3,3.0,No
+FL10073,2025-07-23,47.0,Male,Oeiras,Standard,Monthly,34.9,No,Yes,4.5,2.3,7,3.0,No
+FL10446,2025-09-30,28.0,Female,Alvalade,Standard,6-Month,32.11,No,Yes,2.4,3.0,16,4.0,No
+FL10807,2025-09-26,24.0,Male,Oeiras,Basic,Annual,21.16,No,No,4.9,3.3,2,5.0,No
+FL10410,2022-11-01,41.0,Male,Oeiras,Premium,Monthly,49.9,No,Yes,5.1,3.1,6,4.0,No
+FL10082,2026-03-19,22.0,Female,Oeiras,Standard,6-Month,32.11,No,Yes,4.0,2.8,5,4.0,No
+FL10651,2026-07-10,33.0,Female,Oeiras,Standard,Annual,29.66,No,No,3.9,,76,4.0,Yes
+FL10619,2026-01-04,28.0,Female,Benfica,Standard,6-Month,32.11,No,Yes,3.5,3.8,0,5.0,No
+FL10178,2026-01-05,44.0,Female,Alvalade,Standard,Annual,24.66,No,Yes,5.9,3.3,3,4.0,No
+FL10273,2025-05-29,22.0,Female,Almada,Basic,6-Month,,No,No,1.1,3.3,0,4.0,No
+FL10038,2023-10-12,20.0,Male,Benfica,Standard,6-Month,32.11,No,Yes,9.5,2.4,1,4.0,No
+FL10098,2026-01-07,37.0,Female,Almada,Premium,Monthly,49.9,No,Yes,4.6,3.9,0,2.0,No
+FL10677,2023-10-05,44.0,Male,Benfica,Standard,Monthly,,No,Yes,3.4,2.0,19,3.0,No
+FL10203,2025-02-23,19.0,F,Alvalade,Standard,Annual,29.66,No,No,6.0,2.6,12,4.0,No
+FL10533,2024-12-13,16.0,Female,Alvalade,Basic,Monthly,24.9,No,Yes,1.5,3.3,10,4.0,No
+FL10237,2025-10-04,48.0,Male,Benfica,Basic,6-Month,22.91,No,No,4.1,1.3,19,2.0,Yes
+FL10150,2026-03-29,44.0,Male,Benfica,Premium,6-Month,45.91,No,Yes,4.3,2.5,10,3.0,No
+FL10218,2024-06-14,41.0,Female,Almada,Standard,Annual,29.66,No,Yes,7.3,4.3,3,4.0,No
+FL10783,2025-08-23,41.0,Female,Oeiras,Basic,Monthly,24.9,No,No,,2.4,15,,No
+FL10653,2022-10-27,58.0,Male,Parque das Nações,Basic,Monthly,29.9,No,No,2.5,1.9,2,3.0,No
+FL10264,2026-06-05,35.0,Male,Oeiras,Basic,Monthly,24.9,No,No,2.7,2.2,0,3.0,No
+FL10614,2024-11-09,,Male,Oeiras,Basic,Monthly,24.9,No,No,2.1,21.0,4,3.0,Yes
+FL10754,2026-04-26,26.0,Male,Alvalade,Basic,Monthly,24.9,No,No,3.7,0.4,1,3.0,Yes
+FL10473,2026-07-05,22.0,Male,Alvalade,Standard,Annual,29.66,No,Yes,1.3,2.5,24,4.0,No
+FL10768,2026-07-24,46.0,Male,Almada,Premium,Monthly,44.9,No,Yes,3.6,2.8,1,2.0,Yes
+FL10194,2026-07-23,41.0,Female,Parque das Nações,Standard,Annual,34.66,No,No,,2.8,9,4.0,Yes
+FL10236,2025-02-12,33.0,Female,Benfica,Basic,Annual,21.16,No,No,7.0,3.0,6,5.0,No
+FL10683,2026-02-07,55.0,Male,Oeiras,Premium,Monthly,49.9,Yes,Yes,8.2,3.3,5,5.0,No
+FL10056,2026-06-14,33.0,Female,Oeiras,Basic,Annual,21.16,Yes,No,3.3,3.2,0,,No
+FL10303,2024-09-20,35.0,Male,Alvalade,Basic,6-Month,22.91,No,Yes,4.0,2.8,4,4.0,No
+FL10097,2025-12-24,63.0,Male,Parque das Nações,Basic,Monthly,29.9,No,Yes,3.8,3.9,0,5.0,No
+FL10142,2026-03-13,33.0,Male,Benfica,Premium,6-Month,45.91,No,Yes,4.9,2.0,6,3.0,Yes
+FL10571,2026-03-18,36.0,Female,Oeiras,Basic,6-Month,22.91,No,Yes,2.1,2.3,24,2.0,Yes
+FL10775,2026-03-01,31.0,Male,Benfica,Basic,Monthly,24.9,No,No,1.7,2.8,0,4.0,No
+FL10474,2025-10-09,51.0,Male,Almada,Basic,Monthly,24.9,Yes,No,5.2,2.9,14,4.0,No
+FL10413,2025-12-06,36.0,Male,Almada,Standard,Annual,29.66,No,No,3.6,1.9,2,2.0,Yes
+FL10121,2025-03-11,39.0,Female,Oeiras,Basic,Monthly,24.9,No,Yes,1.7,2.3,15,3.0,No
+FL10335,2026-03-21,45.0,Male,Oeiras,Basic,Monthly,24.9,No,,2.8,2.1,81,,Yes
+FL10638,2025-05-25,45.0,Male,OEIRAS,Basic,6-Month,22.91,No,No,3.6,3.4,2,4.0,No
+FL10684,2025-10-29,46.0,Male,Parque das Nações,Basic,Annual,26.16,No,No,3.7,1.7,24,3.0,No
+FL10811,2025-09-08,42.0,Female,Benfica,Basic,Monthly,24.9,No,No,0.9,2.3,6,4.0,Yes
+FL10004,2025-03-11,39.0,Female,Benfica,Standard,Monthly,34.9,No,No,4.9,,15,3.0,Yes
+FL10059,2025-12-10,16.0,Female,Alvalade,Standard,Monthly,34.9,No,Yes,6.9,2.0,27,4.0,Yes
+FL10224,2024-05-29,40.0,Female,Parque das Nações,Standard,Monthly,39.9,No,Yes,2.6,3.4,6,5.0,No
+FL10376,2023-01-07,37.0,Female,Alvalade,Standard,Monthly,34.9,No,No,5.5,2.7,6,4.0,Yes
+FL10102,2024-03-18,43.0,Female,Alvalade,Standard,Annual,29.66,No,Yes,2.5,2.7,5,3.0,No
+FL10222,2026-07-20,40.0,Female,Parque das Nações,Standard,Annual,34.66,No,Yes,2.1,1.3,19,3.0,Yes
+FL10319,2025-11-02,23.0,Female,Alvalade,Premium,Monthly,49.9,Yes,Yes,1.8,3.0,34,3.0,No
+FL10431,2025-09-01,24.0,Male,Parque das Nações,Premium,Monthly,54.9,No,Yes,1.1,2.0,19,3.0,No
+FL10053,2026-05-27,36.0,Female,Benfica,Standard,Monthly,34.9,No,No,6.2,2.2,4,3.0,No
+FL10018,2026-05-15,47.0,Female,Benfica,Standard,Monthly,34.9,No,Yes,1.0,2.4,2,2.0,No
+FL10156,2025-12-05,33.0,Female,Alvalade,Basic,Monthly,24.9,No,Yes,3.1,1.6,6,3.0,No
+FL10552,2023-09-20,55.0,Female,Alvalade,Premium,Monthly,44.9,No,Yes,8.3,2.1,5,4.0,No
+FL10249,2025-10-30,44.0,Male,Alvalade,Basic,Monthly,24.9,No,No,10.2,,177,3.0,Yes
+FL10250,2022-09-13,40.0,Male,Alvalade,Standard,6-Month,32.11,Yes,No,1.7,3.1,7,5.0,No
+FL10666,2026-06-24,29.0,Male,Alvalade,Basic,Monthly,24.9,No,No,10.6,0.7,17,,Yes
+FL10695,2025-09-23,55.0,Male,Oeiras,Standard,Monthly,34.9,No,No,1.8,,0,,No
+FL10031,2026-04-21,44.0,female,Alvalade,Standard,6-Month,32.11,No,No,6.9,1.7,9,3.0,Yes
+FL10809,2026-04-13,25.0,Female,Almada,Basic,Monthly,24.9,No,No,185.0,0.4,28,2.0,Yes
+FL10797,2025-05-30,37.0,Male,Benfica,Premium,6-Month,45.91,No,No,2.5,2.0,0,4.0,No
+FL10118,2026-01-21,50.0,Female,Parque das Nações,Standard,6-Month,37.11,No,Yes,4.2,2.4,18,3.0,No
+FL10351,2024-05-26,43.0,Female,Alvalade,Basic,Annual,21.16,No,Yes,4.8,2.8,29,2.0,No
+FL10117,2025-03-03,48.0,Male,alvalade,Standard,Monthly,34.9,No,Yes,1.5,2.5,46,4.0,No
+FL10455,2023-07-30,50.0,Male,Benfica,Premium,6-Month,45.91,Yes,No,1.9,4.0,2,5.0,No
+FL10542,2025-01-14,35.0,Female,Oeiras,Standard,Annual,29.66,No,No,3.7,0.7,51,,Yes
+FL10579,2024-05-19,17.0,Female,Alvalade,Basic,Monthly,24.9,No,No,5.5,2.4,1,4.0,Yes
+FL10028,2026-05-05,43.0,Female,Parque das Nações,Standard,Annual,29.66,No,Yes,14.0,2.0,28,3.0,Yes
+FL10308,2025-12-26,31.0,Female,Benfica,Standard,Monthly,34.9,Yes,No,,2.2,22,4.0,Yes
+FL10478,2025-04-04,29.0,Male,Almada,Basic,Monthly,24.9,No,Yes,1.4,2.4,15,2.0,Yes
+FL10201,2024-05-07,38.0,Female,Oeiras,Basic,Monthly,24.9,No,No,1.4,3.6,4,,No
+FL10717,2026-05-10,28.0,Male,Oeiras,Standard,Monthly,34.9,No,Yes,4.9,3.2,10,3.0,No
+FL10737,2022-09-02,45.0,Male,Benfica,Basic,6-Month,22.91,No,No,3.7,0.4,47,3.0,Yes
+FL10650,2026-02-15,,Male,Alvalade,Premium,Monthly,49.9,No,Yes,,2.6,8,3.0,Yes
+FL10421,2025-07-18,35.0,Female,Alvalade,Standard,6-Month,32.11,No,Yes,1.6,1.7,0,4.0,No
+FL10438,2025-05-03,33.0,Male,Benfica,Basic,Annual,21.16,No,No,2.3,2.1,1,3.0,No
+FL10324,2024-12-02,43.0,Male,Oeiras,Premium,Monthly,49.9,No,No,4.0,1.5,5,3.0,Yes
+FL10281,2025-10-10,,Female,Oeiras,Standard,Annual,29.66,No,Yes,2.0,4.0,4,4.0,No
+FL10776,2026-07-02,17.0,Male,Parque das Nações,Basic,Monthly,29.9,No,Yes,4.3,0.9,22,4.0,Yes
+FL10524,2025-03-04,37.0,Male,Parque das Nações,Standard,Annual,34.66,No,No,1.9,1.6,1,3.0,No
+FL10208,2023-12-07,16.0,Male,Alvalade,Basic,Monthly,19.9,No,No,2.7,2.0,10,3.0,Yes
+FL10747,2025-09-02,17.0,Male,Oeiras,Standard,6-Month,32.11,No,Yes,5.3,1.9,1,2.0,No
+FL10024,2024-01-02,47.0,Male,Alvalade,Standard,Annual,29.66,No,No,2.1,1.8,22,,No
+FL10714,2025-09-17,32.0,Female,Almada,Standard,Monthly,34.9,No,Yes,2.6,1.7,27,,Yes
+FL10621,2026-04-01,22.0,Female,Oeiras,Standard,Monthly,34.9,Yes,Yes,2.3,3.7,5,3.0,No
+FL10155,2024-10-14,33.0,Female,Oeiras,Basic,Monthly,19.9,Yes,No,3.7,2.7,14,4.0,No
+FL10703,2024-06-22,44.0,Female,Almada,Standard,Monthly,34.9,No,Yes,1.7,2.5,5,3.0,No
+FL10594,2024-02-07,57.0,Male,Alvalade,Basic,Monthly,24.9,No,Yes,13.9,1.9,39,3.0,Yes
+FL10641,2026-03-16,31.0,Male,Oeiras,Basic,Annual,21.16,No,No,0.9,4.7,2,,No
+FL10763,2025-01-23,34.0,Female,Parque das Nações,Basic,Annual,26.16,No,Yes,2.3,2.6,3,4.0,No
+FL10782,2025-11-22,21.0,Male ,Oeiras,Standard,Annual,29.66,Yes,Yes,1.3,2.6,19,4.0,No
+FL10716,2025-08-25,29.0,Male ,Parque das Nações,Premium,Monthly,,Yes,Yes,1.5,3.7,1,4.0,No
+FL10436,2025-05-07,25.0,Female,Alvalade,Basic,6-Month,22.91,No,Yes,1.0,3.7,6,4.0,No
+FL10263,2025-05-01,28.0,Male,Benfica,Standard,Monthly,34.9,No,Yes,4.5,1.7,11,2.0,Yes
+FL10083,2026-03-22,46.0,Female,Parque das Nações,Premium,Monthly,54.9,Yes,Yes,2.1,1.7,56,,No
+FL10409,2025-05-03,37.0,Male,Alvalade,Basic,6-Month,22.91,No,Yes,3.8,2.5,30,,Yes
+FL10601,2025-10-10,51.0,Female,Parque das Nações,Standard,6-Month,37.11,No,Yes,3.0,,10,2.0,No
+FL10039,2025-02-19,49.0,Female,Almada,Premium,Monthly,49.9,Yes,Yes,2.3,1.8,1,1.0,Yes
+FL10527,2025-10-05,37.0,Female,Almada,Basic,Monthly,24.9,No,Yes,1.5,3.1,20,3.0,No
+FL10334,2026-06-24,34.0,Male,Oeiras,Basic,Monthly,19.9,No,No,3.4,2.3,4,3.0,Yes
+FL10011,2026-02-24,35.0,Male,Almada,Standard,Annual,29.66,No,Yes,3.6,3.0,12,3.0,No
+FL10691,2023-03-09,41.0,Male,Alvalade,Basic,Monthly,24.9,No,Yes,1.5,2.4,1,4.0,No
+FL10320,2023-08-28,30.0,Female,Alvalade,Standard,Annual,29.66,Yes,Yes,9.0,1.5,2,4.0,No
+FL10033,2026-01-24,34.0,Female,Oeiras,Premium,Annual,42.42,No,Yes,5.7,2.3,21,4.0,No
+FL10419,2024-05-18,38.0,Female,Alvalade,Premium,Monthly,49.9,No,Yes,1.6,1.0,23,3.0,Yes
+FL10722,2026-01-09,34.0,Male,Oeiras,Standard,Monthly,29.9,No,No,3.1,3.7,0,4.0,No
+FL10282,2023-11-06,42.0,Female,Alvalade,Premium,Annual,42.42,Yes,Yes,2.1,3.4,13,4.0,No
+FL10465,2023-08-06,41.0,Male,Alvalade,Premium,Annual,42.42,Yes,No,,3.1,6,4.0,No
+FL10734,2022-08-05,39.0,Male ,Alvalade,Premium,Monthly,49.9,Yes,No,3.0,3.8,2,5.0,No
+FL10479,2020-10-30,43.0,Female,Benfica,Standard,Annual,29.66,No,Yes,3.0,2.8,2,4.0,No
+FL10741,2026-01-03,31.0,Male,Oeiras,Basic,Monthly,24.9,No,Yes,2.0,3.8,4,,No
+FL10353,2026-02-22,46.0,Female,Alvalade,Standard,Annual,29.66,No,No,4.3,1.8,3,4.0,No
+FL10544,2025-05-09,38.0,Male,Alvalade,Basic,6-Month,22.91,No,No,8.9,0.7,14,3.0,Yes
+FL10090,2026-04-13,40.0,Male,Almada,Standard,Annual,29.66,No,Yes,3.1,2.9,8,2.0,No
+FL10214,2025-11-22,26.0,Male,Benfica,Standard,Annual,29.66,No,No,1.4,2.7,3,4.0,No
+FL10322,2025-01-10,39.0,Female,Oeiras,Basic,Monthly,24.9,No,No,1.9,2.6,1,5.0,No
+FL10685,2025-03-02,23.0,Female,Parque das Nações,Basic,Annual,26.16,No,No,,2.0,9,4.0,No
+FL10134,2025-03-20,17.0,Male,Almada,Basic,Annual,21.16,No,No,4.9,3.3,8,4.0,No
+FL10347,2025-05-30,42.0,Male,Parque das Nacoes,Standard,Monthly,34.9,No,Yes,4.4,4.3,2,5.0,No
+FL10505,2026-03-31,45.0,Female,Alvalade,Premium,Monthly,49.9,No,No,11.2,1.3,18,2.0,Yes
+FL10008,2026-03-28,,Female,Alvalade,Premium,6-Month,45.91,No,Yes,2.4,4.6,1,4.0,No
+FL10483,2026-05-19,39.0,Male,Alvalade,Standard,Monthly,34.9,Yes,Yes,1.4,2.9,13,2.0,No
+FL10745,2025-02-17,16.0,Male,Parque das Nações,Basic,Annual,26.16,No,Yes,11.2,3.4,7,5.0,No
+FL10636,2025-11-19,45.0,Female,Almada,Standard,Annual,29.66,No,No,3.1,2.6,12,2.0,No
+FL10188,2025-12-04,53.0,Female,Alvalade,Basic,Monthly,24.9,No,No,2.4,1.6,4,4.0,Yes
+FL10123,2024-07-30,43.0,Female,Benfica,Basic,6-Month,22.91,No,No,1.9,1.6,20,,No
+FL10041,2025-09-27,37.0,Male,Oeiras,Premium,Monthly,49.9,Yes,Yes,9.4,3.3,30,3.0,No
+FL10305,2024-10-19,37.0,female,Alvalade,Premium,Monthly,49.9,Yes,Yes,1.5,2.4,14,3.0,No
+FL10424,2026-01-14,64.0,Male,Oeiras,Standard,Annual,29.66,No,No,2.0,3.2,5,3.0,No
+FL10724,2024-07-29,22.0, Female,Almada,Basic,6-Month,22.91,No,No,8.8,1.5,11,3.0,No
+FL10173,2026-02-06,27.0,Female,Parque das Nações,Standard,Monthly,39.9,No,No,3.1,2.8,15,4.0,No
+FL10285,2026-04-13,41.0,Male,Almada,Premium,6-Month,45.91,No,No,1.6,2.4,27,3.0,No
+FL10721,2026-05-31,45.0,M,Almada,Basic,Annual,21.16,No,No,1.7,,2,3.0,No
+FL10241,2022-09-12,28.0,Male,Oeiras,Standard,Annual,29.66,Yes,Yes,2.4,4.1,6,3.0,No
+FL10592,2024-08-27,28.0,F,Parque das Nações,Basic,Annual,26.16,No,Yes,3.8,1.7,41,2.0,Yes
+FL10597,2026-04-21,35.0,Male,Oeiras,Standard,6-Month,32.11,Yes,Yes,2.2,2.6,5,2.0,No
+FL10659,2024-04-15,22.0,Female,Almada,Basic,6-Month,17.91,No,No,2.8,1.9,2,,No
+FL10572,2025-11-30,36.0,Female,almada,Standard,Annual,29.66,No,Yes,3.4,3.1,4,3.0,No
+FL10246,2025-02-05,47.0,,Alvalade,Basic,Annual,21.16,No,Yes,1.9,3.1,0,3.0,No
+FL10057,2023-03-01,26.0,Female,Parque das Nações,Basic,Monthly,29.9,No,No,3.2,2.9,2,3.0,Yes
+FL10404,2025-11-04,28.0,Male,alvalade,Standard,6-Month,32.11,No,Yes,4.0,2.3,7,3.0,No
+FL10072,2026-06-11,21.0,Male,Benfica,Standard,Monthly,34.9,Yes,Yes,7.5,3.2,5,4.0,No
+FL10610,2025-09-04,44.0,Male,Parque das Nações,Premium,6-Month,50.91,No,No,1.4,2.7,3,4.0,No
+FL10146,2026-05-12,,Male,Alvalade,Standard,6-Month,32.11,No,No,9.9,0.9,5,,Yes
+FL10091,2026-03-23,55.0,Female,Almada,Basic,Monthly,24.9,No,No,5.8,1.4,16,2.0,Yes
+FL10167,2025-08-18,39.0,Male,Almada,Premium,6-Month,45.91,No,Yes,7.8,2.8,1,2.0,No
+FL10499,2025-06-10,28.0,Female,Alvalade,Standard,Monthly,34.9,No,No,,2.6,1,3.0,No
+FL10171,2026-07-24,16.0,Male,Alvalade,Basic,Monthly,24.9,No,No,,2.6,0,5.0,No
+FL10311,2026-04-16,20.0,Female,Alvalade,Basic,Annual,21.16,No,No,,2.5,5,1.0,Yes
+FL10670,2024-01-06,26.0,Male,Benfica,Basic,Monthly,24.9,No,No,1.6,2.7,50,3.0,Yes
+FL10360,2024-12-05,33.0,Male,Parque das Nações,Basic,6-Month,27.91,No,No,6.1,,10,2.0,Yes
+FL10094,2025-10-04,21.0,Female,OEIRAS,Basic,Annual,21.16,No,Yes,1.7,2.4,81,3.0,No
+FL10488,2024-11-21,41.0,Female,Parque das Nações,Basic,6-Month,22.91,No,Yes,4.7,1.6,21,2.0,Yes
+FL10712,2026-07-01,36.0,Female,Almada,Standard,Annual,29.66,No,No,3.1,2.6,4,,No
+FL10609,2026-07-05,26.0,,Parque das Nações,Basic,6-Month,27.91,No,Yes,5.3,3.4,2,3.0,No
+FL10377,2026-05-08,30.0,Female,Almada,Basic,6-Month,22.91,No,Yes,1.8,0.6,60,,Yes
+FL10244,2025-03-28,23.0,Female,Parque das Nações,Premium,6-Month,50.91,No,No,2.5,1.2,6,,No
+FL10088,2024-08-24,35.0,Female,Parque das Nações,Standard,Annual,34.66,No,No,3.5,1.4,4,2.0,No
+FL10215,2025-04-19,32.0,,Alvalade,Premium,Monthly,44.9,Yes,Yes,,3.4,6,3.0,No
+FL10345,2025-08-21,39.0,Female,Oeiras,Basic,6-Month,22.91,No,Yes,3.3,1.8,63,2.0,Yes
+FL10174,2026-03-29,34.0,Male,Almada,Standard,Annual,29.66,No,No,3.4,2.2,4,3.0,No
+FL10643,2024-12-12,49.0,Male,Alvalade,Standard,Monthly,29.9,No,Yes,4.9,3.1,28,4.0,No
+FL10292,2023-11-09,39.0,Male,Benfica,Standard,Annual,29.66,No,Yes,3.1,1.9,28,3.0,Yes
+FL10628,2023-11-15,26.0,Female,Oeiras,Standard,Annual,29.66,No,No,5.1,,2,3.0,No
+FL10119,2020-10-30,26.0,female,Alvalade,Premium,6-Month,40.91,No,Yes,4.4,3.4,1,5.0,No
+FL10120,2022-08-25,28.0,Male,Parque das Nações,Basic,Monthly,29.9,No,No,4.9,1.8,31,3.0,Yes
+FL10164,2022-04-28,23.0,Male,Oeiras,Basic,Annual,21.16,No,No,1.8,1.8,3,,No
+FL10751,2025-01-02,47.0,Female,Oeiras,Premium,Annual,42.42,Yes,No,4.7,0.4,13,1.0,No
+FL10385,2025-12-21,31.0,Female,Benfica,Basic,Annual,21.16,Yes,Yes,6.9,2.5,14,4.0,No
+FL10598,2024-10-27,26.0,Female,Benfica,Standard,Annual,29.66,Yes,Yes,6.0,3.6,15,4.0,No
+FL10395,2024-11-06,21.0, Female,Parque das Nações,Standard,Annual,34.66,No,Yes,4.4,4.7,5,4.0,No
+FL10402,2025-06-21,40.0,Female,Benfica,Standard,Monthly,34.9,No,No,6.2,2.5,21,4.0,No
+FL10405,2024-10-04,33.0,Female,Alvalade,Standard,Monthly,34.9,No,Yes,2.6,3.1,4,4.0,No
+FL10481,2024-03-30,25.0,Female,Alvalade,Standard,6-Month,32.11,No,Yes,4.8,15.5,6,3.0,No
+FL10509,2025-09-20,47.0,Male,Benfica,Premium,6-Month,45.91,No,No,4.4,2.8,13,3.0,No
+FL10163,2022-07-01,17.0,Male,Benfica,Standard,Annual,29.66,No,No,5.0,2.4,9,3.0,No
+FL10321,2023-02-06,27.0,Male,Oeiras,Standard,Annual,29.66,No,No,4.2,2.3,1,2.0,No
+FL10115,2025-09-06,29.0,Male,Benfica,Basic,Monthly,24.9,No,No,2.4,3.5,2,5.0,No
+FL10159,2023-02-19,38.0,Male,Alvalade,Basic,Annual,21.16,No,No,3.8,2.3,1,5.0,No
+FL10151,2026-02-16,29.0,Male,Almada,Standard,Monthly,34.9,No,Yes,2.7,2.8,6,2.0,No
+FL10510,2022-10-17,24.0,Female,Oeiras,Basic,Annual,21.16,No,,9.1,2.6,9,3.0,No
+FL10423,2026-04-12,50.0,Male,Parque das Nações,Standard,Annual,34.66,No,Yes,4.4,3.3,5,4.0,No
+FL10604,2023-04-02,27.0,Male,Benfica,Standard,Annual,29.66,No,Yes,2.6,5.0,0,4.0,No
+FL10369,2024-09-29,27.0,Male,Almada,Standard,Annual,29.66,No,No,9.4,1.9,59,4.0,Yes
+FL10032,2025-09-17,42.0,Female,Almada,Standard,Annual,29.66,No,Yes,4.3,2.7,1,3.0,No
+FL10378,2025-12-04,46.0,Female,Benfica,Standard,6-Month,32.11,No,Yes,3.3,2.3,12,,No
+FL10515,2026-02-18,38.0, Female,Parque das Nações,Basic,6-Month,27.91,No,Yes,4.2,4.1,7,3.0,No
+FL10021,2024-12-17,40.0,Male,Parque das Nações,Basic,Monthly,29.9,No,No,6.5,1.8,6,3.0,Yes
+FL10114,2025-05-05,49.0,Female,Alvalade,Basic,Annual,16.16,No,Yes,1.4,1.6,55,,Yes
+FL10794,2024-02-06,36.0,Female,Alvalade,Standard,Annual,29.66,Yes,No,5.4,1.3,2,4.0,No
+FL10001,2026-01-28,29.0,Male,Alvalade,Standard,6-Month,32.11,No,No,2.9,1.3,38,3.0,Yes
+FL10442,2025-02-11,49.0,Male,Parque das Nações,Standard,Monthly,39.9,No,Yes,1.7,3.8,5,2.0,No
+FL10692,2024-11-25,43.0,Female,Parque das Nações,Basic,6-Month,27.91,No,Yes,3.0,1.5,96,4.0,Yes
+FL10777,2025-09-01,,Female,Oeiras,Premium,Annual,42.42,No,Yes,2.4,2.7,3,2.0,No
+FL10796,2023-07-18,37.0,Female,Oeiras,Standard,Monthly,34.9,No,Yes,1.8,2.2,68,,No
+FL10543,2026-04-28,33.0,Female,Oeiras,Premium,6-Month,45.91,No,Yes,5.3,1.5,37,2.0,Yes
+FL10259,2026-06-20,24.0,Male,Almada,Standard,Monthly,34.9,No,Yes,3.3,4.2,2,5.0,No
+FL10790,2024-09-30,45.0,Male,Parque das Nações,Basic,Monthly,29.9,No,No,2.1,1.4,2,,Yes
+FL10315,2026-05-01,40.0,Male,Almada,Premium,Monthly,49.9,No,Yes,,3.1,2,3.0,No
+FL10690,2025-06-12,23.0,Female,Almada,Standard,Monthly,34.9,No,Yes,4.5,2.6,21,3.0,No
+FL10136,2025-03-25,46.0,Female,Oeiras,Standard,Annual,29.66,No,Yes,8.5,1.0,46,4.0,Yes
+FL10546,2025-04-05,61.0,Female,Parque das Nações,Standard,Annual,34.66,No,No,2.9,2.4,13,3.0,No
+FL10005,2023-12-31,29.0,Female,Benfica,Basic,Monthly,24.9,No,No,,1.0,85,3.0,Yes
+FL10485,2026-05-18,20.0,Female,Alvalade,Standard,Monthly,34.9,No,Yes,2.7,4.1,1,,No
+FL10325,2026-04-24,41.0,Male,Parque das Nações,Basic,6-Month,,No,No,4.3,1.3,7,3.0,Yes
+FL10331,2026-05-28,23.0,Female,Benfica,Premium,Annual,37.42,No,Yes,2.5,2.3,8,3.0,Yes
+FL10450,2024-11-24,52.0,Male,Parque das Nações,Premium,Annual,47.42,Yes,Yes,1.7,2.9,5,3.0,No
+FL10340,2024-07-17,16.0,Male,Almada,Basic,6-Month,22.91,No,Yes,4.8,3.4,1,3.0,No
+FL10298,2024-04-23,36.0,Female,Alvalade,Basic,Monthly,,No,No,2.0,1.1,23,,Yes
+FL10081,2026-02-09,50.0,Male,Benfica,Premium,Monthly,49.9,Yes,Yes,3.3,1.4,21,3.0,Yes
+FL10715,2025-06-19,34.0,Female,Alvalade,Basic,Monthly,24.9,No,No,4.7,2.5,1,3.0,No
+FL10027,2026-03-21,43.0,Female,Alvalade,Basic,Monthly,24.9,No,No,1.8,2.3,3,2.0,Yes
+FL10532,2026-06-06,33.0,Female,Almada,Standard,Monthly,34.9,No,No,5.7,0.4,1,2.0,Yes
+FL10217,2024-05-08,39.0,Female,Benfica,Standard,6-Month,32.11,No,,2.1,3.5,4,4.0,No
+FL10606,2025-03-29,29.0,Female,Parque das Nações,Basic,Annual,26.16,No,Yes,4.5,2.5,26,4.0,No
+FL10344,2025-05-23,44.0,Male,Oeiras,Basic,Monthly,24.9,No,Yes,3.8,,4,3.0,No
+FL10599,2024-06-29,63.0,Female,Almada,Premium,Annual,42.42,No,Yes,2.5,2.3,1,3.0,No
+FL10511,2026-07-24,34.0,Male,Benfica ,Basic,Monthly,24.9,No,Yes,3.8,2.7,21,3.0,Yes
+FL10365,2023-08-06,21.0,M,Almada,Standard,Annual,29.66,No,No,3.2,3.1,1,3.0,No
+FL10504,2026-05-04,27.0,Female,Benfica,Basic,Monthly,19.9,No,No,6.5,2.4,5,3.0,Yes
+FL10148,2025-02-10,35.0,Female,Benfica,Standard,6-Month,32.11,No,Yes,5.0,1.9,39,,No
+FL10015,2025-04-23,42.0,M,Parque das Nações,Basic,6-Month,27.91,No,Yes,3.6,3.4,3,3.0,No
+FL10175,2023-04-25,28.0,Male,Almada,Standard,Monthly,34.9,No,Yes,1.5,2.9,11,3.0,No
+FL10087,2025-07-23,38.0,Female,Parque das Nações,Basic,6-Month,27.91,No,No,2.5,1.3,14,4.0,No
+FL10371,2023-05-13,24.0,Male,Benfica,Basic,6-Month,22.91,No,No,3.6,2.8,39,3.0,Yes
+FL10166,2025-07-21,30.0,Male,Alvalade,Premium,Monthly,49.9,No,Yes,2.0,1.9,10,3.0,No
+FL10718,2023-12-21,17.0,Male,Oeiras,Basic,Annual,21.16,No,No,1.8,1.3,19,,No
+FL10336,2025-01-27,27.0, Female,Benfica,Standard,Monthly,34.9,No,No,4.4,0.5,9,3.0,Yes
+FL10060,2025-11-22,24.0,Male,Oeiras,Standard,Annual,29.66,No,No,4.7,1.0,22,2.0,Yes
+FL10706,2024-08-31,44.0,Female,Benfica,Basic,Annual,21.16,No,,2.5,3.5,2,5.0,No
+FL10539,2023-01-29,36.0,Female,Oeiras,Standard,Monthly,34.9,No,No,22.2,1.8,6,4.0,Yes
+FL10165,2025-09-19,29.0,Female,Benfica,Premium,Annual,42.42,Yes,No,7.1,3.4,2,4.0,No
+FL10355,2025-08-09,23.0,Female,Alvalade,Standard,Annual,29.66,No,Yes,5.1,2.3,3,3.0,No
+FL10611,2026-05-25,34.0,Male,Almada,Basic,6-Month,22.91,No,Yes,2.8,1.5,28,3.0,No
+FL10425,2024-03-13,40.0,Female,Benfica,Basic,Annual,21.16,No,Yes,1.0,3.0,2,3.0,No
+FL10293,2024-11-03,18.0,Female,Almada,Basic,Monthly,24.9,No,No,,0.8,60,1.0,Yes
+FL10042,2025-05-12,16.0,Female,Benfica,Basic,Monthly,24.9,No,Yes,0.9,1.6,23,,No
+FL10362,2025-07-22,46.0,Female,Alvalade,Premium,Annual,37.42,No,Yes,2.1,2.4,12,,Yes
+FL10330,2022-12-24,37.0,Female,Oeiras,Standard,6-Month,32.11,Yes,Yes,1.4,2.1,4,4.0,No
+FL10554,2023-06-14,28.0,Male,Oeiras,Standard,Monthly,34.9,No,Yes,,4.1,7,4.0,No
+FL10430,2024-04-14,41.0,Male,almada,Premium,Annual,42.42,No,No,1.6,1.4,46,2.0,Yes
+FL10080,2024-12-26,35.0,Male,Benfica,Standard,Monthly,34.9,Yes,No,11.4,3.3,5,4.0,No
+FL10769,2024-11-09,51.0,Male,Alvalade,Basic,Monthly,24.9,No,No,4.0,1.7,21,3.0,No
+FL10029,2025-05-04,28.0,Male ,Benfica ,Basic,Monthly,24.9,No,No,2.5,2.2,142,2.0,Yes
+FL10426,2026-02-20,43.0,Male,Alvalade,Standard,6-Month,32.11,No,No,3.1,2.9,2,3.0,No
+FL10516,2025-10-16,25.0,Female,Almada,Basic,Annual,16.16,No,No,4.1,1.9,11,3.0,Yes
+FL10573,2024-08-07,51.0,Male,Parque das Nações,Standard,Monthly,39.9,No,Yes,2.2,3.3,13,4.0,No
+FL10564,2026-05-03,38.0,Female,Oeiras,Premium,Monthly,49.9,No,Yes,5.5,4.2,0,4.0,No
+FL10323,2025-10-13,52.0,Male,Benfica,Basic,Annual,21.16,No,No,5.5,2.8,22,3.0,Yes
+FL10238,2025-07-21,18.0,Female,Oeiras,Basic,6-Month,,No,No,2.2,2.9,4,2.0,No
+FL10379,2025-08-14,37.0,Female,Alvalade,Basic,Annual,21.16,Yes,No,1.3,2.8,12,5.0,No
+FL10255,2024-11-13,45.0,Female,Parque das Nações,Standard,Monthly,39.9,No,No,3.2,1.3,15,4.0,Yes
+FL10608,2022-08-10,40.0,Male,Alvalade,Standard,Annual,29.66,No,Yes,13.4,,11,4.0,No
+FL10459,2024-11-12,24.0,Male,Alvalade,Standard,Annual,29.66,No,Yes,7.1,2.3,15,3.0,No
+FL10803,2026-06-10,48.0,Female,Oeiras,Premium,6-Month,45.91,No,Yes,2.6,2.4,25,4.0,No
+FL10384,2025-08-17,25.0,Male,Alvalade,Basic,6-Month,22.91,No,No,3.0,2.6,38,3.0,No
+FL10314,2023-01-29,28.0,Female,Almada,Basic,Monthly,24.9,No,Yes,4.5,3.4,1,3.0,No
+FL10085,2025-04-08,49.0,Male,Alvalade,Standard,6-Month,32.11,Yes,No,4.9,0.5,87,3.0,No
+FL10063,2025-12-30,38.0,Male,Parque das Nações,Basic,6-Month,22.91,No,Yes,1.5,2.9,0,4.0,No
+FL10799,2023-09-05,26.0,Male,Benfica,Basic,Annual,16.16,No,No,4.8,1.1,15,4.0,No
+FL10137,2024-09-27,40.0,Female,Oeiras,Standard,Annual,29.66,Yes,Yes,4.5,4.1,1,5.0,No
+FL10112,2026-06-12,52.0,Male,Benfica,Basic,Monthly,24.9,Yes,Yes,,3.0,6,3.0,No
+FL10195,2024-12-26,51.0,Male,OEIRAS,Premium,Annual,42.42,No,Yes,1.2,4.8,1,4.0,No
+FL10341,2025-12-22,47.0,Male,Almada,Standard,Monthly,34.9,No,Yes,2.6,4.0,2,5.0,No
+FL10179,2024-04-17,45.0,Male,Oeiras,Standard,Annual,29.66,No,Yes,,3.4,6,3.0,No
+FL10044,2024-08-27,34.0,Male,Oeiras,Standard,6-Month,32.11,No,No,2.7,2.3,12,3.0,Yes
+FL10596,2026-07-24,45.0,Female,Alvalade,Standard,Annual,29.66,No,Yes,4.5,2.9,1,3.0,No
+FL10348,2026-04-17,45.0,Male,Alvalade,Basic,Monthly,24.9,No,Yes,1.3,3.6,7,3.0,No
+FL10458,2026-07-21,40.0,Female,Oeiras,Premium,Annual,42.42,No,Yes,5.8,3.5,7,3.0,No
+FL10497,2023-03-01,60.0,Female,Parque das Nações,Standard,Monthly,34.9,No,No,5.2,2.3,0,4.0,No
+FL10686,2026-04-01,31.0,Female,Oeiras,Standard,6-Month,32.11,No,No,5.1,1.6,15,2.0,Yes
+FL10512,2025-07-05,46.0,Male,Parque das Nações,Basic,Annual,26.16,No,No,7.3,2.3,2,4.0,No
+FL10294,2024-07-10,34.0,Female,Benfica,Basic,Annual,21.16,No,Yes,4.8,1.6,2,3.0,No
+FL10130,2024-04-21,48.0,Female,Parque das Nações,Premium,Monthly,54.9,No,Yes,1.9,2.1,10,4.0,No
+FL10338,2026-01-09,20.0,Male,Parque das Nações,Basic,Annual,26.16,No,,4.5,3.9,1,4.0,No
+FL10125,2024-09-24,16.0,Male,Benfica,Premium,Annual,42.42,Yes,Yes,3.7,1.8,11,3.0,No
+FL10778,2024-09-12,47.0,Male,Parque das Nações,Standard,6-Month,37.11,No,Yes,1.6,3.1,1,4.0,No
+FL10227,2026-01-16,44.0,Female,Parque das Nações,Basic,Annual,26.16,No,Yes,2.5,4.0,2,3.0,No
+FL10269,2024-02-07,43.0,Male,almada,Premium,6-Month,45.91,Yes,No,4.1,2.6,8,2.0,No
+FL10792,2025-10-12,49.0,Female,Parque das Nações,Standard,Monthly,39.9,Yes,No,1.8,3.3,6,4.0,No
+FL10104,2026-01-22,33.0,Male,Benfica,Standard,6-Month,27.11,No,No,2.2,1.5,18,3.0,No
+FL10696,2026-04-03,28.0,Male,Oeiras,Basic,Annual,21.16,No,No,5.3,1.9,37,3.0,Yes
+FL10228,2025-07-01,23.0,Male,Almada,Standard,Annual,29.66,No,Yes,1.7,3.7,1,3.0,No
+FL10720,2022-04-23,31.0,Male,Alvalade,Basic,6-Month,22.91,No,Yes,1.9,3.0,2,3.0,No
+FL10302,2024-10-16,41.0,Male,Benfica,Basic,Monthly,24.9,No,No,4.1,2.1,5,4.0,No
+FL10276,2026-03-11,38.0,Male,Parque das Nações,Standard,Monthly,39.9,No,Yes,4.9,2.5,5,2.0,Yes
+FL10127,2026-01-12,41.0,Female,Oeiras,Standard,Monthly,29.9,No,Yes,6.5,3.2,1,,No
+FL10406,2025-09-27,21.0,female,OEIRAS,Basic,6-Month,22.91,No,Yes,8.6,3.3,5,4.0,No
+FL10725,2023-07-19,40.0,Male,Oeiras,Standard,Monthly,34.9,No,No,2.7,2.5,23,4.0,Yes
+FL10037,2026-05-11,27.0,Female,Parque das Nações,Standard,Annual,34.66,No,Yes,3.4,1.5,22,2.0,Yes
+FL10140,2023-07-29,33.0,Male,Oeiras,Standard,6-Month,,No,No,5.8,1.8,10,4.0,Yes
+FL10304,2025-11-06,32.0,Female,Parque das Nações,Basic,6-Month,27.91,Yes,No,5.0,0.0,8,2.0,Yes
+FL10268,2026-04-17,47.0,Male,Alvalade,Basic,Annual,21.16,No,Yes,3.0,3.3,0,3.0,No
+FL10213,2025-09-02,37.0,Male,Benfica,Standard,Monthly,34.9,No,No,2.6,4.0,2,3.0,No
+FL10469,2026-04-10,40.0,Male,Alvalade,Basic,Monthly,24.9,No,No,11.0,2.0,0,4.0,Yes
+FL10199,2020-10-30,35.0,Male,Benfica,Standard,Monthly,34.9,Yes,Yes,5.7,3.7,2,4.0,No
+FL10528,2025-12-08,44.0,Male,Almada,Basic,Monthly,24.9,No,Yes,3.4,2.7,2,2.0,No
+FL10645,2025-03-20,43.0,Female,Alvalade,Premium,Annual,42.42,No,No,5.0,1.8,24,4.0,No
+FL10242,2025-04-24,41.0,Male,Almada,Premium,6-Month,45.91,No,Yes,5.6,2.9,2,2.0,No
+FL10343,2024-02-18,28.0,Female,Alvalade,Standard,6-Month,32.11,No,No,3.3,3.6,3,4.0,No
+FL10387,2025-03-28,18.0,Female,Benfica,Standard,Monthly,34.9,No,Yes,1.2,2.4,22,3.0,Yes
+FL10700,2026-03-18,46.0,Male,Oeiras,Standard,Monthly,34.9,No,Yes,3.3,2.7,7,3.0,No
+FL10207,2025-07-04,34.0,Female,Alvalade,Basic,Annual,21.16,No,No,11.6,2.0,21,3.0,Yes
+FL10296,2024-05-23,31.0,Male,Parque das Nações,Standard,Monthly,39.9,Yes,No,2.0,2.9,25,3.0,No
+FL10624,2023-04-27,35.0,Female,Parque das Nações,Standard,Annual,34.66,No,Yes,6.3,3.5,11,3.0,No
+FL10074,2022-05-22,25.0,Female,Almada,Standard,6-Month,32.11,No,Yes,4.4,3.0,7,2.0,No
+FL10105,2023-12-26,0.0,Male,Oeiras,Standard,Monthly,34.9,No,Yes,6.3,2.4,3,3.0,Yes
+FL10578,2025-10-03,40.0,Female,Alvalade,Standard,Monthly,34.9,Yes,Yes,6.5,2.3,18,4.0,No
+FL10781,2023-12-11,39.0,Female,Parque das Nações,Basic,Monthly,29.9,No,No,4.1,1.6,6,4.0,No
+FL10017,2025-09-14,46.0,Male,Parque das Nações,Standard,Monthly,39.9,No,Yes,2.7,1.8,49,3.0,Yes
+FL10440,2025-11-15,43.0,Female,Benfica,Standard,6-Month,32.11,No,No,3.1,1.9,14,2.0,No
+FL10092,2025-11-11,16.0,Female,Alvalade,Basic,Monthly,24.9,Yes,Yes,6.2,,14,4.0,No
+FL10089,2025-02-09,46.0,Male,Parque das Nações,Basic,Monthly,29.9,No,Yes,4.6,1.1,17,3.0,No
+FL10451,2024-08-21,47.0,Male,Almada,Standard,Monthly,34.9,Yes,No,2.0,,1,3.0,No
+FL10103,2025-06-04,28.0,Female,Parque das Nações,Basic,Annual,26.16,No,Yes,4.5,1.0,37,3.0,Yes
+FL10239,2026-02-25,39.0,Female,Benfica,Basic,6-Month,22.91,No,No,3.2,2.4,2,4.0,No
+FL10586,2023-10-24,21.0,Male ,Parque das Nações,Basic,Monthly,29.9,No,,5.0,0.9,26,3.0,Yes
+FL10247,2025-10-20,52.0,Female,Parque das Nações,Basic,Monthly,29.9,No,No,6.1,2.3,3,3.0,No
+FL10581,2023-09-30,48.0,Male,Oeiras,Basic,Monthly,24.9,No,No,4.8,2.2,45,4.0,Yes
+FL10158,2026-06-24,28.0,,Benfica,Standard,6-Month,32.11,No,Yes,6.8,1.9,46,4.0,No
+FL10480,2026-03-12,41.0,Female,Oeiras,Standard,Monthly,34.9,No,Yes,1.9,2.6,40,3.0,No
+FL10688,2025-11-22,34.0,F,Benfica,Standard,Monthly,34.9,No,Yes,2.0,4.4,0,4.0,No
+FL10669,2026-06-12,47.0,Female,Almada,Basic,Monthly,24.9,No,Yes,1.9,4.0,8,3.0,Yes
+FL10019,2024-12-19,49.0,,Benfica,Standard,6-Month,32.11,No,No,3.5,1.8,1,5.0,No
+FL10680,2026-04-21,40.0,Male,Alvalade,Basic,Monthly,24.9,No,No,3.9,3.1,19,3.0,No
+FL10122,2025-09-16,,Female,Almada,Basic,Monthly,24.9,No,Yes,4.2,1.6,38,3.0,Yes
+FL10575,2026-05-24,,Female,Benfica,Basic,Monthly,24.9,No,No,,1.5,10,2.0,Yes
+FL10275,2025-04-30,41.0,Female,Benfica,Premium,Monthly,49.9,No,No,4.5,3.5,0,5.0,No
+FL10434,2023-01-05,47.0,,Almada,Premium,Monthly,49.9,No,Yes,3.6,1.6,7,1.0,Yes
+FL10729,2025-09-25,26.0,Male,Parque das Nações,Standard,Monthly,39.9,No,Yes,2.0,,10,4.0,No
+FL10312,2026-06-29,46.0,Male,Oeiras,Basic,Monthly,24.9,No,Yes,5.1,2.1,29,3.0,Yes
+FL10173,2026-02-06,27.0,Female,Parque das Nações,Standard,Monthly,39.9,No,No,3.1,2.8,15,4.0,No
+FL10713,2026-05-19,21.0,Female,Alvalade,Standard,Annual,29.66,No,No,2.5,2.3,1,3.0,No
+FL10547,2021-07-25,42.0,Female,Alvalade,Basic,Monthly,24.9,Yes,No,2.7,1.9,12,3.0,No
+FL10182,2025-09-04,39.0,Female,Oeiras,Basic,Monthly,24.9,No,Yes,8.4,1.7,0,,Yes
+FL10185,2022-12-26,37.0,Female,Benfica,Standard,Monthly,34.9,No,Yes,2.5,,20,3.0,No
+FL10407,2026-01-11,35.0,Female,Benfica,Standard,Annual,29.66,Yes,Yes,6.3,1.1,44,3.0,No
+FL10521,2024-01-11,34.0,Male,Oeiras,Standard,6-Month,32.11,Yes,,1.4,2.9,31,3.0,No
+FL10381,2025-12-24,37.0,Male,Alvalade,Standard,Monthly,34.9,No,Yes,1.2,3.9,1,5.0,No
+FL10411,2023-07-25,32.0,Male,Alvalade,Basic,Monthly,24.9,No,Yes,6.2,0.7,2,3.0,Yes
+FL10370,2025-09-27,38.0,Female,Alvalade,Standard,6-Month,32.11,Yes,No,6.3,1.6,62,,Yes
+FL10661,2026-03-05,31.0,Male,Parque das Nações,Standard,Annual,34.66,No,No,1.9,,6,3.0,No
+FL10612,2026-02-09,37.0,Female,Alvalade,Basic,Monthly,19.9,No,Yes,2.0,,25,4.0,No
+FL10079,2024-12-15,28.0,Male,Alvalade,Premium,6-Month,45.91,Yes,No,6.9,1.4,15,2.0,No
+FL10574,2020-10-30,33.0,Male,Parque das Nacoes,Standard,6-Month,37.11,Yes,Yes,1.7,3.3,60,3.0,Yes
+FL10646,2025-01-02,58.0,Male,Parque das Nações,Standard,Monthly,39.9,No,Yes,5.4,3.0,73,3.0,No
+FL10804,2021-09-12,44.0,Female,Benfica,Standard,Annual,29.66,No,No,6.5,2.8,1,3.0,No
+FL10675,2024-11-20,38.0,Male,Benfica,Premium,Monthly,49.9,Yes,Yes,6.4,4.3,6,5.0,No
+FL10750,2024-09-27,40.0,Female,Almada,Basic,Annual,21.16,No,Yes,2.7,4.4,5,2.0,No
+FL10417,2025-08-18,27.0,Female,Oeiras,Standard,Monthly,34.9,No,Yes,2.5,3.8,0,4.0,No
+FL10602,2026-06-09,39.0,Female,Oeiras,Premium,6-Month,45.91,No,Yes,,3.2,2,3.0,No
+FL10562,2025-10-17,16.0,Male,Benfica ,Standard,6-Month,32.11,No,No,2.3,1.7,5,4.0,No
+FL10068,2025-11-28,43.0,Male,Benfica,Premium,Monthly,49.9,Yes,Yes,6.1,3.1,4,3.0,No
+FL10537,2023-11-14,33.0,Male ,Parque das Nações,Standard,6-Month,37.11,No,Yes,2.8,3.0,29,4.0,No
+FL10078,2026-02-27,24.0,Male,Almada,Basic,6-Month,22.91,No,No,4.6,3.1,5,3.0,No
+FL10106,2025-09-04,50.0,Male,Alvalade,Basic,Monthly,24.9,No,No,,1.7,1,4.0,No
+FL10721,2026-05-31,45.0,M,Almada,Basic,Annual,21.16,No,No,1.7,,2,3.0,No
+FL10633,2025-11-18,29.0,Male,Almada,Basic,Annual,21.16,No,Yes,2.2,2.5,9,3.0,No
+FL10560,2025-09-27,26.0,Female,Parque das Nações,Premium,Monthly,54.9,Yes,No,5.8,1.6,15,4.0,No
+FL10707,2024-01-12,49.0,Male,Benfica,Basic,Monthly,19.9,No,Yes,4.5,3.2,20,4.0,No
+FL10761,2024-09-22,47.0,Male,Almada,Premium,6-Month,45.91,No,Yes,3.9,1.3,8,1.0,Yes
+FL10631,2026-04-11,18.0,Female,Benfica,Standard,Monthly,34.9,No,No,8.1,2.2,4,3.0,No
+FL10491,2026-03-10,73.0,Male,Parque das Nações,Standard,Annual,34.66,No,No,16.7,0.8,20,4.0,No
+FL10808,2025-12-08,70.0,Female,Oeiras,Standard,Annual,29.66,No,No,2.7,1.8,34,4.0,No
+FL10687,2024-07-13,,Female,Oeiras,Premium,Monthly,49.9,Yes,No,1.8,2.8,5,3.0,No
+FL10364,2025-12-29,42.0,Male,Oeiras,Premium,Annual,42.42,Yes,No,3.1,,1,4.0,No
+FL10070,2026-01-30,,M,Benfica,Standard,Annual,29.66,No,Yes,1.6,4.2,1,5.0,No
+FL10549,2026-03-27,36.0,Male,Parque das Nações,Basic,Annual,26.16,Yes,No,2.1,2.5,48,4.0,No
+FL10161,2026-03-23,35.0,Male,Parque das Nações,Standard,Annual,34.66,No,No,0.8,1.0,27,3.0,Yes
+FL10012,2026-02-23,21.0,F,Almada,Basic,Monthly,24.9,No,Yes,5.6,,6,3.0,No
+FL10145,2024-12-12,,Female,Almada,Premium,Annual,42.42,No,No,7.0,2.1,1,2.0,Yes
+FL10518,2025-03-19,30.0,Male,Parque das Nações,Basic,Monthly,29.9,No,No,3.4,3.1,0,3.0,Yes
+FL10428,2025-04-10,53.0,Male,Alvalade,Standard,6-Month,32.11,No,No,1.5,3.4,13,3.0,No
+FL10177,2025-08-01,35.0,Male,Almada,Standard,Monthly,34.9,No,Yes,7.1,3.1,2,3.0,No
+FL10441,2021-05-07,35.0,,Oeiras,Standard,Monthly,34.9,No,Yes,5.1,1.5,0,2.0,Yes
+FL10522,2024-06-28,34.0,Female,Almada,Basic,6-Month,22.91,No,No,2.0,3.3,5,,No
+FL10709,2025-08-27,35.0,Female,Parque das Nações,Basic,6-Month,27.91,No,No,3.0,1.2,14,3.0,Yes
+FL10770,2025-07-24,52.0,Female,Parque das Nações,Standard,Monthly,39.9,No,No,2.4,1.4,7,4.0,No
+FL10232,2022-08-12,50.0,Female,alvalade,Premium,Annual,42.42,No,Yes,4.0,4.6,7,4.0,No
+FL10211,2023-12-05,,Female,Alvalade,Standard,Annual,29.66,No,No,3.1,2.6,9,3.0,No
+FL10144,2024-09-23,16.0,Female,Benfica,Basic,Monthly,24.9,No,No,4.0,2.5,1,2.0,Yes
+FL10520,2024-11-09,31.0,Male ,Alvalade,Basic,Annual,21.16,No,No,5.4,1.7,5,3.0,No
+FL10696,2026-04-03,28.0,Male,Oeiras,Basic,Annual,21.16,No,No,5.3,1.9,37,3.0,Yes
+FL10299,2020-10-30,19.0,Female,Parque das Nações,Basic,Annual,21.16,Yes,No,6.1,1.3,8,2.0,No
+FL10429,2026-05-04,34.0,Female,Almada,Basic,Monthly,,No,,4.6,2.5,9,3.0,Yes
+FL10613,2026-04-13,37.0,Male,Oeiras,Basic,6-Month,22.91,No,Yes,2.0,1.6,24,,Yes
+FL10753,2026-03-19,21.0,Female,Almada,Basic,Annual,21.16,Yes,Yes,,1.1,15,,No
+FL10009,2021-04-26,27.0,Male,Oeiras,Standard,Annual,29.66,No,Yes,1.5,4.1,0,4.0,No
+FL10157,2025-01-10,36.0,Male,Oeiras,Basic,Monthly,24.9,Yes,Yes,7.1,2.8,64,,Yes
+FL10540,2024-12-31,42.0,Male,Parque das Nações,Basic,Annual,26.16,No,No,2.5,1.9,1,5.0,No
+FL10507,2025-10-07,27.0,Male,Benfica,Standard,Annual,29.66,No,Yes,1.3,3.0,3,4.0,No
+FL10437,2025-03-03,18.0,Female,Oeiras,Standard,Monthly,34.9,No,No,2.8,1.2,7,2.0,Yes
+FL10267,2024-01-16,27.0,Female,Parque das Nações,Basic,6-Month,22.91,No,No,2.8,1.6,10,3.0,Yes
+FL10462,2026-05-24,43.0,Male,Parque das Nações,Premium,Annual,47.42,No,Yes,3.8,2.7,10,3.0,No
+FL10577,2021-10-30,38.0,,Parque das Nações,Basic,6-Month,27.91,No,Yes,7.3,1.8,2,3.0,No
+FL10339,2026-04-24,27.0,male,Almada,Standard,Monthly,34.9,Yes,Yes,4.0,,56,2.0,Yes
+FL10256,2024-12-31,46.0,Male,Oeiras,Premium,Annual,42.42,No,No,6.6,2.9,4,3.0,No
+FL10656,2025-11-11,16.0,Male,Alvalade,Basic,Monthly,24.9,No,No,2.6,2.4,19,2.0,Yes
+FL10693,2025-10-25,26.0,Female,Oeiras,Standard,Annual,29.66,No,No,2.0,0.1,3,3.0,No
+FL10561,2024-09-19,38.0,Male,Almada,Standard,Monthly,34.9,No,No,6.8,1.8,20,2.0,No
+FL10209,2021-04-14,22.0,Male ,Almada,Basic,Monthly,24.9,No,No,12.1,0.5,70,4.0,Yes
+FL10288,2025-03-29,38.0,Male,Almada,Premium,Annual,42.42,No,No,5.3,3.2,7,3.0,No
+FL10002,2025-09-30,37.0,Female,Parque das Nações,Basic,Monthly,29.9,No,No,5.2,1.2,18,3.0,Yes
+FL10342,2025-10-18,22.0,Male,Almada,Standard,Monthly,34.9,No,No,5.2,3.8,1,3.0,No
+FL10270,2025-08-08,28.0,Female,Parque das Nações,Premium,Annual,47.42,No,Yes,7.0,1.0,21,3.0,No
+FL10266,2026-03-25,,Male,Alvalade,Basic,Monthly,24.9,Yes,Yes,1.2,4.6,1,5.0,No
+FL10664,2026-03-22,35.0,Female,Benfica,Basic,Monthly,19.9,No,No,2.0,2.7,4,3.0,No
+FL10668,2025-07-02,24.0,Female,Almada,Basic,Monthly,24.9,No,No,2.1,1.1,15,2.0,Yes
+FL10096,2025-04-01,17.0,Female,Oeiras,Basic,Annual,21.16,No,No,3.8,,19,3.0,No
+FL10787,2026-03-22,54.0,Male,Oeiras,Basic,Annual,16.16,No,No,4.0,2.2,1,,No
+FL10043,2025-10-27,20.0,Female,Benfica,Standard,Monthly,34.9,No,No,1.4,2.0,3,2.0,No
+FL10806,2022-12-06,31.0,Male,Benfica,Standard,Annual,29.66,No,No,2.1,1.7,6,4.0,Yes
+FL10812,2024-07-22,31.0,Male,Oeiras,Premium,6-Month,45.91,Yes,Yes,2.5,2.7,0,2.0,No
+FL10678,2023-12-20,39.0,Male,Benfica,Standard,Monthly,34.9,No,Yes,7.6,0.8,11,3.0,Yes
+FL10629,2025-11-18,45.0,Female,Almada,Premium,6-Month,40.91,Yes,Yes,6.4,2.3,44,3.0,No
+FL10046,2026-05-05,46.0,Male,Parque das Nações,Standard,Monthly,39.9,No,No,1.6,3.2,6,4.0,No
+FL10162,2025-04-10,33.0,Female,Benfica,Standard,6-Month,32.11,No,No,2.8,1.1,29,3.0,Yes
+FL10630,2023-05-15,44.0,Male,Benfica,Standard,Annual,29.66,No,No,3.1,1.9,6,3.0,No
+FL10289,2025-01-22,51.0,Male,Parque das Nações,Premium,Monthly,54.9,Yes,Yes,2.7,1.3,13,3.0,No
+FL10590,2025-08-18,31.0,Male,Benfica,Basic,6-Month,22.91,No,No,3.0,1.4,6,3.0,Yes
+FL10727,2024-12-06,44.0,Male,Almada,Basic,Annual,21.16,No,No,7.0,2.2,9,2.0,Yes
+FL10774,2023-09-15,50.0,Female,Parque das Nações,Standard,Monthly,39.9,No,Yes,,0.7,37,,Yes
+FL10576,2026-07-15,40.0,Male,Alvalade,Premium,Monthly,49.9,No,Yes,2.2,3.6,4,4.0,No
+FL10316,2024-11-07,21.0,Male,Alvalade,Basic,Annual,21.16,No,Yes,2.0,2.9,9,4.0,No
+FL10231,2023-11-05,35.0,Male,Alvalade,Basic,Annual,21.16,No,Yes,,4.1,3,3.0,No
+FL10672,2025-05-07,21.0,Female,Oeiras,Standard,Annual,29.66,No,No,3.2,2.4,5,4.0,No
+FL10077,2024-09-30,30.0,Female,Alvalade,Standard,Monthly,34.9,No,Yes,2.7,2.5,3,2.0,Yes
+FL10634,2026-07-10,23.0,Male,Parque das Nações,Basic,Annual,26.16,No,No,5.8,3.4,5,5.0,No
+FL10791,2026-05-04,31.0,Male,alvalade,Basic,Monthly,24.9,No,No,7.0,2.4,18,4.0,Yes
+FL10248,2023-03-24,53.0,Female,Alvalade,Standard,Monthly,34.9,No,Yes,3.2,3.4,10,3.0,No
+FL10477,2025-11-06,31.0,Female,Oeiras,Basic,Annual,21.16,No,Yes,1.6,4.2,3,4.0,No
+FL10671,2024-05-04,42.0,Female,Almada,Standard,Annual,29.66,No,Yes,3.5,1.1,30,2.0,Yes
+FL10086,2025-12-29,35.0,Male,Parque das Nações,Basic,6-Month,27.91,No,Yes,1.2,0.8,61,4.0,Yes
+FL10470,2025-12-01,50.0,Male,Benfica,Standard,Monthly,34.9,No,Yes,8.7,2.9,4,3.0,No
+FL10226,2025-03-07,41.0,Female,Benfica,Standard,Annual,29.66,No,Yes,7.6,0.8,3,3.0,No
+FL10332,2024-10-29,55.0,Female,Almada,Basic,Annual,21.16,No,No,1.2,2.4,1,3.0,No
+FL10234,2026-04-13,29.0,Male,Parque das Nações,Premium,6-Month,50.91,Yes,No,6.0,3.5,6,4.0,No
+FL10589,2026-01-20,31.0,Male,Benfica,Premium,Monthly,49.9,Yes,Yes,3.6,2.8,26,3.0,Yes
+FL10476,2025-08-21,37.0,Male,Oeiras,Premium,Monthly,49.9,Yes,No,1.3,2.8,4,,No
+FL10726,2025-06-22,43.0,Male,Oeiras,Standard,Monthly,34.9,Yes,,2.9,4.4,7,5.0,No
+FL10710,2025-06-13,25.0,Male,Benfica,Standard,6-Month,27.11,No,No,2.6,0.4,20,2.0,Yes
+FL10600,2025-04-14,,Female,Alvalade,Basic,Annual,21.16,No,No,3.5,3.8,1,4.0,No
+FL10422,2025-10-12,38.0,Male,Parque das Nações,Standard,Annual,,No,No,2.5,1.7,12,3.0,No
+FL10183,2020-10-30,24.0,Female,Almada,Basic,Annual,21.16,No,Yes,6.5,1.8,44,4.0,No
+FL10618,2020-10-30,22.0,Female,Oeiras,Standard,Monthly,34.9,Yes,Yes,3.5,,17,4.0,No
+FL10333,2023-12-20,21.0,Male,Benfica,Basic,Monthly,19.9,No,No,2.5,0.6,21,3.0,Yes
+FL10439,2025-01-27,37.0,Male,Benfica,Basic,Annual,21.16,No,No,1.9,1.4,13,3.0,No
+FL10050,2025-10-18,26.0,Male,Parque das Nações,Standard,Monthly,39.9,Yes,Yes,6.6,2.0,29,3.0,Yes
+FL10006,2024-10-04,35.0,Male,Oeiras,Standard,Annual,29.66,No,Yes,5.3,3.3,3,3.0,No
+FL10530,2025-11-20,39.0,Female,Almada,Basic,6-Month,22.91,No,No,2.9,2.5,1,3.0,No
+FL10235,2020-12-13,22.0,Male,Parque das Nações,Basic,6-Month,27.91,No,Yes,,0.9,67,2.0,Yes
+FL10487,2026-06-07,43.0,Male,Alvalade,Basic,Annual,21.16,No,Yes,5.7,1.6,14,3.0,Yes
+FL10735,2023-08-03,,Female,Alvalade,Standard,Annual,29.66,No,Yes,5.1,1.7,6,3.0,No
+FL10498,2024-11-15,33.0,Male,Benfica,Standard,Monthly,34.9,No,Yes,6.3,2.0,6,3.0,No
+FL10732,2026-05-27,22.0,Male,Parque das Nações,Basic,Monthly,29.9,No,No,6.4,2.9,0,3.0,Yes
+FL10107,2025-03-25,42.0,Male,Parque das Nações,Premium,Annual,47.42,Yes,Yes,1.9,2.8,16,,No
+FL10444,2026-03-25,39.0,Female,Parque das Nações,Basic,6-Month,27.91,No,Yes,240.0,3.0,9,5.0,No
+FL10489,2025-01-16,30.0,Male,Oeiras,Standard,Monthly,34.9,No,Yes,9.6,1.0,15,2.0,No
+FL10647,2024-11-04,35.0,Female,Almada,Standard,Monthly,34.9,No,Yes,1.5,3.9,1,1.0,No
+FL10013,2023-05-30,46.0,Male,Parque das Nações,Premium,Monthly,54.9,Yes,No,3.1,3.2,2,4.0,No
+FL10191,2024-06-27,25.0,female,alvalade,Basic,Annual,21.16,No,No,3.3,1.0,12,3.0,Yes
+FL10283,2025-03-16,23.0,Female,Alvalade,Standard,6-Month,32.11,No,No,2.0,1.5,14,2.0,Yes
+FL10030,2025-11-05,29.0,Female,Benfica,Basic,Monthly,24.9,No,No,2.8,1.6,25,,Yes
+FL10170,2026-06-10,32.0,Female,Parque das Nações,Standard,Monthly,39.9,No,Yes,2.1,,28,3.0,Yes
+FL10181,2026-05-04,45.0,Male,Oeiras,Standard,Monthly,34.9,No,No,2.5,1.2,39,2.0,Yes
+FL10101,2023-02-19,38.0,Female,Oeiras,Premium,Monthly,49.9,No,No,9.0,2.1,35,4.0,Yes
+FL10198,2025-09-03,51.0,Female,alvalade,Premium,6-Month,45.91,Yes,Yes,2.2,3.4,9,5.0,No
+FL10496,2024-01-02,54.0,Male,Oeiras,Standard,6-Month,32.11,No,No,8.0,1.6,9,3.0,No
+FL10648,2025-04-05,24.0,Male,Benfica,Standard,Monthly,34.9,No,No,3.3,1.1,17,3.0,Yes
+FL10795,2026-03-22,42.0,Female,Almada,Premium,Monthly,49.9,Yes,No,6.3,4.3,6,3.0,No
+FL10758,2026-01-18,28.0,Male,Oeiras,Standard,Monthly,34.9,No,No,,,1,3.0,No
+FL10711,2024-11-27,44.0,Female,Alvalade,Basic,6-Month,22.91,Yes,Yes,1.1,4.0,0,5.0,No
+FL10374,2022-02-10,41.0,Female,Parque das Nações,Basic,6-Month,27.91,No,No,2.8,2.9,3,3.0,No
+FL10679,2023-06-07,16.0,Male,Alvalade,Basic,Monthly,24.9,No,No,4.0,2.1,10,3.0,No
+FL10723,2026-02-05,45.0,,Almada,Standard,6-Month,32.11,No,No,9.5,0.8,11,2.0,No
+FL10649,2025-11-10,41.0,Male,Oeiras,Standard,Annual,24.66,No,No,2.3,,11,3.0,Yes
+FL10461,2025-02-02,22.0,Female,Oeiras,Standard,6-Month,32.11,No,Yes,2.1,3.7,3,4.0,No
+FL10414,2025-03-24,56.0,Female,Oeiras,Standard,Annual,29.66,No,Yes,3.1,3.1,1,3.0,No
+FL10132,2024-10-23,31.0,Female,Oeiras,Basic,6-Month,22.91,No,No,3.4,3.0,1,4.0,No
+FL10040,2023-10-18,42.0,Female,Benfica,Premium,Monthly,49.9,No,Yes,3.9,3.7,10,,No
+FL10435,2025-09-12,45.0,Female,Alvalade,Basic,Annual,21.16,No,No,1.3,2.1,13,3.0,No
+FL10216,2025-03-01,47.0,Male,Benfica,Basic,Annual,21.16,No,No,7.2,3.1,3,3.0,Yes
+FL10556,2022-11-01,,Male,Almada,Basic,Monthly,24.9,No,No,4.3,1.3,23,,Yes
+FL10567,2025-08-09,40.0,Female,Almada,Standard,Annual,29.66,No,No,3.9,3.6,0,3.0,No
+FL10475,2025-11-30,16.0,Male,Benfica,Basic,Monthly,24.9,No,No,6.0,0.0,65,3.0,Yes
+FL10457,2026-02-24,34.0,Male ,Almada,Premium,6-Month,45.91,No,No,2.9,3.6,3,3.0,No
+FL10261,2025-05-13,48.0,Male,Almada,Standard,6-Month,32.11,No,Yes,9.5,3.7,4,2.0,No
+FL10036,2025-09-19,16.0,Male,Almada,Standard,Annual,29.66,Yes,Yes,3.1,2.4,28,3.0,No
+FL10310,2024-06-29,,Female,Alvalade,Standard,Annual,29.66,No,No,2.9,1.6,0,3.0,No
+FL10277,2025-11-09,46.0,Male,alvalade,Basic,6-Month,22.91,No,No,3.0,1.7,45,4.0,Yes
+FL10637,2026-04-16,,,Oeiras,Basic,Monthly,24.9,No,Yes,1.1,2.1,40,,Yes
+FL10655,2025-09-24,25.0,Female,Almada,Standard,Annual,29.66,No,Yes,2.4,3.5,3,3.0,No
+FL10623,2025-08-12,19.0,Female,Oeiras,Standard,Annual,29.66,No,Yes,6.2,3.5,2,,No
+FL10394,2026-01-04,29.0,Male,Benfica,Basic,Monthly,24.9,No,No,4.3,1.5,1,4.0,Yes
+FL10108,2024-06-05,58.0,Female,Almada,Premium,Annual,42.42,Yes,No,9.0,2.0,2,,No
+FL10772,2024-09-17,28.0,Male,Oeiras,Basic,6-Month,22.91,No,Yes,2.6,1.9,18,3.0,Yes
+FL10525,2025-07-27,38.0,Female,Benfica,Basic,Monthly,24.9,No,No,4.3,0.8,30,,Yes
+FL10048,2023-12-25,34.0,Female,Alvalade,Standard,Monthly,34.9,No,No,8.0,2.1,5,4.0,No
+FL10204,2025-01-02,34.0,Female,Oeiras,Basic,Monthly,24.9,No,No,2.3,1.8,6,5.0,No
+FL10755,2026-06-24,41.0,Male,Alvalade,Basic,Monthly,19.9,Yes,No,2.9,2.2,5,2.0,Yes
+FL10632,2026-06-09,44.0,Male,Parque das Nações,Premium,Annual,47.42,No,No,4.9,0.3,21,4.0,Yes
+FL10022,2025-05-31,32.0,Female,Benfica,Standard,Monthly,34.9,Yes,Yes,,3.1,17,4.0,No
+FL10403,2026-04-16,34.0,Male,Benfica,Standard,Monthly,34.9,No,Yes,1.1,,1,5.0,Yes
+FL10084,2026-03-20,16.0,Male,Alvalade,Basic,Annual,21.16,Yes,No,1.0,2.5,38,,No
+FL10131,2026-01-22,40.0,Female,Almada,Basic,Monthly,24.9,No,Yes,2.1,1.3,28,2.0,Yes
+FL10416,2025-08-21,57.0,Male,Alvalade,Basic,Annual,21.16,No,No,5.9,1.2,13,2.0,Yes
+FL10742,2024-10-31,53.0,Female,Benfica,Basic,Annual,,No,Yes,4.1,3.1,3,4.0,No
+FL10698,2026-02-25,26.0,Male,Parque das Nações,Standard,6-Month,37.11,No,No,1.8,1.6,34,3.0,Yes
+FL10287,2025-01-10,30.0,Female,Oeiras,Standard,Monthly,34.9,Yes,Yes,6.6,3.4,4,4.0,No
+FL10124,2026-02-02,51.0,Female,Benfica,Premium,Monthly,49.9,No,Yes,3.1,3.4,7,4.0,No
+FL10034,2024-02-19,49.0,Female,Parque das Nações,Standard,6-Month,37.11,No,No,0.9,2.9,9,3.0,No
+FL10517,2026-06-23,27.0,Female,Parque das Nações,Basic,Monthly,29.9,No,No,2.9,1.1,27,4.0,Yes
+FL10020,2025-06-03,34.0,Female,Alvalade,Standard,Annual,29.66,No,No,20.4,1.7,5,4.0,No
+FL10756,2024-03-06,39.0,Male,alvalade,Standard,Monthly,34.9,No,Yes,2.5,2.3,29,3.0,No
+FL10220,2024-07-16,42.0,Male,Alvalade,Standard,Monthly,34.9,No,Yes,3.7,1.4,2,2.0,Yes
+FL10661,2026-03-05,31.0,Male,Parque das Nações,Standard,Annual,34.66,No,No,1.9,,6,3.0,No
+FL10482,2026-01-04,40.0,Female,Benfica,Basic,Annual,21.16,No,Yes,4.2,3.5,7,3.0,No
+FL10357,2024-10-16,30.0,Female,Benfica,Standard,Annual,29.66,No,Yes,1.8,3.0,4,,No
+FL10662,2024-08-02,36.0,,Oeiras,Basic,Monthly,19.9,No,Yes,3.6,3.3,19,4.0,No
+FL10225,2026-05-09,45.0,Male,Benfica,Standard,Monthly,34.9,No,Yes,2.2,2.1,1,3.0,No
+FL10760,2025-06-19,36.0,Female,Oeiras,Standard,6-Month,32.11,No,No,3.4,3.0,5,3.0,No
+FL10093,2025-03-04,26.0,Male,Almada,Basic,Annual,21.16,No,No,2.4,2.2,3,2.0,Yes
+FL10152,2025-12-26,27.0,Female,Benfica,Standard,Monthly,34.9,No,Yes,2.5,2.5,8,,No
+FL10802,2023-08-24,18.0,Female,Oeiras,Standard,6-Month,32.11,No,Yes,3.2,2.9,8,4.0,No
+FL10318,2026-03-08,27.0,Female,Parque das Nações,Standard,6-Month,37.11,No,Yes,2.3,4.8,7,4.0,No
+FL10449,2025-03-11,28.0,Male,Parque das Nações,Basic,6-Month,27.91,No,No,16.9,0.4,13,3.0,Yes
+FL10746,2024-11-19,21.0,Male,Parque das Nações,Basic,6-Month,27.91,No,Yes,5.9,4.0,0,4.0,No
+FL10523,2025-03-26,34.0,Male,Almada,Standard,Monthly,34.9,No,No,5.8,2.2,2,3.0,Yes
+FL10280,2023-08-25,39.0,Female,Benfica,Standard,6-Month,32.11,No,Yes,4.5,1.4,40,3.0,Yes
+FL10584,2021-06-29,41.0,Female,Parque das Nações,Standard,6-Month,37.11,No,No,1.8,2.2,2,3.0,No
+FL10765,2025-03-27,48.0,Male,almada,Standard,Monthly,34.9,No,Yes,3.7,5.1,3,4.0,No
+FL10605,2026-01-12,,Male,OEIRAS,Basic,Monthly,24.9,No,Yes,7.5,2.1,36,3.0,Yes
+FL10350,2025-10-21,34.0,Male,Oeiras,Standard,6-Month,32.11,No,No,1.2,1.8,3,3.0,No
+FL10375,2024-03-03,44.0,Male,Almada,Basic,Monthly,24.9,No,Yes,1.5,3.3,1,2.0,No
+FL10401,2023-12-10,31.0,Male,Alvalade,Standard,6-Month,32.11,Yes,No,10.1,1.7,4,3.0,No
+FL10705,2025-10-15,39.0,Male,Benfica,Premium,6-Month,45.91,No,Yes,1.9,2.8,7,3.0,No
+FL10258,2025-12-03,27.0,Male,Almada,Basic,Monthly,24.9,No,No,1.5,2.4,2,2.0,Yes
+FL10073,2025-07-23,47.0,Male,Oeiras,Standard,Monthly,34.9,No,Yes,4.5,2.3,7,3.0,No
+FL10196,2026-03-28,33.0,Male,Parque das Nações,Basic,Monthly,29.9,No,No,,0.4,8,,Yes
+FL10484,2026-02-22,27.0,Female,Parque das Nações,Basic,6-Month,27.91,No,Yes,1.9,2.9,1,4.0,Yes
+FL10138,2025-10-01,34.0,Male,Oeiras,Standard,Monthly,34.9,No,No,,3.8,6,3.0,No
+FL10495,2026-01-26,27.0,Male,Oeiras,Standard,Monthly,34.9,No,No,5.2,2.0,13,4.0,Yes
+FL10773,2024-10-06,27.0,Female,Parque das Nações,Standard,6-Month,37.11,No,Yes,3.3,3.4,36,4.0,No
+FL10551,2025-12-02,25.0,Male,Almada,Basic,Annual,21.16,No,Yes,6.6,2.8,1,3.0,No
+FL10463,2024-10-17,,Female,Almada,Basic,Monthly,24.9,No,Yes,2.5,1.2,41,2.0,Yes
+FL10202,2024-11-09,41.0,Male,Oeiras,Basic,Monthly,24.9,No,No,,1.7,49,,Yes
+FL10313,2025-07-02,24.0,Male,Parque das Nações,Basic,Annual,26.16,No,No,2.1,3.1,1,3.0,No
+FL10291,2025-07-14,38.0, Female,Benfica,Basic,6-Month,22.91,No,,1.4,3.6,1,4.0,No
+FL10190,2024-12-13,16.0,Male,Benfica,Basic,Annual,21.16,No,No,1.3,2.1,16,3.0,No
+FL10764,2025-05-25,25.0,Male,Parque das Nações,Basic,Annual,26.16,No,Yes,4.4,3.4,3,3.0,No
+FL10113,2025-07-03,48.0,Female,Oeiras,Standard,Monthly,34.9,No,Yes,1.5,3.8,8,5.0,No
+FL10184,2025-04-05,35.0,Male,Almada,Standard,Monthly,34.9,No,No,3.0,1.5,65,2.0,Yes
+FL10153,2025-10-05,16.0,Female,Parque das Nações,Basic,Annual,21.16,No,Yes,2.9,1.9,5,4.0,No
+FL10326,2026-02-16,29.0,Female,Oeiras,Standard,Annual,29.66,No,Yes,3.7,1.7,9,3.0,Yes
+FL10704,2024-06-26,30.0,Female,Parque das Nações,Basic,6-Month,27.91,No,Yes,2.8,2.2,5,3.0,No
+FL10045,2023-05-12,,Female,Alvalade,Basic,Monthly,19.9,No,Yes,1.9,3.5,5,4.0,No
+FL10445,2024-02-21,,Female,Benfica,Basic,Monthly,24.9,No,Yes,,0.6,119,3.0,Yes
+FL10788,2026-07-22,26.0,female,Almada,Basic,Monthly,24.9,No,No,1.4,1.5,4,3.0,Yes
+FL10007,2026-04-09,47.0,Female,Almada,Basic,Monthly,24.9,No,Yes,3.3,2.0,0,2.0,Yes
+FL10251,2025-07-16,47.0,Female,Almada,Premium,6-Month,45.91,No,No,2.0,1.7,8,3.0,No
+FL10076,2022-02-27,4.0,male,Parque das Nações,Basic,Monthly,29.9,No,Yes,2.4,3.5,2,5.0,No
+FL10513,2025-09-22,41.0,Female,Almada,Standard,Annual,29.66,No,Yes,5.1,2.4,2,3.0,No
+FL10392,2025-05-24,16.0,Male,Benfica,Basic,Monthly,24.9,No,No,4.7,1.0,7,3.0,No
+FL10433,2021-04-18,60.0,Female,Alvalade,Basic,Monthly,24.9,No,No,3.7,2.3,5,3.0,No
+FL10069,2025-05-16,50.0,Female,Oeiras,Basic,Monthly,24.9,No,Yes,5.0,1.7,32,3.0,Yes
+FL10168,2025-11-22,32.0,Female,Alvalade,Standard,Monthly,34.9,No,No,7.4,0.9,6,2.0,Yes
+FL10731,2025-06-20,33.0,Female,Parque das Nações,Basic,Monthly,,No,Yes,3.9,2.9,56,4.0,Yes
+FL10555,2026-07-06,51.0,Male,Parque das Nações,Standard,Annual,34.66,No,Yes,3.7,1.5,14,3.0,Yes
+FL10367,2022-11-28,36.0,Male,Almada,Standard,Monthly,34.9,No,No,28.8,2.0,0,4.0,Yes
+FL10346,2026-03-16,47.0,F,Parque das Nações,Premium,6-Month,50.91,No,Yes,2.7,1.9,0,3.0,No
+FL10585,2025-02-16,16.0,Female,Benfica,Standard,Annual,29.66,No,Yes,2.8,1.8,13,,No
+FL10536,2026-03-19,35.0,Female,Alvalade,Standard,Monthly,34.9,No,Yes,6.1,1.5,9,2.0,Yes
+FL10399,2024-10-23,39.0,Female,Parque das Nações,Basic,Annual,26.16,No,Yes,4.7,2.1,10,3.0,No
+FL10186,2025-02-06,50.0,Female,Parque das Nações,Standard,Monthly,39.9,No,No,1.6,2.7,17,4.0,No
+FL10349,2023-04-13,30.0,Female,alvalade,Basic,6-Month,22.91,Yes,Yes,1.7,1.0,57,2.0,Yes
+FL10616,2026-02-25,38.0,Male,Parque das Nações,Standard,Annual,34.66,No,No,3.7,1.4,26,4.0,No
+FL10212,2025-12-29,21.0,Male,Parque das Nações,Basic,Monthly,29.9,No,No,1.9,3.4,1,3.0,Yes
+FL10580,2025-12-30,30.0,Male,OEIRAS,Basic,Monthly,24.9,Yes,No,1.5,3.4,1,5.0,No
+FL10503,2025-04-14,22.0,Female,Almada,Standard,Monthly,34.9,Yes,Yes,3.0,2.9,6,,No
+FL10538,2025-02-20,28.0,Female,Alvalade,Standard,Annual,29.66,No,Yes,5.1,2.0,8,2.0,Yes
+FL10197,2025-09-26,51.0,Female,Almada,Standard,Monthly,34.9,No,Yes,3.1,1.6,4,4.0,No
+FL10176,2025-06-07,43.0,Male,Alvalade,Standard,Monthly,34.9,No,,5.3,3.3,6,4.0,No
