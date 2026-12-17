@@ -26,7 +26,7 @@ age,gender,club_location,membership_type,contract_type,monthly_fee,personal_trai
 29,Male,Benfica,Standard,6-Month,32.11,No,No,3.4,2.1,4,3,14.2,No,Yes
 40,Female,Parque das Nações,Standard,Monthly,39.9,No,Yes,5.0,3.8,1,4,15.7,Yes,No
 18,Female,Oeiras,Basic,Monthly,24.9,No,Yes,10.1,3.1,2,4,36.0,Yes,No
-43,Male,Oeiras,Standard,Monthly,34.9,No,No,3.4,0.0,5,2,47.4,Yes,Yes
+43,Male,Oeiras,Standard,Monthly,34.9,No,No,3.4,2.4,5,2,47.4,Yes,Yes
 26,Male,Parque das Nações,Basic,Monthly,29.9,No,No,9.4,1.8,0,5,21.6,Yes,No
 20,Female,Oeiras,Basic,Annual,21.16,No,No,3.4,2.5,9,3,29.7,No,No
 39,Female,Oeiras,Standard,Annual,29.66,No,Yes,3.3,0.5,25,3,50.3,Yes,Yes
@@ -244,7 +244,7 @@ age,gender,club_location,membership_type,contract_type,monthly_fee,personal_trai
 24,Male,Oeiras,Basic,Annual,21.16,No,No,4.9,3.3,2,5,10.1,Yes,No
 41,Male,Oeiras,Premium,Monthly,49.9,No,Yes,5.1,3.1,6,4,44.9,Yes,No
 22,Female,Oeiras,Standard,6-Month,32.11,No,Yes,4.0,2.8,5,4,4.4,Yes,No
-33,Female,Oeiras,Standard,Annual,29.66,No,No,3.9,2.4,76,4,0.7,Yes,Yes
+33,Female,Oeiras,Standard,Annual,29.66,No,No,3.9,2.4,7,4,0.7,Yes,Yes
 28,Female,Benfica,Standard,6-Month,32.11,No,Yes,3.5,3.8,0,5,6.8,Yes,No
 44,Female,Alvalade,Standard,Annual,24.66,No,Yes,5.9,3.3,3,4,6.8,Yes,No
 22,Female,Almada,Basic,6-Month,22.91,No,No,1.1,3.3,0,4,14.1,Yes,No
@@ -262,7 +262,7 @@ age,gender,club_location,membership_type,contract_type,monthly_fee,personal_trai
 26,Male,Alvalade,Basic,Monthly,24.9,No,No,3.7,0.4,1,3,3.2,Yes,Yes
 22,Male,Alvalade,Standard,Annual,29.66,No,Yes,1.3,2.5,24,4,0.9,Yes,No
 46,Male,Almada,Premium,Monthly,44.9,No,Yes,3.6,2.8,1,2,0.2,Yes,Yes
-41,Female,Parque das Nações,Standard,Annual,34.66,No,No,3.4,2.8,9,4,0.3,Yes,Yes
+41,Female,Parque das Nações,Standard,Annual,34.66,No,No,3.4,2.8,7,4,0.3,Yes,Yes
 33,Female,Benfica,Basic,Annual,21.16,No,No,7.0,3.0,6,5,17.5,Yes,No
 55,Male,Oeiras,Premium,Monthly,49.9,Yes,Yes,8.2,3.3,5,5,5.7,Yes,No
 33,Female,Oeiras,Basic,Annual,21.16,Yes,No,3.3,3.2,0,3,1.5,No,No
@@ -282,7 +282,7 @@ age,gender,club_location,membership_type,contract_type,monthly_fee,personal_trai
 40,Female,Parque das Nações,Standard,Monthly,39.9,No,Yes,2.6,3.4,6,5,26.1,Yes,No
 37,Female,Alvalade,Standard,Monthly,34.9,No,No,5.5,2.7,6,4,42.7,Yes,Yes
 43,Female,Alvalade,Standard,Annual,29.66,No,Yes,2.5,2.7,5,3,28.4,Yes,No
-40,Female,Parque das Nações,Standard,Annual,34.66,No,Yes,2.1,1.3,19,3,0.4,Yes,Yes
+40,Female,Parque das Nações,Standard,Annual,34.66,No,Yes,2.1,1.3,7,3,0.4,Yes,Yes
 23,Female,Alvalade,Premium,Monthly,49.9,Yes,Yes,1.8,3.0,34,3,8.9,Yes,No
 24,Male,Parque das Nações,Premium,Monthly,54.9,No,Yes,1.1,2.0,19,3,10.9,Yes,No
 36,Female,Benfica,Standard,Monthly,34.9,No,No,6.2,2.2,4,3,2.1,Yes,No
@@ -427,7 +427,7 @@ age,gender,club_location,membership_type,contract_type,monthly_fee,personal_trai
 36,Female,Alvalade,Standard,Annual,29.66,Yes,No,5.4,1.3,2,4,29.8,Yes,No
 29,Male,Alvalade,Standard,6-Month,32.11,No,No,2.9,1.3,38,3,6.0,Yes,Yes
 49,Male,Parque das Nações,Standard,Monthly,39.9,No,Yes,1.7,3.8,5,2,17.6,Yes,No
-43,Female,Parque das Nações,Basic,6-Month,27.91,No,Yes,3.0,1.5,96,4,20.1,Yes,Yes
+43,Female,Parque das Nações,Basic,6-Month,27.91,No,Yes,3.0,0.0,96,4,20.1,Yes,Yes
 35,Female,Oeiras,Premium,Annual,42.42,No,Yes,2.4,2.7,3,2,10.9,Yes,No
 37,Female,Oeiras,Standard,Monthly,34.9,No,Yes,1.8,2.2,68,3,36.4,No,No
 24,Male,Almada,Standard,Monthly,34.9,No,Yes,3.3,4.2,2,5,1.3,Yes,No
@@ -451,7 +451,7 @@ age,gender,club_location,membership_type,contract_type,monthly_fee,personal_trai
 29,Female,Parque das Nações,Basic,Annual,26.16,No,Yes,4.5,2.5,26,4,16.1,Yes,No
 44,Male,Oeiras,Basic,Monthly,24.9,No,Yes,3.8,2.4,4,3,14.3,Yes,No
 63,Female,Almada,Premium,Annual,42.42,No,Yes,2.5,2.3,1,3,25.0,Yes,No
-34,Male,Benfica,Basic,Monthly,24.9,No,Yes,3.8,2.7,21,3,0.2,Yes,Yes
+34,Male,Benfica,Basic,Monthly,24.9,No,Yes,3.8,2.7,7,3,0.2,Yes,Yes
 21,Male,Almada,Standard,Annual,29.66,No,No,3.2,3.1,1,3,35.8,Yes,No
 27,Female,Benfica,Basic,Monthly,19.9,No,No,6.5,2.4,5,3,2.9,Yes,Yes
 35,Female,Benfica,Standard,6-Month,32.11,No,Yes,5.0,1.9,39,3,17.6,No,No
@@ -477,7 +477,7 @@ age,gender,club_location,membership_type,contract_type,monthly_fee,personal_trai
 41,Male,Almada,Premium,Annual,42.42,No,No,1.6,1.4,46,2,27.5,Yes,Yes
 35,Male,Benfica,Standard,Monthly,34.9,Yes,No,11.4,3.3,5,4,19.1,Yes,No
 51,Male,Alvalade,Basic,Monthly,24.9,No,No,4.0,1.7,21,3,20.7,Yes,No
-28,Male,Benfica,Basic,Monthly,24.9,No,No,2.5,2.2,142,2,14.9,Yes,Yes
+28,Male,Benfica,Basic,Monthly,24.9,No,No,2.5,0.0,142,2,14.9,Yes,Yes
 43,Male,Alvalade,Standard,6-Month,32.11,No,No,3.1,2.9,2,3,5.3,Yes,No
 25,Female,Almada,Basic,Annual,16.16,No,No,4.1,1.9,11,3,9.5,Yes,Yes
 51,Male,Parque das Nações,Standard,Monthly,39.9,No,Yes,2.2,3.3,13,4,23.8,Yes,No
@@ -525,7 +525,7 @@ age,gender,club_location,membership_type,contract_type,monthly_fee,personal_trai
 40,Male,Oeiras,Standard,Monthly,34.9,No,No,2.7,2.5,23,4,36.4,Yes,Yes
 27,Female,Parque das Nações,Standard,Annual,34.66,No,Yes,3.4,1.5,22,2,2.7,Yes,Yes
 33,Male,Oeiras,Standard,6-Month,32.11,No,No,5.8,1.8,10,4,36.1,Yes,Yes
-32,Female,Parque das Nações,Basic,6-Month,27.91,Yes,No,5.0,0.0,8,2,8.8,Yes,Yes
+32,Female,Parque das Nações,Basic,6-Month,27.91,Yes,No,5.0,2.4,8,2,8.8,Yes,Yes
 47,Male,Alvalade,Basic,Annual,21.16,No,Yes,3.0,3.3,0,3,3.4,Yes,No
 37,Male,Benfica,Standard,Monthly,34.9,No,No,2.6,4.0,2,3,10.9,Yes,No
 40,Male,Alvalade,Basic,Monthly,24.9,No,No,11.0,2.0,0,4,3.7,Yes,Yes
@@ -553,7 +553,7 @@ age,gender,club_location,membership_type,contract_type,monthly_fee,personal_trai
 21,Male,Parque das Nações,Basic,Monthly,29.9,No,Yes,5.0,0.9,26,3,33.2,Yes,Yes
 52,Female,Parque das Nações,Basic,Monthly,29.9,No,No,6.1,2.3,3,3,9.3,Yes,No
 48,Male,Oeiras,Basic,Monthly,24.9,No,No,4.8,2.2,45,4,34.0,Yes,Yes
-28,Unknown,Benfica,Standard,6-Month,32.11,No,Yes,6.8,1.9,46,4,1.2,Yes,No
+28,Unknown,Benfica,Standard,6-Month,32.11,No,Yes,6.8,1.9,7,4,1.2,Yes,No
 41,Female,Oeiras,Standard,Monthly,34.9,No,Yes,1.9,2.6,40,3,4.6,Yes,No
 34,Female,Benfica,Standard,Monthly,34.9,No,Yes,2.0,4.4,0,4,8.2,Yes,No
 47,Female,Almada,Basic,Monthly,24.9,No,Yes,1.9,4.0,8,3,1.6,Yes,Yes
@@ -715,7 +715,7 @@ age,gender,club_location,membership_type,contract_type,monthly_fee,personal_trai
 47,Male,Benfica,Basic,Annual,21.16,No,No,7.2,3.1,3,3,17.0,Yes,Yes
 35,Male,Almada,Basic,Monthly,24.9,No,No,4.3,1.3,23,3,44.9,No,Yes
 40,Female,Almada,Standard,Annual,29.66,No,No,3.9,3.6,0,3,11.7,Yes,No
-16,Male,Benfica,Basic,Monthly,24.9,No,No,6.0,0.0,65,3,8.0,Yes,Yes
+16,Male,Benfica,Basic,Monthly,24.9,No,No,6.0,2.4,65,3,8.0,Yes,Yes
 34,Male,Almada,Premium,6-Month,45.91,No,No,2.9,3.6,3,3,5.2,Yes,No
 48,Male,Almada,Standard,6-Month,32.11,No,Yes,9.5,3.7,4,2,14.6,Yes,No
 16,Male,Almada,Standard,Annual,29.66,Yes,Yes,3.1,2.4,28,3,10.3,Yes,No
@@ -785,7 +785,7 @@ age,gender,club_location,membership_type,contract_type,monthly_fee,personal_trai
 29,Female,Oeiras,Standard,Annual,29.66,No,Yes,3.7,1.7,9,3,5.4,Yes,Yes
 30,Female,Parque das Nações,Basic,6-Month,27.91,No,Yes,2.8,2.2,5,3,25.1,Yes,No
 35,Female,Alvalade,Basic,Monthly,19.9,No,Yes,1.9,3.5,5,4,38.6,Yes,No
-35,Female,Benfica,Basic,Monthly,24.9,No,Yes,3.4,0.6,119,3,29.3,Yes,Yes
+35,Female,Benfica,Basic,Monthly,24.9,No,Yes,3.4,0.0,119,3,29.3,Yes,Yes
 26,Female,Almada,Basic,Monthly,24.9,No,No,1.4,1.5,4,3,0.3,Yes,Yes
 47,Female,Almada,Basic,Monthly,24.9,No,Yes,3.3,2.0,0,2,3.7,Yes,Yes
 47,Female,Almada,Premium,6-Month,45.91,No,No,2.0,1.7,8,3,12.5,Yes,No
